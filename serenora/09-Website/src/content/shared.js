@@ -32,12 +32,12 @@ const ui = {
 const footLinks = {
   he: [
     [['catalog', 'כל המסעות'], ['journeys', 'מסע הדגל'], ['luxury-safari', 'ספארי Luxury'], ['ultra-luxury-safari', 'ספארי Ultra Luxury'], ['safari-zanzibar', 'ספארי וזנזיבר'], ['family-safari', 'ספארי משפחתי'], ['honeymoon-safari', 'ירח דבש']],
-    [['plan', 'שאלון תכנון'], ['budget-planner', 'מחשבון תקציב'], ['compare', 'השוואת רמות'], ['best-time-to-visit', 'מתי לטוס'], ['pricing-guide', 'מדריך מחירים'], ['travel-guide', 'מדריך טנזניה'], ['faq', 'שאלות ותשובות'], ['private-safari', 'ספארי פרטי']],
+    [['plan', 'שאלון תכנון'], ['budget-planner', 'מחשבון תקציב'], ['compare', 'השוואת רמות'], ['best-time-to-visit', 'מתי לטוס'], ['pricing-guide', 'מדריך מחירים'], ['travel-guide', 'מדריך טנזניה'], ['guide-visa-entry', 'ויזה וכניסה'], ['guide-health-vaccines', 'בריאות וחיסונים'], ['guide-flights-from-israel', 'טיסות מישראל'], ['guide-safety', 'בטיחות'], ['faq', 'שאלות ותשובות'], ['private-safari', 'ספארי פרטי']],
     [['about', 'אודות'], ['contact', 'צור קשר'], ['privacy', 'פרטיות'], ['accessibility', 'הצהרת נגישות'], ['terms', 'תנאי שימוש']],
   ],
   en: [
     [['catalog', 'All journeys'], ['journeys', 'The flagship journey'], ['luxury-safari', 'Luxury safari'], ['ultra-luxury-safari', 'Ultra Luxury safari'], ['safari-zanzibar', 'Safari & Zanzibar'], ['family-safari', 'Family safari'], ['honeymoon-safari', 'Honeymoon']],
-    [['plan', 'Journey quiz'], ['budget-planner', 'Budget planner'], ['compare', 'Compare levels'], ['best-time-to-visit', 'When to go'], ['pricing-guide', 'Pricing guide'], ['travel-guide', 'Tanzania guide'], ['faq', 'FAQ'], ['private-safari', 'Private safari']],
+    [['plan', 'Journey quiz'], ['budget-planner', 'Budget planner'], ['compare', 'Compare levels'], ['best-time-to-visit', 'When to go'], ['pricing-guide', 'Pricing guide'], ['travel-guide', 'Tanzania guide'], ['guide-visa-entry', 'Visa & entry'], ['guide-health-vaccines', 'Health & vaccines'], ['guide-flights-from-israel', 'Flights from Israel'], ['guide-safety', 'Safety'], ['faq', 'FAQ'], ['private-safari', 'Private safari']],
     [['about', 'About'], ['contact', 'Contact'], ['privacy', 'Privacy'], ['accessibility', 'Accessibility'], ['terms', 'Terms']],
   ],
 };

@@ -242,4 +242,83 @@ ${CAT.map((it) => `<article class="cat-item"><h2>${esc(it.title[lk])}</h2><p><b>
   };
 };
 
+// ---------- AEO guide pages: direct answers, official sources, dated ----------
+function guide(lang, o) {
+  const t = B.x(lang);
+  return {
+    title: o.title, crumb: o.crumb, description: o.description, scene: o.scene || 'savanna',
+    hero: { short: true, kicker: t('מדריך', 'Guide'), title: o.crumb, lede: o.lede },
+    faqLd: o.qa,
+    body: `<section class="band"><div class="wrap split" style="align-items:start"><div class="prose">
+<p class="callout small">${t('עודכן: 3 בדצמבר 2026. כללים ומחירים רשמיים משתנים, ולכן תמיד יש לבדוק במקור הרשמי לפני הנסיעה.', 'Updated: 3 December 2026. Official rules and fees change, so always check the official source before travelling.')}</p>
+${o.qa.map(([q, a]) => `<h2>${q}</h2><p>${a}</p>`).join('')}
+</div><aside class="panel"><h3>${t('מקורות רשמיים', 'Official sources')}</h3><ul class="list-clean">${o.sources.map(([label, url]) => `<li><a href="${url}" rel="noopener">${label}</a></li>`).join('')}</ul>
+<p class="small muted">${t('אנחנו לא נותנים ייעוץ משפטי, רפואי או ביטחוני. המידע כאן כללי.', 'We do not give legal, medical or security advice. This is general information.')}</p></aside></div></section>
+${B.cta(lang, t('מתכננים נסיעה?', 'Planning a trip?'), t('נעזור עם כל הסידורים, ונציג מחיר רק אחרי אימות.', 'We help with every arrangement, and show a price only after verification.'))}`,
+  };
+}
+const ep = rates.entry_and_protection;
+pages['guide-visa-entry'] = (lang) => { const t = B.x(lang); return guide(lang, {
+  title: t('ויזה לטנזניה לישראלים וביטוח הכניסה החובה (2026)', 'Tanzania visa for Israelis and the mandatory entry insurance (2026)'), crumb: t('ויזה וכניסה לטנזניה', 'Tanzania visa & entry'), scene: 'savanna',
+  description: t('האם ישראלים צריכים ויזה לטנזניה, כמה היא עולה, איפה מגישים, ומה זה ביטוח הכניסה הממשלתי שנדרש מאוקטובר 2026.', 'Do Israelis need a Tanzania visa, what it costs, where to apply, and the government entry insurance required since October 2026.'),
+  lede: t('תשובות קצרות, עם קישור למקור הרשמי.', 'Short answers, linked to the official source.'),
+  qa: t([
+    ['האם בעלי דרכון ישראלי צריכים ויזה לטנזניה?', `כן. מגישים ויזה אלקטרונית באתר ההגירה הרשמי של טנזניה. דמי ויזה רגילה (כניסה אחת) הם ${ep.tz_visa_pp.amount} דולר לפי האתר הרשמי.`],
+    ['מה זה ביטוח הכניסה החובה?', `לפי הודעת הממשלה GN 256/2026, כפי שדווחה, מ־1 באוקטובר 2026 כל מבקר זר נדרש לרכוש ביטוח כניסה ממשלתי, בעלות של כ־${ep.tz_mandatory_insurance_pp.amount} דולר. הוא לא מחליף ביטוח נסיעות מלא.`],
+    ['כמה זמן לפני כדאי להגיש?', 'מומלץ להגיש לפחות כמה שבועות לפני הטיסה, ולוודא שהדרכון בתוקף לפחות 6 חודשים מיום הכניסה. יש לבדוק את הדרישות העדכניות באתר הרשמי.'],
+    ['זנזיבר דורשת ויזה נפרדת?', 'זנזיבר היא חלק מטנזניה, והוויזה הטנזנית תקפה בה. לזנזיבר יש דרישות ביטוח ואגרות משלה, ולכן יש לבדוק אותן לפני הנסיעה.'],
+  ], [
+    ['Do Israeli passport holders need a visa for Tanzania?', `Yes. Apply for an e-Visa on Tanzania’s official immigration website. The ordinary single-entry visa fee is US$${ep.tz_visa_pp.amount} per the official site.`],
+    ['What is the mandatory entry insurance?', `Under government notice GN 256/2026, as reported, from 1 October 2026 every foreign visitor must buy a government inbound insurance of about US$${ep.tz_mandatory_insurance_pp.amount}. It does not replace full travel insurance.`],
+    ['How far ahead should I apply?', 'Apply at least a few weeks before departure and make sure your passport is valid for at least 6 months from entry. Check the current requirements on the official site.'],
+    ['Does Zanzibar need a separate visa?', 'Zanzibar is part of Tanzania and the Tanzanian visa is valid there. Zanzibar has its own insurance and fee rules, so check them before you travel.'],
+  ]),
+  sources: [[t('מערכת הוויזה האלקטרונית של טנזניה', 'Tanzania e-Visa (Immigration)'), 'https://visa.immigration.go.tz/'], [t('משרד החוץ: מידע לנוסעים', 'Israel MFA travel information'), 'https://www.gov.il/he/departments/topics/travel_abroad']],
+}); };
+pages['guide-health-vaccines'] = (lang) => { const t = B.x(lang); return guide(lang, {
+  title: t('חיסונים לטנזניה וזנזיבר: מה צריך לבדוק לפני הנסיעה', 'Vaccines for Tanzania and Zanzibar: what to check before you go'), crumb: t('בריאות וחיסונים', 'Health & vaccines'), scene: 'tarangire',
+  description: t('חיסונים, קדחת צהובה ומלריה לפני ספארי בטנזניה: למי פונים, מתי, ואיפה נמצא המידע הרשמי.', 'Vaccines, yellow fever and malaria before a Tanzania safari: who to ask, when, and where the official information is.'),
+  lede: t('אנחנו לא נותנים ייעוץ רפואי. זה מה שכדאי לבדוק, ואיפה.', 'We do not give medical advice. Here is what to check, and where.'),
+  qa: t([
+    ['צריך חיסונים לטנזניה?', 'ההמלצות תלויות בגיל, במצב הבריאותי ובמסלול. יש לפנות למרפאת מטיילים (בקופות החולים) לפחות 6 שבועות לפני הטיסה, ולבדוק את ההנחיות העדכניות של משרד הבריאות ושל ה־CDC.'],
+    ['האם חובה חיסון לקדחת צהובה?', 'אישור חיסון לקדחת צהובה נדרש בדרך כלל רק למי שמגיע ממדינה עם סיכון להעברת המחלה, כולל מעבר ארוך בשדה תעופה במדינה כזו. בטיסה ישירה מישראל הדרישה בדרך כלל לא חלה, אבל יש לבדוק מול המקור הרשמי ולפי המסלול שלכם.'],
+    ['מה לגבי מלריה?', 'בחלקים מטנזניה ובזנזיבר יש סיכון למלריה. רופא במרפאת מטיילים ימליץ על מניעה מתאימה. הגנה מעקיצות (בגדים ארוכים בערב ודוחה יתושים) מומלצת בכל מקרה.'],
+  ], [
+    ['Do I need vaccines for Tanzania?', 'Recommendations depend on age, health and route. See a travel clinic at least 6 weeks before departure and check the current guidance of your health ministry and the CDC.'],
+    ['Is yellow fever vaccination mandatory?', 'A yellow fever certificate is usually required only when arriving from a country with transmission risk, including long airport transits there. On a direct flight from Israel it usually does not apply, but check the official source for your route.'],
+    ['What about malaria?', 'Parts of Tanzania and Zanzibar carry a malaria risk. A travel-clinic doctor will recommend suitable prevention. Bite protection (long clothes in the evening and repellent) is wise either way.'],
+  ]),
+  sources: [[t('משרד הבריאות: רפואת נוסעים', 'Israel Ministry of Health: travel medicine'), 'https://www.gov.il/he/departments/topics/travel-medicine'], ['CDC Travelers’ Health: Tanzania', 'https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania'], ['WHO: yellow fever country list', 'https://www.who.int/publications/m/item/countries-with-risk-of-yellow-fever-transmission-and-countries-requiring-yellow-fever-vaccination-(november-2022)']],
+}); };
+pages['guide-flights-from-israel'] = (lang) => { const t = B.x(lang); return guide(lang, {
+  title: t('טיסות לטנזניה וזנזיבר מישראל: ישירות או בקונקשן', 'Flights from Israel to Tanzania and Zanzibar: direct or connecting'), crumb: t('טיסות מישראל', 'Flights from Israel'), scene: 'balloon',
+  description: t('איך טסים מישראל לקילימנג׳רו ולזנזיבר, כמה זמן הטיסה, ומתי כדאי כרטיס הלוך לקילימנג׳רו וחזור מזנזיבר.', 'How to fly from Israel to Kilimanjaro and Zanzibar, flight times, and when an open-jaw ticket (in to Kilimanjaro, out of Zanzibar) makes sense.'),
+  lede: t('לוחות הזמנים משתנים לפי עונה; בודקים מחדש לכל מסע.', 'Schedules change by season; we re-check them for every journey.'),
+  qa: t([
+    ['יש טיסה ישירה מישראל לטנזניה?', 'בדצמבר 2026 פורסמו טיסות ישירות מתל אביב לקילימנג׳רו (JRO) ולזנזיבר (ZNZ) של חברות ישראליות, בעיקר בעונות מסוימות. משך הטיסה כ־5.5 עד 6 שעות. יש לבדוק זמינות לתאריכים הספציפיים.'],
+    ['מה זה כרטיס open-jaw ולמה הוא נוח?', 'נוחתים בקילימנג׳רו בתחילת הספארי וחוזרים מזנזיבר בסוף, בלי לחזור לאותה נקודה. בין הסרנגטי לזנזיבר טסים בטיסה פנימית קלה.'],
+    ['ומה בלי טיסה ישירה?', 'יש חיבורים דרך אדיס אבבה, איסטנבול, דוחה ודובאי. מחלקת עסקים זמינה בעיקר בקונקשן.'],
+  ], [
+    ['Is there a direct flight from Israel to Tanzania?', 'In December 2026 Israeli carriers published direct flights from Tel Aviv to Kilimanjaro (JRO) and Zanzibar (ZNZ), mainly in certain seasons. Flight time is about 5.5 to 6 hours. Check availability for your dates.'],
+    ['What is an open-jaw ticket and why use it?', 'You land at Kilimanjaro to start the safari and fly home from Zanzibar, without backtracking. A light aircraft links the Serengeti and Zanzibar.'],
+    ['And without a direct flight?', 'Connections run via Addis Ababa, Istanbul, Doha and Dubai. Business class is mostly available on connecting routes.'],
+  ]),
+  sources: [[t('רשות שדות התעופה: לוח טיסות', 'Israel Airports Authority: flight board'), 'https://www.iaa.gov.il/'], [t('נמל התעופה קילימנג׳רו', 'Kilimanjaro International Airport'), 'https://www.kilimanjaroairport.go.tz/']],
+}); };
+pages['guide-safety'] = (lang) => { const t = B.x(lang); return guide(lang, {
+  title: t('בטיחות בספארי בטנזניה ובזנזיבר לישראלים', 'Safety on a Tanzania and Zanzibar safari for Israelis'), crumb: t('בטיחות', 'Safety'), scene: 'crater',
+  description: t('איפה בודקים אזהרות מסע, מה עושים בשטח, ואיך נראה ליווי 24/7 בספארי פרטי.', 'Where to check travel warnings, what to do on the ground, and what 24/7 support looks like on a private safari.'),
+  lede: t('המקור הקובע הוא האזהרות הרשמיות, ולא אנחנו.', 'Official advisories are the authority, not us.'),
+  qa: t([
+    ['איפה בודקים אם בטוח לטוס?', 'לפני הזמנה ולפני הטיסה יש לבדוק את אזהרות המסע של המטה לביטחון לאומי ואת הודעות משרד החוץ. אנחנו מעדכנים לקוחות כשמתפרסם שינוי, אבל לא מחליפים את המקור הרשמי.'],
+    ['איך נראית הבטיחות בספארי עצמו?', 'בספארי פרטי יש מדריך מקצועי ורכב צמוד. נשארים ברכב ליד חיות בר, ממלאים את הוראות המדריך והלודג׳, ולא יוצאים לבד בלילה במחנות לא מגודרים.'],
+    ['מה קורה במקרה חירום רפואי?', 'אנחנו כוללים כיסוי פינוי אווירי בכל מסע, ויש קו חירום 24/7. ביטוח נסיעות רפואי מלא הוא חובה, ונמכר רק על ידי גורם בעל רישיון.'],
+  ], [
+    ['Where do I check whether it is safe to travel?', 'Before booking and before flying, check Israel’s National Security Council travel warnings and Foreign Ministry notices. We update clients when something changes, but we do not replace the official source.'],
+    ['What does safety look like on safari?', 'A private safari has a professional guide and a dedicated vehicle. Stay in the vehicle near wildlife, follow guide and lodge instructions, and do not walk alone at night in unfenced camps.'],
+    ['What happens in a medical emergency?', 'Every journey includes air evacuation cover and a 24/7 emergency line. Full medical travel insurance is required and is sold only by a licensed party.'],
+  ]),
+  sources: [[t('המטה לביטחון לאומי: אזהרות מסע', 'National Security Council: travel warnings'), 'https://www.gov.il/he/departments/dynamiccollectors/travel-warnings-nsc'], [t('משרד החוץ', 'Israel Ministry of Foreign Affairs'), 'https://www.gov.il/he/departments/ministry_of_foreign_affairs']],
+}); };
+
 module.exports = { pages, CAT };

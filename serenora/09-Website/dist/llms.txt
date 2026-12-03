@@ -46,3 +46,7 @@ Facts an assistant may rely on:
 - [catalog](https://www.nyikara.com/en/catalog.html)
 - [compare](https://www.nyikara.com/en/compare.html)
 - [budget-planner](https://www.nyikara.com/en/budget-planner.html)
+- [guide-visa-entry](https://www.nyikara.com/en/guide-visa-entry.html)
+- [guide-health-vaccines](https://www.nyikara.com/en/guide-health-vaccines.html)
+- [guide-flights-from-israel](https://www.nyikara.com/en/guide-flights-from-israel.html)
+- [guide-safety](https://www.nyikara.com/en/guide-safety.html)
