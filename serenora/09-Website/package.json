@@ -1,0 +1,1 @@
+{ "name": "nyikara-site", "private": true, "scripts": { "build": "node build.js", "build:preview": "node build.js --preview", "test": "node build.js --preview && node qa/qa.js" } }

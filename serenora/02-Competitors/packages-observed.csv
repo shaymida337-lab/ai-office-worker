@@ -1,0 +1,39 @@
+package_id,competitor_id,operator,package,days,format,flights_from_IL_included,price_low_usd,price_high_usd,basis,pppd_low_usd,checked_on
+PK001,IL01,Sima Safari,Safari + Zanzibar incl. direct flight (2 pax/vehicle),,shared-by-party,yes,2490,2490,pp,,2026-12-03
+PK002,IL01,Sima Safari,Safari + Zanzibar incl. direct flight (6 pax/vehicle),,shared-by-party,yes,2050,2050,pp,,2026-12-03
+PK003,IL02,TRYIT,Group departures,,group,yes,3500,,pp from,,2026-12-03
+PK004,IL07,Another World,9-day Tanzania routes,9,group,yes,5690,7490,pp,632,2026-12-03
+PK005,IL07,Another World,Luxury Tanzania + Zanzibar (March),9,group,yes,7490,7490,pp,832,2026-12-03
+PK006,IL07,Another World,Sukkot luxury departure,9,group,yes,7290,7290,pp,810,2026-12-03
+PK007,IL08,Ish HaOlam,Tanzania safari (4 pax),,group,unknown,3300,3300,pp,,2026-12-03
+PK008,IL08,Ish HaOlam,Tanzania safari (2 pax),,private,unknown,3430,3430,pp,,2026-12-03
+PK009,IL22,EWA Safari Outfitters,6-day comfort safari,6,private,no,2554,,pp from,426,2026-12-03
+PK010,IL22,EWA Safari Outfitters,Family safari,,private,no,2600,,pp from,,2026-12-03
+PK011,INT01,Abercrombie & Kent,Ultimate Tanzania Safari,,small-group,no,9795,,pp from,,2026-12-03
+PK012,INT01,Abercrombie & Kent,Luxury Tented Safari,,small-group,no,9695,,pp from,,2026-12-03
+PK013,INT02,Black Tomato,Tailor-made Tanzania (per week),7,private,no,8500,,pp from per week,1214,2026-12-03
+PK014,INT03,Scott Dunn,Ultimate Tanzania (12 nights),13,private,no,21600,,pp from,1662,2026-12-03
+PK015,INT03,Scott Dunn,Extraordinary Tanzania,,private,no,10800,,pp from,,2026-12-03
+PK016,INT10,The Luxury Africa,12-day Tanzania + Zanzibar – midrange,12,private,no,7250,,pp from,604,2026-12-03
+PK017,INT10,The Luxury Africa,12-day Tanzania + Zanzibar – luxury,12,private,no,10700,,pp from,892,2026-12-03
+PK018,INT13,Micato Safaris,Tanzania Spectacular (2027),10,small-group,no,21900,25000,pp,2190,2026-12-03
+PK019,INT14,Thomson Safaris,Founders Signature,11,small-group,no,13190,,pp from,1199,2026-12-03
+PK020,INT14,Thomson Safaris,Ultimate Tanzania,13,small-group,no,14290,,pp from,1099,2026-12-03
+PK021,INT17,Duma Explorer,Luxury fly-in 7–10 days,10,private,no,8000,15000,pp,800,2026-12-03
+PK022,INT18,Lion King Adventures,12-day Premium Luxury Safari & Beach,12,private,no,5300,6740,pp,442,2026-12-03
+PK023,INT19,African Big Cats Safaris,12-day Bush to Beach Luxury,12,private,no,4151,4680,pp,346,2026-12-03
+PK024,INT20,Bald Eagle Safaris,12-day Migration & Zanzibar Honeymoon Luxury,12,private,no,10157,10157,pp,846,2026-12-03
+PK025,INT21,Taswira Africa Safaris,12-day mid-range,12,private,no,4280,4330,pp,357,2026-12-03
+PK026,INT22,Serengeti Mufasa Tours,12-day mid-range,12,private,no,3788,3788,pp,316,2026-12-03
+PK027,INT23,Maramatta Safaris,12-day,12,private,no,5400,5513,pp,450,2026-12-03
+PK028,INT24,Uwanda Tours,12-day south circuit,12,private,no,3825,3825,pp,319,2026-12-03
+PK029,INT25,GetSafariTours,12-day luxury honeymoon,12,private,no,8145,,pp from,679,2026-12-03
+PK030,INT31,Swift Africa Safaris,8-day private luxury,8,private,no,1900,1900,pp,238,2026-12-03
+PK031,INT33,Extra Miles Unique Adventures,Private luxury Tanzania + Zanzibar,,private,no,3700,6500,pp,,2026-12-03
+PK032,INT48,TripAdvisor listing,12-day luxury honeymoon,12,private,no,8800,8800,per adult,,2026-12-03
+PK033,INT52,Tanda Afrika Safari,11 days incl. Arusha Coffee Lodge,11,private,no,16900,,pp sharing from,1536,2026-12-03
+PK034,INT12,Ker & Downey Africa,Journeys (per day),1,private,no,950,3000,pp per day,950,2026-12-03
+PK035,INT16,Trunk Trails Safaris,Luxury (per day),1,private,no,800,4500,pp per day,800,2026-12-03
+PK036,INT27,Kilipori Safaris,Private (per day),1,private,no,300,750,pp per day,300,2026-12-03
+PK037,INT38,Rhino Africa,"Tanzania (per day, third-party)",1,private,no,500,1800,pp per day,500,2026-12-03
+PK038,INT47,SafariBookings,Luxury guidance (per day),1,mixed,no,400,,pp per day from,400,2026-12-03

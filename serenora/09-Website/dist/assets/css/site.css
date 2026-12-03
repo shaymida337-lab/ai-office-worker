@@ -9,7 +9,7 @@
 --green:#173726;--green-2:#1f4631;--night:#0d1f16;
 --gold:#b8914f;--gold-ink:#8a6a30;--sand:#e8dcc4;--paper:#f7f2e8;--paper-2:#efe6d3;--ink:#18211b;--muted:#4f5a51;--line:#d6c9ad;
 --bg:light-dark(#f7f2e8,#0f1d16);--surface:light-dark(#fffdf8,#14271d);--surface-2:light-dark(#efe6d3,#183024);
---text:light-dark(#18211b,#efe8da);--text-2:light-dark(#4f5a51,#b9b5a6);--rule:light-dark(#d6c9ad,#2d4536);--accent:light-dark(#8a6a30,#d2b077);
+--text:light-dark(#18211b,#efe8da);--text-2:light-dark(#4f5a51,#b9b5a6);--rule:light-dark(#d6c9ad,#2d4536);--accent:light-dark(#76582a,#d2b077);
 --display:"Cormorant Garamond","Frank Ruhl Libre",Georgia,serif;--text-face:"Heebo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 --wrap:1240px;--gut:max(5vw,16px);--ease:cubic-bezier(.2,.7,.1,1)}
 :root[data-theme=light]{color-scheme:light}
@@ -224,7 +224,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .site-foot .grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
 @media(max-width:900px){.site-foot .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.site-foot .grid{grid-template-columns:minmax(0,1fr)}}
-.site-foot h4{font:500 15px var(--text-face);color:#d2b077;margin:0 0 14px}
+.site-foot h2.fh{font:500 15px var(--text-face);color:#d2b077;margin:0 0 14px}
 .site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:15px}
 .site-foot a{text-decoration:none;opacity:.88}
 .site-foot a:hover{opacity:1;text-decoration:underline}
@@ -249,3 +249,7 @@ body[data-preview] .hero .wrap{padding-top:190px}
 .hero .kicker{color:#d9b97c}
 @media(max-width:600px){.hero .wrap{padding-bottom:104px}body[data-preview] .head-space{height:130px}.site-head .draft-banner{font-size:12px;padding-block:5px}}
 .cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1100px){.cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.cards.four{grid-template-columns:minmax(0,1fr)}}
+.site-head.on-scene:not(.scrolled){background:linear-gradient(180deg,rgba(8,18,12,.62),rgba(8,18,12,0))}
+body[data-preview] .estimate{top:130px}
+.estimate .big{font-size:clamp(34px,3.6vw,52px);overflow-wrap:anywhere}
+@media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgba(8,18,12,.55) 0%,rgba(8,18,12,.1) 30%,rgba(8,18,12,.35) 55%,rgba(8,18,12,.78) 100%)}}

@@ -108,7 +108,7 @@ function lodgeGallery(lang, lodges) {
   const t = x(lang);
   return `<div class="head-row"><h2>${t('איפה תישנו', 'Where you will stay')}</h2>
   <div class="gal-ctrl"><button type="button" data-gal="-1" aria-label="${t('הקודם', 'Previous')}">${lang === 'he' ? '→' : '←'}</button><button type="button" data-gal="1" aria-label="${t('הבא', 'Next')}">${lang === 'he' ? '←' : '→'}</button></div></div>
- <div class="gallery" data-gallery tabindex="0" aria-label="${t('גלריית לודג׳ים', 'Lodge gallery')}">${lodges.map((l) => `<article>${plate(l.scene, t('איור. לא תמונה של המקום', 'Illustration, not the property'))}<div style="padding-top:14px"><span class="tag">${l.area[lang]} · ${l.tier}</span><h3 style="margin-top:10px">${l.name}</h3><p class="muted small">${l.blurb[lang]}</p></div></article>`).join('')}</div>
+ <div class="gallery" data-gallery tabindex="0" aria-label="${t('גלריית לודג׳ים', 'Lodge gallery')}">${lodges.map((l) => `<article>${plate(l.scene, t('איור. לא תמונה של המקום', 'Illustration, not the property'))}<div style="padding-top:14px"><span class="tag">${l.area[lang]} · ${l.tier}</span><h3 style="margin-top:10px"><bdi>${l.name}</bdi></h3><p class="muted small">${l.blurb[lang]}</p></div></article>`).join('')}</div>
  <p class="small muted">${t('הלודג׳ים הם נכסים עצמאיים שאנחנו בוחנים. אזכורם אינו מעיד על שותפות, ושיבוץ סופי תלוי בזמינות.', 'These are independent properties we are evaluating. Naming them implies no partnership, and final placement depends on availability.')}</p>`;
 }
 

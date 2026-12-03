@@ -6,6 +6,7 @@
   var he = lang === 'he';
   var T = function (h, e) { return he ? h : e; };
   var preview = document.body.hasAttribute('data-preview');
+  var rng = function (a, b) { return '\u2066₪' + Number(a).toLocaleString(he ? 'he-IL' : 'en-GB') + '–' + Number(b).toLocaleString(he ? 'he-IL' : 'en-GB') + '\u2069' + T(' אלף', 'k'); };
   var fmt = function (k) { return '₪' + Number(k).toLocaleString(he ? 'he-IL' : 'en-GB') + T(' אלף', 'k'); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); };
 
@@ -53,13 +54,13 @@
     var v = val(); last = v;
     var steps = document.querySelectorAll('.steps-nav span'); steps.forEach(function (s, i) { s.classList.toggle('on', i <= 3); });
     if (!data) return;
-    var warn = box.querySelector('[data-e-warn]'); warn.hidden = true;
+    var warn = box.querySelector('[data-e-warn]'); warn.hidden = true; warn.textContent = '';
     if (v.over) { box.querySelector('[data-e-range]').textContent = T('הצעה ידנית', 'Manual quote'); box.querySelector('[data-e-pp]').textContent = T('יותר מ־8 מטיילים', 'More than 8 travellers'); return; }
     var cell = data.grid[v.tier[0] + v.month + '-' + v.a + v.t + v.k];
     if (!cell) return;
     var pax = v.a + v.t + v.k;
-    box.querySelector('[data-e-range]').textContent = fmt(cell[0]) + '–' + fmt(cell[1]).replace('₪', '');
-    box.querySelector('[data-e-pp]').textContent = T('כ־', 'about ') + fmt(Math.round(cell[0] / pax)) + '–' + fmt(Math.round(cell[1] / pax)).replace('₪', '') + T(' לאדם · ', ' per person · ') + pax + T(' מטיילים', ' travellers');
+    box.querySelector('[data-e-range]').textContent = rng(cell[0], cell[1]);
+    box.querySelector('[data-e-pp]').textContent = T('כ־', 'about ') + rng(Math.round(cell[0] / pax), Math.round(cell[1] / pax)) + T(' לאדם · ', ' per person · ') + pax + T(' מטיילים', ' travellers');
     box.querySelector('[data-e-zone]').textContent = I.zones[data.zones[v.month]];
     box.querySelector('[data-e-veh]').textContent = cell[3];
     box.querySelector('[data-e-cabin]').textContent = v.tier === 'ultra' ? T('עסקים', 'Business') : T('תיירים', 'Economy');
@@ -80,7 +81,7 @@
     var v = val(); if (!data || v.over) { render(); return; }
     var cell = data.grid[v.tier[0] + v.month + '-' + v.a + v.t + v.k];
     var zone = data.zones[v.month], L = data.lodges[v.tier];
-    var stay = function (area) { var x = L[area]; return esc(typeof x === 'string' ? x : x[zone]); };
+    var stay = function (area) { var x = L[area]; return '<bdi>' + esc(typeof x === 'string' ? x : x[zone]) + '</bdi>'; };
     var name = (planner.name.value || '').trim();
     var tierName = v.tier === 'ultra' ? 'Ultra Luxury' : 'Luxury';
     out.querySelector('.wrap').innerHTML =
@@ -95,7 +96,7 @@
       '<h3 style="margin-top:28px">' + T('יום אחר יום', 'Day by day') + '</h3><ol class="days list-clean">' +
       I.itinerary.map(function (d) { return '<li class="day"><div class="when">' + esc(d[0].replace(/\D+/, '')) + '</div><div><h3>' + esc(d[1]) + '</h3><p>' + esc(d[2]) + '</p></div></li>'; }).join('') + '</ol>' +
       '<h3>' + T('כלול', 'Included') + '</h3><ul class="list-clean ticks">' + I.inclusions.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
-      '<p class="statement" style="font-size:clamp(26px,3vw,38px);margin-top:24px">' + fmt(cell[0]) + '–' + fmt(cell[1]).replace('₪', '') + '</p>' +
+      '<p class="statement" style="font-size:clamp(26px,3vw,38px);margin-top:24px">' + rng(cell[0], cell[1]) + '</p>' +
       '<p class="small muted">' + T('הערכה אינדיקטיבית לכל ההרכב, כולל טיסות מישראל. אינה הצעת מחיר. הלודג׳ים הם הצעה ראשונית ותלויים בזמינות. נוצר ב־', 'Indicative estimate for the whole party, including flights from Israel. Not a quote. Lodges are a first suggestion, subject to availability. Generated on ') + new Date().toLocaleDateString(he ? 'he-IL' : 'en-GB') + '.</p>' +
       (preview ? '' : '<button class="btn ghost no-print" type="button" onclick="window.print()">' + T('הדפסה או שמירה כ־PDF', 'Print or save as PDF') + '</button>') +
       '</article>';

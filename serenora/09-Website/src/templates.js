@@ -51,7 +51,7 @@ ${cfg.preview ? '<meta name="robots" content="noindex, nofollow">' : '<meta name
 <meta name="theme-color" content="#173726">
 <link rel="icon" href="../assets/img/seal.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500&display=swap"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
 ${jsonLd(lang, page)}
@@ -93,7 +93,7 @@ function hero(lang, page) {
 
 function footer(lang) {
   const u = ui[lang];
-  const cols = footLinks[lang].map((col, i) => `<div><h4>${u.footCols[i]}</h4><ul>${col.map(([s, l]) => `<li><a href="${href(s)}">${l}</a></li>`).join('')}</ul></div>`).join('');
+  const cols = footLinks[lang].map((col, i) => `<div><h2 class="fh">${u.footCols[i]}</h2><ul>${col.map(([s, l]) => `<li><a href="${href(s)}">${l}</a></li>`).join('')}</ul></div>`).join('');
   return `<footer class="site-foot">
  <div class="wrap">
   <div class="grid">

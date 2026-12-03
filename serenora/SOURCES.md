@@ -1,0 +1,135 @@
+# SOURCES · all checked on 2026-12-03 unless stated
+
+## Primary documents scraped
+- https://coastal.co.tz/wp-content/uploads/2026/11/Coastal_Schedule_2023-2027-updated-September-2026.pdf
+- https://stwetuproduction.blob.core.windows.net/azure-blob-resources-wetu-production/Resources/436202%2F1783324116714_ec-2027-rack-rates.pdf
+- https://tanzania.safari.com/rates
+- https://theluxuryafrica.com/tanzania-luxury-journal/packages/12-days-tanzania-safari-and-zanzibar
+- https://www.another-world.co.il/page_44043
+- https://www.muscat.co.il/trip/tanzania-zanzibar-private-tour/
+- https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff
+- https://cdn.prod.website-files.com/63495747c486e22eccedb79b/685be6259d70a33efff2bfb2_Chem%20Chem%20Safari%20-%20Recommended%20Rates%202026.pdf (Chem Chem 2026 rates)
+- https://www.boi.org.il/en/economic-roles/financial-markets/exchange-rates/ (USD/ILS 3.258, 02/12/2026)
+- https://zanzibarguides.com/where-to-stay/zuri-zanzibar (Zuri third-party rates)
+- https://rdap.verisign.com/com/v1/domain/<name> (.com availability, 08-Brand/rdap-com-check-2026-12-03.txt)
+
+## Web searches run (Firecrawl)
+- `"Nyikara" OR "Kaharia" OR "Serengara" company brand`
+- `"Serenora" brand OR trademark OR hotel OR travel`
+- `2026 2027 rack rates per person per night Tarangire Treetops Elewana Serengeti Migration Camp Arusha Coffee Lodge`
+- `Abercrombie & Kent Tanzania tailor-made safari from per person; Black Tomato Tanzania safari price; Micato Tanzania; Thomson Safaris price`
+- `Abercrombie Kent Tanzania private safari price per person Black Tomato Tanzania Scott Dunn Tanzania safari from £`
+- `Chem Chem lodge Tarangire rates per person 2026 OR Gran Melia Arusha rate per night OR Lemala Ngorongoro rates 2026`
+- `Coastal Aviation scheduled flight fares 2026 2027 Arusha Seronera Kogatende Zanzibar per person`
+- `EWA safari טנזניה OR "אקו טיולי שטח" טנזניה OR דקה 90 טנזניה ספארי`
+- `Go2Africa Tanzania safari Zanzibar "per person" price 2026 Audley Travel Tanzania trip price Extraordinary Journeys Tanzania`
+- `Serengeti hot air balloon safari price 2026 per person Serengeti Balloon Safaris`
+- `TANAPA park fees 2026 2027 Serengeti concession fee Ngorongoro crater service fee per vehicle`
+- `Tanzania visa Israeli passport holders 2026 eVisa fee yellow fever requirement Zanzibar insurance mandatory`
+- `USD ILS exchange rate Bank of Israel representative rate December 2026`
+- `Zuri Zanzibar rates 2026 per night villa OR "Meliá Zanzibar" price per night OR "The Residence Zanzibar" rates`
+- `andBeyond Ngorongoro Crater Lodge rate per person per night 2026 Four Seasons Safari Lodge Serengeti price`
+- `luxury private Tanzania safari Zanzibar 12 days itinerary price per person`
+- `ארקיע טיסה ישירה קילימנג'רו 2026 ימי טיסה`
+- `טיסה ישירה תל אביב קילימנג'רו זנזיבר 2026 חברת תעופה`
+- `ספארי בטנזניה טיול מאורגן מחיר זנזיבר`
+- `ספארי טנזניה בר מצווה טיול משפחות OR "ספארי בטנזניה" משרד נסיעות`
+- `ספארי פרטי יוקרה טנזניה טיול בהתאמה אישית`
+- `רישיון סוכן נסיעות משרד התיירות חוק שירותי תיירות סוכנות נסיעות רישום דרישות ערבות`
+
+## Competitor sources (83)
+- IL01 Sima Safari: https://simasafari.com/he
+- IL02 TRYIT: https://www.tryit.co.il/tanzania-zanzibar/
+- IL03 Zanzibar.co.il: https://www.zanzibar.co.il/safari/
+- IL04 My-Trip / Tanzania Trip: https://tanzania-trip.co.il/
+- IL05 Geographic Society (Geotours): https://www.geotours.co.il/organized_tours/africa/tanzania/
+- IL06 Discovery (Discovery Tiyul Olami): https://www.discoveryt.co.il/
+- IL07 Another World (Olam Acher): https://www.another-world.co.il/tanzania
+- IL08 Ish HaOlam: https://www.ish-haolam.co.il/
+- IL09 Pegasus (Rosh Acher): https://www.pegasusisrael.co.il/
+- IL10 Private Trip: https://www.private-trip.co.il/
+- IL11 Eshet Tours: https://www.eshet.com/organized/africa/zanzibar/
+- IL12 Drahim Travel: https://www.drahim.co.il/
+- IL13 Senior / Geographic seniors: https://www.senior.co.il/
+- IL14 African Safaris: https://africansafaris.co.il/
+- IL15 Muscat Boutique Trips: https://www.muscat.co.il/destination/tanzania/
+- IL16 MSpirit: https://mspirit.co.il/
+- IL17 Sights Safari: https://www.sightsafari.com/
+- IL18 Kiwoito Africa Safaris (Hebrew site): https://www.kiwoitoafricasafaris.com/iw/
+- IL19 Traveller Tours: https://www.travellertours.co.il/
+- IL20 Megalim Olam: https://www.megalimolam.com/tanzania-private
+- IL21 Ayala Geographic: https://www.ayalageo.co.il/
+- IL22 EWA Safari Outfitters (Hebrew site): https://www.theextremewilderness.com/he
+- IL23 Eco Tiyulei Shetach: https://www.eco.co.il/
+- IL24 Roa Olam: https://roaolam.com/
+- IL25 Micha Korkus: https://michakorkus.co.il/
+- IL26 Travel With Rachel: https://travelwithrachel.co.il/
+- IL27 Kishrey Teufa: https://www.kishrey-teufa.co.il/
+- IL28 Yeadim Tours: https://yeadimtours.com/
+- IL29 GoEast: https://goeast.co.il/
+- IL30 Israir (packages): https://www.israir.co.il/en/Flights/Tanzania/Zanzibar
+- IL31 Arkia (packages): https://www.arkia.co.il/
+- INT01 Abercrombie & Kent: https://www.abercrombiekent.com/destinations/africa/tanzania
+- INT02 Black Tomato: https://www.blacktomato.com/us/destinations/tanzania/
+- INT03 Scott Dunn: https://www.scottdunn.com/us/tanzania
+- INT04 andBeyond: https://www.andbeyond.com/
+- INT05 Singita: https://singita.com/
+- INT06 Wilderness: https://www.wildernessdestinations.com/
+- INT07 Extraordinary Journeys: https://www.extraordinaryjourneys.com/
+- INT08 Go2Africa: https://www.go2africa.com/
+- INT09 Asilia Africa: https://www.asiliaafrica.com/
+- INT10 The Luxury Africa (DMC): https://theluxuryafrica.com/
+- INT11 Audley Travel: https://www.audleytravel.com/tanzania/tours
+- INT12 Ker & Downey Africa: https://ker-downeyafrica.com/trips/tanzania-zanzibar-safari/
+- INT13 Micato Safaris: https://www.micato.com/
+- INT14 Thomson Safaris: https://thomsonsafaris.com/
+- INT15 Virtuoso (network): https://www.virtuoso.com/
+- INT16 Trunk Trails Safaris: https://trunktrailssafaris.com/
+- INT17 Duma Explorer: https://www.dumaexplorer.com/
+- INT18 Lion King Adventures: https://www.safaribookings.com/tours/t32370
+- INT19 African Big Cats Safaris: https://www.safaribookings.com/tours/t115186
+- INT20 Bald Eagle Safaris: https://www.safaribookings.com/tours/t123171
+- INT21 Taswira Africa Safaris: https://www.safaribookings.com/tours/t123805
+- INT22 Serengeti Mufasa Tours: https://www.safaribookings.com/tours/t107669
+- INT23 Maramatta Safaris: https://www.safaribookings.com/tours/t70095
+- INT24 Uwanda Tours: https://www.safaribookings.com/tours/t41272
+- INT25 GetSafariTours: https://www.getsafaritours.com/
+- INT26 No Middleman Tours: https://nomiddlemantours.com/
+- INT27 Kilipori Safaris: https://www.kiliporisafaris.com/
+- INT28 My Tanzania Safari: https://mytanzaniasafari.com/
+- INT29 African Travels: https://africantravels.com/
+- INT30 View Africa Safari Experts: https://www.viewafricasafariexperts.com/
+- INT31 Swift Africa Safaris: https://www.swiftafricasafaris.com/
+- INT32 Wakati Safaris: https://wakatisafarisadventure.com/
+- INT33 Extra Miles Unique Adventures: https://extramilesuniqueadventures.co.ke/
+- INT34 Elewana Collection: https://www.elewanacollection.com/
+- INT35 Nomad Tanzania: https://www.nomad-tanzania.com/
+- INT36 Lemala Camps & Lodges: https://www.lemalacamps.com/
+- INT37 Four Seasons Serengeti: https://www.fourseasons.com/serengeti/
+- INT38 Rhino Africa: https://www.rhinoafrica.com/
+- INT39 Expert Africa: https://www.expertafrica.com/
+- INT40 Natural World Safaris: https://www.naturalworldsafaris.com/
+- INT41 Journeys by Design: https://www.journeysbydesign.com/
+- INT42 Cazenove+Loyd: https://www.cazloyd.com/
+- INT43 Steppes Travel: https://www.steppestravel.com/
+- INT44 Mahlatini: https://www.mahlatini.com/
+- INT45 Aardvark Safaris: https://www.aardvarksafaris.com/
+- INT46 Zicasso: https://www.zicasso.com/
+- INT47 SafariBookings (marketplace): https://www.safaribookings.com/tours/zanzibar
+- INT48 TripAdvisor experiences: https://www.tripadvisor.com/
+- INT49 GetYourGuide (tailor-made safari): https://www.getyourguide.com/
+- INT50 Odysseys Unlimited: https://www.odysseys-unlimited.com/
+- INT51 Altezza Travel: https://altezzatravel.com/
+- INT52 Tanda Afrika Safari: https://www.facebook.com/tandaafrikasafaricompany
+
+## Supplier websites (109) – liveness checked automatically, see 03-Suppliers/supplier-directory.csv
+
+## Official / health sources linked on the site
+- https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania
+- https://www.who.int/health-topics/travel-and-health
+- https://visa.immigration.go.tz/
+- https://www.gov.il/he/departments/topics/travel-warnings
+- https://www.gov.il/he/departments/guides/vaccines-for-travelers-abroad
+
+## Tools that returned no data
+- Semrush keyword_research: 0 API units. OpenSEO get_keyword_metrics: insufficient credits.

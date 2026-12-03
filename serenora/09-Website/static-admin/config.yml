@@ -1,0 +1,16 @@
+# Decap CMS (free, Git-based) – edit site content without code. Enable at launch with GitHub OAuth (Cloudflare or Netlify).
+backend: { name: github, repo: OWNER/REPO, branch: main, base_url: https://AUTH-ENDPOINT }
+media_folder: serenora/09-Website/src/assets/img/uploads
+public_folder: /assets/img/uploads
+collections:
+  - name: faq
+    label: FAQ (he/en)
+    files:
+      - { label: Shared content (FAQ, itinerary, seasons), name: shared, file: serenora/09-Website/src/content/shared.js, fields: [{ label: Note, name: note, widget: string, default: "Edit via code until content is moved to JSON (planned)" }] }
+  - name: guides
+    label: Guides
+    folder: serenora/09-Website/src/content/guides
+    create: true
+    i18n: true
+    fields: [{ label: Title, name: title, widget: string }, { label: Description, name: description, widget: text }, { label: Body, name: body, widget: markdown }, { label: Checked on, name: checked, widget: datetime }]
+i18n: { structure: multiple_folders, locales: [he, en], default_locale: he }
