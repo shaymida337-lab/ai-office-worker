@@ -1,0 +1,18 @@
+{
+  "quote_id": "Q-0001",
+  "version": 1,
+  "lang": "he",
+  "date": "2026-12-05",
+  "valid_until": "2026-12-19",
+  "client": "SAMPLE – זוג לדוגמה",
+  "travellers": { "adults": 2, "children": 0 },
+  "journey": "NY05",
+  "tier": "signature",
+  "travel_dates": "10–21.08.2027",
+  "advisor": "NYIKARA",
+  "price": { "verified": false, "total_ils": null, "per_person_ils": null, "basis": "" },
+  "owner_approved": false,
+  "flights": "מוצעות בנפרד דרך סוכן כרטוס מורשה",
+  "payment_schedule_pct": [30, 70],
+  "personal_note": "שמחנו להכיר. זו טיוטת מסלול לפי מה שסיפרתם בשיחה."
+}
