@@ -32,7 +32,8 @@
       // A lodge sheet may name its seasons differently. Fall back in a fixed order.
       pps = l.pps.mid ?? l.pps.high ?? Object.values(l.pps)[0];
     }
-    if (l.uplift_to_2027) pps = pps * (1 + l.uplift_to_2027);
+    // Rate sheets that expire mid-2027 get an estimated uplift from `uplift_from_month` on (else for the whole year).
+    if (l.uplift_to_2027 && (!l.uplift_from_month || month >= l.uplift_from_month)) pps = pps * (1 + l.uplift_to_2027);
     return { lodge: l, season, pps };
   }
 
@@ -67,7 +68,7 @@
     if (!tier) throw new Error('Unknown tier ' + input.tier);
     const month = Number(input.month);
     const travellers = input.travellers;
-    const opt = Object.assign({ balloon: true, bushDinner: input.tier === 'ultra', netScenario: false }, input.options || {});
+    const opt = Object.assign({ balloon: true, bushDinner: input.tier === 'ultra' || !!tier.bush_dinner, netScenario: false }, input.options || {});
     const lines = [];
     const add = (group, label, amount, status, note) => lines.push({ group, label, amount: round(amount), status, note: note || '' });
     const zone = rates.migration_zone_by_month[String(month)];
@@ -77,13 +78,21 @@
     const netFactor = opt.netScenario ? 1 - rates.assumed_net_discount_vs_rack.value : 1;
 
     // 1) Accommodation
+    const N = Object.assign({}, rates.nights, tier.nights || {});
     const stayKeys = Object.entries(tier.stays).map(([area, v]) => [area, typeof v === 'string' ? v : v[zone]]);
-    for (const [area, key] of stayKeys) {
-      const nights = rates.nights[area];
-      const { lodge, season, pps } = lodgeRate(rates, key, month);
-      if (lodge.closed_months && lodge.closed_months.includes(month)) {
-        add('Accommodation', `${lodge.name} – CLOSED in this month. Pick an alternative.`, 0, 'estimate', 'closed');
+    const used = {};
+    for (let [area, key] of stayKeys) {
+      const nights = N[area];
+      if (!nights) continue;
+      const planned = rates.lodges[key];
+      if (planned && planned.closed_months && planned.closed_months.includes(month)) {
+        if (planned.closed_substitute) {
+          add('Accommodation', `${planned.name} is closed in this month → priced with ${rates.lodges[planned.closed_substitute].name}`, 0, 'estimate', 'substituted');
+          key = planned.closed_substitute;
+        } else add('Accommodation', `${planned.name} – CLOSED in this month. Pick an alternative.`, 0, 'estimate', 'closed');
       }
+      used[area] = key;
+      const { lodge, season, pps } = lodgeRate(rates, key, month);
       let total = 0;
       for (const f of occupancyFactors(lodge, travellers)) total += f.flat != null ? f.flat : pps * f.f;
       total *= nights * (lodge.status === 'rack_published' ? netFactor : 1);
@@ -100,19 +109,21 @@
     const concBand = seasonFor(rates, 'serengeti_np_concession', month);
     const tarBand = serBand; // Tarangire uses the same high/low windows as Serengeti entry
     let tar = 0, ncaa = 0, ser = 0, conc = 0;
+    const ngLodge = rates.lodges[used.ngorongoro || tier.stays.ngorongoro];
+    const ncaaDays = ngLodge && ngLodge.inside_ncaa ? (N.ngorongoro || 0) + 1 : 2;
     for (const t of travellers) {
       if (isFreePark(t.age)) continue;
       const child = isChildPark(t.age);
-      tar += 2 * (child ? pf.tarangire_entry.child : parkAdult(pf.tarangire_entry, tarBand));
-      ncaa += 2 * (child ? pf.ncaa_entry.child : pf.ncaa_entry.adult); // crater day plus transit day to Serengeti
-      ser += 3 * (child ? pf.serengeti_entry.child : parkAdult(pf.serengeti_entry, serBand));
-      conc += 3 * (child ? pf.serengeti_concession.child : parkAdult(pf.serengeti_concession, concBand));
+      tar += Math.max(1, N.tarangire || 0) * (child ? pf.tarangire_entry.child : parkAdult(pf.tarangire_entry, tarBand));
+      ncaa += ncaaDays * (child ? pf.ncaa_entry.child : pf.ncaa_entry.adult); // crater day plus transit day; a camp inside the NCA pays per 24h
+      ser += N.serengeti * (child ? pf.serengeti_entry.child : parkAdult(pf.serengeti_entry, serBand));
+      conc += N.serengeti * (child ? pf.serengeti_concession.child : parkAdult(pf.serengeti_concession, concBand));
     }
-    add('Park & conservation fees', 'Tarangire NP entry × 2 days', tar, pf.tarangire_entry.status);
-    add('Park & conservation fees', 'Ngorongoro CA entry × 2 (crater day + transit)', ncaa, pf.ncaa_entry.status);
-    add('Park & conservation fees', `Serengeti NP entry × 3 (${serBand})`, ser, pf.serengeti_entry.status);
-    add('Park & conservation fees', `Serengeti concession × 3 nights (${concBand})`, conc, pf.serengeti_concession.status);
-    const craterIncluded = rates.lodges[tier.stays.ngorongoro].includes_crater_fee;
+    add('Park & conservation fees', `Tarangire NP entry × ${Math.max(1, N.tarangire || 0)} day(s)`, tar, pf.tarangire_entry.status);
+    add('Park & conservation fees', `Ngorongoro CA entry × ${ncaaDays} (${ncaaDays > 2 ? 'camp inside the NCA' : 'crater day + transit'})`, ncaa, pf.ncaa_entry.status);
+    add('Park & conservation fees', `Serengeti NP entry × ${N.serengeti} (${serBand})`, ser, pf.serengeti_entry.status);
+    add('Park & conservation fees', `Serengeti concession × ${N.serengeti} nights (${concBand})`, conc, pf.serengeti_concession.status);
+    const craterIncluded = rates.lodges[used.ngorongoro || tier.stays.ngorongoro].includes_crater_fee;
     if (!craterIncluded) add('Park & conservation fees', `Ngorongoro crater service fee × ${vehicles} vehicle(s)`, pf.crater_service_fee_per_vehicle.amount * vehicles, pf.crater_service_fee_per_vehicle.status);
     add('Park & conservation fees', `Vehicle entry × ${rates.ground.safari_days} days × ${vehicles}`, pf.vehicle_entry_per_day.amount * rates.ground.safari_days * vehicles, pf.vehicle_entry_per_day.status);
 
@@ -120,16 +131,17 @@
     const g = rates.ground;
     add('Private guide & vehicle', `Private Land Cruiser + senior guide × ${g.safari_days} days × ${vehicles}`, g.private_vehicle_guide_per_day.amount * g.safari_days * vehicles, g.private_vehicle_guide_per_day.status);
     add('Transfers', `JRO → Arusha private transfer × ${vehicles}`, g.jro_arusha_transfer_per_vehicle.amount * vehicles, g.jro_arusha_transfer_per_vehicle.status);
-    const zanzibarLodge = rates.lodges[tier.stays.zanzibar];
+    const zanzibarLodge = rates.lodges[used.zanzibar || tier.stays.zanzibar];
     if (!zanzibarLodge.includes_transfers) add('Transfers', `Zanzibar airport ⇄ resort × 2 × ${vehicles}`, g.znz_transfers_per_vehicle_each_way.amount * 2 * vehicles, g.znz_transfers_per_vehicle_each_way.status);
-    add('Park & conservation fees', 'Zanzibar infrastructure tax', g.zanzibar_infra_tax_pppn.amount * rates.nights.zanzibar * travellers.length, g.zanzibar_infra_tax_pppn.status);
+    add('Park & conservation fees', 'Zanzibar infrastructure tax', g.zanzibar_infra_tax_pppn.amount * N.zanzibar * travellers.length, g.zanzibar_infra_tax_pppn.status);
 
     // 4) Flights
     const f = rates.flights;
     const cabin = opt.cabin || tier.intl_cabin;
     const intl = f.intl_open_jaw_TLV_JRO_ZNZ_TLV[cabin];
     const intlTotal = travellers.reduce((s, t) => s + (t.age < 12 ? intl.adult * intl.child_factor : intl.adult), 0);
-    add('Flights', `International open-jaw TLV→JRO / ZNZ→TLV (${cabin}) incl. baggage`, intlTotal, intl.status, intl.note);
+    // landOnly: the land package a travel agent abroad buys (no flights from Israel).
+    if (!opt.landOnly) add('Flights', `International open-jaw TLV→JRO / ZNZ→TLV (${cabin}) incl. baggage`, intlTotal, intl.status, intl.note);
     add('Flights', 'Scheduled light aircraft Serengeti → Zanzibar', travellers.reduce((s, t) => s + (t.age < 12 ? f.serengeti_to_zanzibar.child : f.serengeti_to_zanzibar.adult), 0), f.serengeti_to_zanzibar.status);
     if (zone === 'north') {
       add('Flights', 'Fly-in Manyara → Kogatende (northern Serengeti, river crossings)', travellers.reduce((s, t) => s + (t.age < 12 ? f.manyara_to_kogatende.child : f.manyara_to_kogatende.adult), 0), f.manyara_to_kogatende.status);
@@ -164,7 +176,7 @@
 
     // Margin: target % of the sell price, clamped to the ILS band per booking.
     const fx = rates._meta.fx.USD_ILS;
-    const mp = rates.margin_policy[input.tier];
+    const mp = rates.margin_policy[input.tier] || rates.margin_policy[tier.margin_policy || 'luxury'];
     let marginUSD = costBeforeProcessing / (1 - mp.target_pct) - costBeforeProcessing;
     const marginILSraw = marginUSD * fx;
     const marginILS = Math.min(Math.max(marginILSraw, mp.min_ils_per_booking), mp.max_ils_per_booking);
@@ -178,7 +190,7 @@
     for (const k of Object.keys(statusWeight)) statusWeight[k] = round(statusWeight[k] / direct);
 
     return {
-      tier: input.tier, month, zone, vehicles, travellers: travellers.length,
+      tier: input.tier, month, zone, vehicles, travellers: travellers.length, stays: used, nights: N,
       lines,
       totals: {
         direct_cost_usd: round(direct),

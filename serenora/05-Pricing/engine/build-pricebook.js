@@ -14,7 +14,7 @@ const parties = {
 const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const rows = [['tier','party','month','zone','pax','direct_cost_usd','total_cost_usd','sell_usd','sell_ils','sell_ils_pp','margin_ils','margin_pct','share_rack_published','share_third_party','share_estimate','scenario']];
 for (const scenario of ['rack', 'net_hypothesis']) {
-  for (const tier of ['luxury', 'ultra']) for (const [pname, tr] of Object.entries(parties)) for (let m = 1; m <= 12; m++) {
+  for (const tier of Object.keys(rates.tiers)) for (const [pname, tr] of Object.entries(parties)) for (let m = 1; m <= 12; m++) {
     const q = quote(rates, { tier, month: m, travellers: tr, options: { netScenario: scenario !== 'rack' } });
     const c = q.confidence;
     rows.push([tier, pname, months[m-1], q.zone, tr.length, q.totals.direct_cost_usd, q.totals.total_cost_usd, q.totals.sell_usd, q.totals.sell_ils, q.totals.sell_ils_per_person, q.totals.margin_ils, q.totals.margin_pct_of_sell, c.rack_published||0, c.public_third_party||0, c.estimate||0, scenario]);

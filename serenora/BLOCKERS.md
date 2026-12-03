@@ -13,6 +13,9 @@
 | B10 | No licensed photography | Site uses illustrations | Lodge media-kit permission (in RFQs) or licence | Owner |
 | B11 | Google Business Profile not eligible (no customer-facing address) | Local SEO channel unavailable | Real business address, if any | Owner |
 | B12 | Social handles not checked (bot-blocked) | Handle risk | Manual check | Owner |
-| B13 | Closed months (Chem Chem Apr, Zuri May) priced without substitute | Apr–May prices understated | Price alternatives after RFQ | Us, after B1 |
+| B13 | ~~Closed months priced without substitute~~ RESOLVED 2026-12-03: substitutes priced (Treetops, Baraza, The Retreat). Lemala Ngorongoro TC / Kuria Hills closures are assumptions | — | Confirm with Lemala | Us, after B1 |
 | B14 | 10 supplier sites unreachable from the test environment | Unverified URLs | Manual check | Us |
 | B15 | Emergency line, DMC 24/7, evacuation cover not contracted | Cannot operate trips | Contracts after B4 | Owner |
+| B16 | List of the 20 suppliers already contacted from hello@aut8.co.il not received | All inquiries on HOLD | Send the list → contacted-aut8.csv → dedupe_and_tag.py | Owner |
+| B17 | 0% NET verified; Lemala sheet valid only to 31 May 2027 | Real margin unknown; Jun–Dec 2027 +5% estimate | RFQ after B16 and approval | Owner |
+| B18 | VAT / licensing treatment of the margin not confirmed | Up to 18% of margin | Accountant opinion | Owner |

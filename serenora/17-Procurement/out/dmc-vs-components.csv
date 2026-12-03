@@ -1,0 +1,10 @@
+tier,month,components_at_rack,components_at_net20,dmc_package_modelled,lodging_share_pct
+luxury,Feb,27263,23322,26133,72
+luxury,Apr,22148,19212,21406,66
+luxury,Aug,32186,27534,30976,72
+signature,Feb,24235,20987,23448,67
+signature,Apr,16683,14899,16446,53
+signature,Aug,29713,25643,28801,68
+smart,Feb,22864,19895,22192,65
+smart,Apr,16277,14604,16107,51
+smart,Aug,26980,23466,26298,65

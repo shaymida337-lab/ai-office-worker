@@ -5,6 +5,20 @@
     "zone": "north",
     "vehicles": 1,
     "travellers": 2,
+    "stays": {
+      "arusha": "arusha_coffee_lodge_room",
+      "tarangire": "tarangire_treetops_gp",
+      "ngorongoro": "manor_ngorongoro_gp",
+      "serengeti": "serengeti_migration_camp_fb",
+      "zanzibar": "zuri_zanzibar"
+    },
+    "nights": {
+      "arusha": 1,
+      "tarangire": 2,
+      "ngorongoro": 2,
+      "serengeti": 3,
+      "zanzibar": 3
+    },
     "lines": [
       {
         "group": "Accommodation",
@@ -43,7 +57,7 @@
       },
       {
         "group": "Park & conservation fees",
-        "label": "Tarangire NP entry × 2 days",
+        "label": "Tarangire NP entry × 2 day(s)",
         "amount": 236,
         "status": "rack_published",
         "note": ""
@@ -201,6 +215,20 @@
     "zone": "south",
     "vehicles": 1,
     "travellers": 2,
+    "stays": {
+      "arusha": "arusha_coffee_lodge_room",
+      "tarangire": "tarangire_treetops_gp",
+      "ngorongoro": "manor_ngorongoro_gp",
+      "serengeti": "serengeti_pioneer_camp_fb",
+      "zanzibar": "zuri_zanzibar"
+    },
+    "nights": {
+      "arusha": 1,
+      "tarangire": 2,
+      "ngorongoro": 2,
+      "serengeti": 3,
+      "zanzibar": 3
+    },
     "lines": [
       {
         "group": "Accommodation",
@@ -239,7 +267,7 @@
       },
       {
         "group": "Park & conservation fees",
-        "label": "Tarangire NP entry × 2 days",
+        "label": "Tarangire NP entry × 2 day(s)",
         "amount": 236,
         "status": "rack_published",
         "note": ""
@@ -383,6 +411,20 @@
     "zone": "north",
     "vehicles": 1,
     "travellers": 2,
+    "stays": {
+      "arusha": "arusha_coffee_lodge_suite",
+      "tarangire": "chem_chem_lodge",
+      "ngorongoro": "andbeyond_crater_lodge",
+      "serengeti": "andbeyond_kleins_camp",
+      "zanzibar": "andbeyond_mnemba"
+    },
+    "nights": {
+      "arusha": 1,
+      "tarangire": 2,
+      "ngorongoro": 2,
+      "serengeti": 3,
+      "zanzibar": 3
+    },
     "lines": [
       {
         "group": "Accommodation",
@@ -428,7 +470,7 @@
       },
       {
         "group": "Park & conservation fees",
-        "label": "Tarangire NP entry × 2 days",
+        "label": "Tarangire NP entry × 2 day(s)",
         "amount": 236,
         "status": "rack_published",
         "note": ""
@@ -593,6 +635,20 @@
     "zone": "north",
     "vehicles": 1,
     "travellers": 4,
+    "stays": {
+      "arusha": "arusha_coffee_lodge_room",
+      "tarangire": "tarangire_treetops_gp",
+      "ngorongoro": "manor_ngorongoro_gp",
+      "serengeti": "serengeti_migration_camp_fb",
+      "zanzibar": "zuri_zanzibar"
+    },
+    "nights": {
+      "arusha": 1,
+      "tarangire": 2,
+      "ngorongoro": 2,
+      "serengeti": 3,
+      "zanzibar": 3
+    },
     "lines": [
       {
         "group": "Accommodation",
@@ -631,7 +687,7 @@
       },
       {
         "group": "Park & conservation fees",
-        "label": "Tarangire NP entry × 2 days",
+        "label": "Tarangire NP entry × 2 day(s)",
         "amount": 306.8,
         "status": "rack_published",
         "note": ""
@@ -789,6 +845,20 @@
     "zone": "south",
     "vehicles": 1,
     "travellers": 4,
+    "stays": {
+      "arusha": "arusha_coffee_lodge_room",
+      "tarangire": "tarangire_treetops_gp",
+      "ngorongoro": "manor_ngorongoro_gp",
+      "serengeti": "serengeti_pioneer_camp_fb",
+      "zanzibar": "zuri_zanzibar"
+    },
+    "nights": {
+      "arusha": 1,
+      "tarangire": 2,
+      "ngorongoro": 2,
+      "serengeti": 3,
+      "zanzibar": 3
+    },
     "lines": [
       {
         "group": "Accommodation",
@@ -827,7 +897,7 @@
       },
       {
         "group": "Park & conservation fees",
-        "label": "Tarangire NP entry × 2 days",
+        "label": "Tarangire NP entry × 2 day(s)",
         "amount": 306.8,
         "status": "rack_published",
         "note": ""
