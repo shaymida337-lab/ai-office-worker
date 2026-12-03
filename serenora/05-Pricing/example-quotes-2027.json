@@ -1,0 +1,968 @@
+{
+  "luxury_couple_aug": {
+    "tier": "luxury",
+    "month": 8,
+    "zone": "north",
+    "vehicles": 1,
+    "travellers": 2,
+    "lines": [
+      {
+        "group": "Accommodation",
+        "label": "Arusha Coffee Lodge – Plantation Room · 1N · high",
+        "amount": 858,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Tarangire Treetops – Tree House (Game Package) · 2N · high",
+        "amount": 5644,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking) · 2N · high",
+        "amount": 5796,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Serengeti Migration Camp – Safari Tent (Full Board) · 3N · high",
+        "amount": 6942,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Zuri Zanzibar – Bungalow / Suite (Half Board) · 3N · high",
+        "amount": 4020,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Tarangire NP entry × 2 days",
+        "amount": 236,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro CA entry × 2 (crater day + transit)",
+        "amount": 283.2,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti NP entry × 3 (high)",
+        "amount": 495.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti concession × 3 nights (high)",
+        "amount": 424.8,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Vehicle entry × 7 days × 1",
+        "amount": 140,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Private Land Cruiser + senior guide × 7 days × 1",
+        "amount": 2660,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "JRO → Arusha private transfer × 1",
+        "amount": 80,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "Zanzibar airport ⇄ resort × 2 × 1",
+        "amount": 190,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Zanzibar infrastructure tax",
+        "amount": 30,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "International open-jaw TLV→JRO / ZNZ→TLV (economy) incl. baggage",
+        "amount": 1900,
+        "status": "estimate",
+        "note": "TLV–ZNZ round trip seen at $616–1,142 (Skyscanner/Kayak, Dec 2026). Direct Arkia IZ625 TLV→JRO exists. An open-jaw ticket must be quoted by a ticketing partner."
+      },
+      {
+        "group": "Flights",
+        "label": "Scheduled light aircraft Serengeti → Zanzibar",
+        "amount": 1202,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "Fly-in Manyara → Kogatende (northern Serengeti, river crossings)",
+        "amount": 846,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Vehicle repositioning to the north × 1",
+        "amount": 450,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Serengeti balloon safari with champagne breakfast × 2",
+        "amount": 1320,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania visa (we arrange the e-Visa)",
+        "amount": 100,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania mandatory inbound insurance (from 1 Oct 2026)",
+        "amount": 88,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Air evacuation membership",
+        "amount": 90,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Concierge travel kit",
+        "amount": 140,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Hebrew 24/7 on-trip support",
+        "amount": 150,
+        "status": "estimate",
+        "note": ""
+      }
+    ],
+    "totals": {
+      "direct_cost_usd": 34085.6,
+      "fx_buffer_usd": 1022.57,
+      "contingency_usd": 681.71,
+      "processing_usd": 619.34,
+      "total_cost_usd": 36409.22,
+      "margin_usd": 4880.44,
+      "sell_usd": 41289.66,
+      "sell_ils": 134500,
+      "sell_ils_per_person": 67260,
+      "margin_ils": 15900,
+      "margin_pct_of_sell": 0.12
+    },
+    "confidence": {
+      "rack_published": 0.63,
+      "public_third_party": 0.21,
+      "estimate": 0.16
+    },
+    "fx": 3.258
+  },
+  "luxury_couple_feb": {
+    "tier": "luxury",
+    "month": 2,
+    "zone": "south",
+    "vehicles": 1,
+    "travellers": 2,
+    "lines": [
+      {
+        "group": "Accommodation",
+        "label": "Arusha Coffee Lodge – Plantation Room · 1N · mid",
+        "amount": 678,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Tarangire Treetops – Tree House (Game Package) · 2N · mid",
+        "amount": 4764,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking) · 2N · mid",
+        "amount": 4836,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Serengeti Pioneer Camp – Safari Tent (Full Board) · 3N · high",
+        "amount": 6306,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Zuri Zanzibar – Bungalow / Suite (Half Board) · 3N · mid",
+        "amount": 3120,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Tarangire NP entry × 2 days",
+        "amount": 236,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro CA entry × 2 (crater day + transit)",
+        "amount": 283.2,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti NP entry × 3 (high)",
+        "amount": 495.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti concession × 3 nights (low)",
+        "amount": 354,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Vehicle entry × 7 days × 1",
+        "amount": 140,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Private Land Cruiser + senior guide × 7 days × 1",
+        "amount": 2660,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "JRO → Arusha private transfer × 1",
+        "amount": 80,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "Zanzibar airport ⇄ resort × 2 × 1",
+        "amount": 190,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Zanzibar infrastructure tax",
+        "amount": 30,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "International open-jaw TLV→JRO / ZNZ→TLV (economy) incl. baggage",
+        "amount": 1900,
+        "status": "estimate",
+        "note": "TLV–ZNZ round trip seen at $616–1,142 (Skyscanner/Kayak, Dec 2026). Direct Arkia IZ625 TLV→JRO exists. An open-jaw ticket must be quoted by a ticketing partner."
+      },
+      {
+        "group": "Flights",
+        "label": "Scheduled light aircraft Serengeti → Zanzibar",
+        "amount": 1202,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Serengeti balloon safari with champagne breakfast × 2",
+        "amount": 1320,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania visa (we arrange the e-Visa)",
+        "amount": 100,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania mandatory inbound insurance (from 1 Oct 2026)",
+        "amount": 88,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Air evacuation membership",
+        "amount": 90,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Concierge travel kit",
+        "amount": 140,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Hebrew 24/7 on-trip support",
+        "amount": 150,
+        "status": "estimate",
+        "note": ""
+      }
+    ],
+    "totals": {
+      "direct_cost_usd": 29162.8,
+      "fx_buffer_usd": 874.88,
+      "contingency_usd": 583.26,
+      "processing_usd": 529.9,
+      "total_cost_usd": 31150.84,
+      "margin_usd": 4175.58,
+      "sell_usd": 35326.42,
+      "sell_ils": 115100,
+      "sell_ils_per_person": 57550,
+      "margin_ils": 13604,
+      "margin_pct_of_sell": 0.12
+    },
+    "confidence": {
+      "rack_published": 0.62,
+      "public_third_party": 0.21,
+      "estimate": 0.17
+    },
+    "fx": 3.258
+  },
+  "ultra_couple_aug": {
+    "tier": "ultra",
+    "month": 8,
+    "zone": "north",
+    "vehicles": 1,
+    "travellers": 2,
+    "lines": [
+      {
+        "group": "Accommodation",
+        "label": "Arusha Coffee Lodge – Plantation Suite · 1N · high",
+        "amount": 1172,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Chem Chem Lodge – Luxury Tented Suite · 2N · high",
+        "amount": 8001,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Chem Chem Lodge – Luxury Tented Suite – Conservation & community fee: US$210 pp per night (US$180 child under 15)",
+        "amount": 840,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "&Beyond Ngorongoro Crater Lodge – Suite · 2N · high",
+        "amount": 8600,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "&Beyond Klein's Camp · 3N · high",
+        "amount": 11700,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "&Beyond Mnemba Island – Banda · 3N · high",
+        "amount": 12600,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Tarangire NP entry × 2 days",
+        "amount": 236,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro CA entry × 2 (crater day + transit)",
+        "amount": 283.2,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti NP entry × 3 (high)",
+        "amount": 495.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti concession × 3 nights (high)",
+        "amount": 424.8,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro crater service fee × 1 vehicle(s)",
+        "amount": 295,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Vehicle entry × 7 days × 1",
+        "amount": 140,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Private Land Cruiser + senior guide × 7 days × 1",
+        "amount": 2660,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "JRO → Arusha private transfer × 1",
+        "amount": 80,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Zanzibar infrastructure tax",
+        "amount": 30,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "International open-jaw TLV→JRO / ZNZ→TLV (business) incl. baggage",
+        "amount": 7800,
+        "status": "estimate",
+        "note": "No direct business cabin. Connects via ADD/IST/DOH. Must be quoted."
+      },
+      {
+        "group": "Flights",
+        "label": "Scheduled light aircraft Serengeti → Zanzibar",
+        "amount": 1202,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "Fly-in Manyara → Kogatende (northern Serengeti, river crossings)",
+        "amount": 846,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Vehicle repositioning to the north × 1",
+        "amount": 450,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Serengeti balloon safari with champagne breakfast × 2",
+        "amount": 1320,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Private bush dinner (group)",
+        "amount": 750,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania visa (we arrange the e-Visa)",
+        "amount": 100,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania mandatory inbound insurance (from 1 Oct 2026)",
+        "amount": 88,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Air evacuation membership",
+        "amount": 90,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Concierge travel kit",
+        "amount": 140,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Hebrew 24/7 on-trip support",
+        "amount": 150,
+        "status": "estimate",
+        "note": ""
+      }
+    ],
+    "totals": {
+      "direct_cost_usd": 60493.6,
+      "fx_buffer_usd": 1814.81,
+      "contingency_usd": 1209.87,
+      "processing_usd": 1099.19,
+      "total_cost_usd": 64617.47,
+      "margin_usd": 8661.58,
+      "sell_usd": 73279.05,
+      "sell_ils": 238700,
+      "sell_ils_per_person": 119370,
+      "margin_ils": 28219,
+      "margin_pct_of_sell": 0.12
+    },
+    "confidence": {
+      "rack_published": 0.22,
+      "estimate": 0.73,
+      "public_third_party": 0.05
+    },
+    "fx": 3.258
+  },
+  "luxury_barmitzvah_jul": {
+    "tier": "luxury",
+    "month": 7,
+    "zone": "north",
+    "vehicles": 1,
+    "travellers": 4,
+    "lines": [
+      {
+        "group": "Accommodation",
+        "label": "Arusha Coffee Lodge – Plantation Room · 1N · high",
+        "amount": 1501.5,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Tarangire Treetops – Tree House (Game Package) · 2N · high",
+        "amount": 9877,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking) · 2N · high",
+        "amount": 10143,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Serengeti Migration Camp – Safari Tent (Full Board) · 3N · high",
+        "amount": 12148.5,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Zuri Zanzibar – Bungalow / Suite (Half Board) · 3N · high",
+        "amount": 7035,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Tarangire NP entry × 2 days",
+        "amount": 306.8,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro CA entry × 2 (crater day + transit)",
+        "amount": 377.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti NP entry × 3 (high)",
+        "amount": 637.2,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti concession × 3 nights (high)",
+        "amount": 495.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Vehicle entry × 7 days × 1",
+        "amount": 140,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Private Land Cruiser + senior guide × 7 days × 1",
+        "amount": 2660,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "JRO → Arusha private transfer × 1",
+        "amount": 80,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "Zanzibar airport ⇄ resort × 2 × 1",
+        "amount": 190,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Zanzibar infrastructure tax",
+        "amount": 60,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "International open-jaw TLV→JRO / ZNZ→TLV (economy) incl. baggage",
+        "amount": 3800,
+        "status": "estimate",
+        "note": "TLV–ZNZ round trip seen at $616–1,142 (Skyscanner/Kayak, Dec 2026). Direct Arkia IZ625 TLV→JRO exists. An open-jaw ticket must be quoted by a ticketing partner."
+      },
+      {
+        "group": "Flights",
+        "label": "Scheduled light aircraft Serengeti → Zanzibar",
+        "amount": 2404,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "Fly-in Manyara → Kogatende (northern Serengeti, river crossings)",
+        "amount": 1692,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Vehicle repositioning to the north × 1",
+        "amount": 450,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Serengeti balloon safari with champagne breakfast × 4",
+        "amount": 2640,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania visa (we arrange the e-Visa)",
+        "amount": 200,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania mandatory inbound insurance (from 1 Oct 2026)",
+        "amount": 176,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Air evacuation membership",
+        "amount": 180,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Concierge travel kit",
+        "amount": 280,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Hebrew 24/7 on-trip support",
+        "amount": 150,
+        "status": "estimate",
+        "note": ""
+      }
+    ],
+    "totals": {
+      "direct_cost_usd": 57624.2,
+      "fx_buffer_usd": 1728.73,
+      "contingency_usd": 1152.48,
+      "processing_usd": 1014.89,
+      "total_cost_usd": 61520.3,
+      "margin_usd": 6138.74,
+      "sell_usd": 67659.03,
+      "sell_ils": 220400,
+      "sell_ils_per_person": 55110,
+      "margin_ils": 20000,
+      "margin_pct_of_sell": 0.09
+    },
+    "confidence": {
+      "rack_published": 0.65,
+      "public_third_party": 0.22,
+      "estimate": 0.13
+    },
+    "fx": 3.258
+  },
+  "luxury_family_dec": {
+    "tier": "luxury",
+    "month": 12,
+    "zone": "south",
+    "vehicles": 1,
+    "travellers": 4,
+    "lines": [
+      {
+        "group": "Accommodation",
+        "label": "Arusha Coffee Lodge – Plantation Room · 1N · high",
+        "amount": 858,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Tarangire Treetops – Tree House (Game Package) · 2N · high",
+        "amount": 5644,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking) · 2N · high",
+        "amount": 5796,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Serengeti Pioneer Camp – Safari Tent (Full Board) · 3N · high",
+        "amount": 6306,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Accommodation",
+        "label": "Zuri Zanzibar – Bungalow / Suite (Half Board) · 3N · high",
+        "amount": 6030,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Tarangire NP entry × 2 days",
+        "amount": 306.8,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Ngorongoro CA entry × 2 (crater day + transit)",
+        "amount": 377.6,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti NP entry × 3 (high)",
+        "amount": 637.2,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Serengeti concession × 3 nights (low)",
+        "amount": 424.8,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Vehicle entry × 7 days × 1",
+        "amount": 140,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Private guide & vehicle",
+        "label": "Private Land Cruiser + senior guide × 7 days × 1",
+        "amount": 2660,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "JRO → Arusha private transfer × 1",
+        "amount": 80,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Transfers",
+        "label": "Zanzibar airport ⇄ resort × 2 × 1",
+        "amount": 190,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Park & conservation fees",
+        "label": "Zanzibar infrastructure tax",
+        "amount": 60,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Flights",
+        "label": "International open-jaw TLV→JRO / ZNZ→TLV (economy) incl. baggage",
+        "amount": 3420,
+        "status": "estimate",
+        "note": "TLV–ZNZ round trip seen at $616–1,142 (Skyscanner/Kayak, Dec 2026). Direct Arkia IZ625 TLV→JRO exists. An open-jaw ticket must be quoted by a ticketing partner."
+      },
+      {
+        "group": "Flights",
+        "label": "Scheduled light aircraft Serengeti → Zanzibar",
+        "amount": 2162,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Experiences",
+        "label": "Serengeti balloon safari with champagne breakfast × 4",
+        "amount": 2640,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania visa (we arrange the e-Visa)",
+        "amount": 200,
+        "status": "rack_published",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Tanzania mandatory inbound insurance (from 1 Oct 2026)",
+        "amount": 176,
+        "status": "public_third_party",
+        "note": ""
+      },
+      {
+        "group": "Entry, visa & protection",
+        "label": "Air evacuation membership",
+        "amount": 180,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Concierge travel kit",
+        "amount": 280,
+        "status": "estimate",
+        "note": ""
+      },
+      {
+        "group": "Service",
+        "label": "Hebrew 24/7 on-trip support",
+        "amount": 150,
+        "status": "estimate",
+        "note": ""
+      }
+    ],
+    "totals": {
+      "direct_cost_usd": 38718.4,
+      "fx_buffer_usd": 1161.55,
+      "contingency_usd": 774.37,
+      "processing_usd": 703.52,
+      "total_cost_usd": 41357.84,
+      "margin_usd": 5543.77,
+      "sell_usd": 46901.62,
+      "sell_ils": 152800,
+      "sell_ils_per_person": 38200,
+      "margin_ils": 18062,
+      "margin_pct_of_sell": 0.12
+    },
+    "confidence": {
+      "rack_published": 0.53,
+      "public_third_party": 0.29,
+      "estimate": 0.17
+    },
+    "fx": 3.258
+  }
+}

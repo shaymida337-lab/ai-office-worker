@@ -1,0 +1,84 @@
+id,market,name,url,model,tanzania_focus,private_luxury_relevance,observed_price_signal,checked_on,evidence_status,notes
+IL01,IL,Sima Safari,https://simasafari.com/he,Local operator with Hebrew site; packages + tailor-made,High,Mid,"Safari+Zanzibar direct flight: $2,490 pp (2 pax/vehicle) to $2,050 pp (6 pax)",2026-12-03,Search snippet,Prices per person by vehicle occupancy – transparent model
+IL02,IL,TRYIT,https://www.tryit.co.il/tanzania-zanzibar/,Israeli organized groups + tailor-made,High,Mid,"Group departures from $3,500 pp; article states 10-day trips 17,000–28,000 ILS pp",2026-12-03,Search snippet,Claims 20 years in Africa; strong SEO content (price articles)
+IL03,IL,Zanzibar.co.il,https://www.zanzibar.co.il/safari/,Private driver/guide safari + Zanzibar,High,Mid,Not captured,2026-12-03,Search snippet,Niche domain authority on Zanzibar
+IL04,IL,My-Trip / Tanzania Trip,https://tanzania-trip.co.il/,Organized + private; 'Tanzanzibar Premium' 8d/7n,High,Mid-High,"Child discounts $350–$500; premium product exists (price on request)",2026-12-03,Search snippet,Runs bar/bat mitzvah departures
+IL05,IL,Geographic Society (Geotours),https://www.geotours.co.il/organized_tours/africa/tanzania/,Organized groups incl. 'Tanzania Premium',High,Mid,Not captured; visa $50 listed as excluded,2026-12-03,Search snippet,Strong brand trust; direct flights; 10-day calving-season route
+IL06,IL,Discovery (Discovery Tiyul Olami),https://www.discoveryt.co.il/,Organized kosher 8d/7n,Mid,Low,Not captured,2026-12-03,Search snippet,Kosher niche; half board + sandwiches
+IL07,IL,Another World (Olam Acher),https://www.another-world.co.il/tanzania,Organized + independent; tiered routes,High,Mid-High,"9-day routes $5,690–$7,490; 'Luxury' Tanzania+Zanzibar $7,490 (Mar); Sukkot luxury $7,290",2026-12-03,Search snippet + page metadata (product:price 7490 USD),Most structured tiering in IL market (Attractive/Effective/Best/Luxury)
+IL08,IL,Ish HaOlam,https://www.ish-haolam.co.il/,Small-group 8-day Tanzania+Zanzibar,Mid,Mid,"$3,300 pp (4 pax) / $3,430 pp (2 pax)",2026-12-03,Search snippet,
+IL09,IL,Pegasus (Rosh Acher),https://www.pegasusisrael.co.il/,Organized groups,Mid,Low,Not captured,2026-12-03,Search snippet,Enters Serengeti via Zanzibar flight on day 2
+IL10,IL,Private Trip,https://www.private-trip.co.il/,Private self-drive/driver packages,Mid,Mid,Not captured,2026-12-03,Search snippet,7+3 days format
+IL11,IL,Eshet Tours,https://www.eshet.com/organized/africa/zanzibar/,Large organized operator,Mid,Low,Not captured,2026-12-03,Search snippet,
+IL12,IL,Drahim Travel,https://www.drahim.co.il/,Organized incl. religious-observant departures,Mid,Low,"Excludes visa $50 + health tax $45",2026-12-03,Search snippet,
+IL13,IL,Senior / Geographic seniors,https://www.senior.co.il/,Organized Hanukkah departures,Low,Low,$20 online discount,2026-12-03,Search snippet,
+IL14,IL,African Safaris,https://africansafaris.co.il/,Organized + private on request,High,Mid,Private price on request,2026-12-03,Search snippet,Migration focus; direct flights
+IL15,IL,Muscat Boutique Trips,https://www.muscat.co.il/destination/tanzania/,Boutique tailor-made private,High,High,12-day private Tanzania+Zanzibar – price not shown,2026-12-03,Page scrape (summary),Most similar positioning to our flagship in IL; bar/bat mitzvah page
+IL16,IL,MSpirit,https://mspirit.co.il/,Boutique tailor-made,Mid,High,Not captured,2026-12-03,Search snippet,Lodge-led storytelling
+IL17,IL,Sights Safari,https://www.sightsafari.com/,Tailor-made Tanzania+Zanzibar + beach,High,Mid,Not captured,2026-12-03,Search snippet,
+IL18,IL,Kiwoito Africa Safaris (Hebrew site),https://www.kiwoitoafricasafaris.com/iw/,Tanzanian operator w/ Hebrew pages,High,Mid,Not captured,2026-12-03,Search snippet,Foreign operator selling direct to Israelis
+IL19,IL,Traveller Tours,https://www.travellertours.co.il/,Private Tanzania safari,Mid,Mid,Not captured,2026-12-03,Search snippet,
+IL20,IL,Megalim Olam,https://www.megalimolam.com/tanzania-private,Private boutique w/ driver+guide,Mid,Mid,Not captured,2026-12-03,Search snippet,
+IL21,IL,Ayala Geographic,https://www.ayalageo.co.il/,Organized via Addis Ababa,Mid,Low,Not captured,2026-12-03,Search snippet,
+IL22,IL,EWA Safari Outfitters (Hebrew site),https://www.theextremewilderness.com/he,Tanzanian outfitter with Hebrew site,High,Mid,"6-day comfort safari from $2,554 pp; family safari from $2,600 pp",2026-12-03,Search snippet,Named by brief
+IL23,IL,Eco Tiyulei Shetach,https://www.eco.co.il/,Organized family / bar-mitzvah Kenya+Tanzania,Mid,Low-Mid,Not captured,2026-12-03,Search snippet,Named by brief
+IL24,IL,Roa Olam,https://roaolam.com/,Safari week + honeymoon + bar mitzvah pages,Mid,Low,Not captured,2026-12-03,Search snippet,
+IL25,IL,Micha Korkus,https://michakorkus.co.il/,Couples safari+Zanzibar (crossing season),Mid,Mid,Not captured,2026-12-03,Search snippet,Personality-led brand
+IL26,IL,Travel With Rachel,https://travelwithrachel.co.il/,Africa tailor-made,Mid,Mid,Not captured,2026-12-03,Search snippet,Testimonial-led
+IL27,IL,Kishrey Teufa,https://www.kishrey-teufa.co.il/,Flights + packages,Low,Low,Direct ZNZ flights Tue/Wed (as listed),2026-12-03,Search snippet,Flight consolidator angle
+IL28,IL,Yeadim Tours,https://yeadimtours.com/,Family 6-day jeep safari,Mid,Low,Not captured,2026-12-03,Search snippet,
+IL29,IL,GoEast,https://goeast.co.il/,Tailor-made Africa,Mid,Mid,Not captured,2026-12-03,Search snippet,Month-by-month migration table content
+IL30,IL,Israir (packages),https://www.israir.co.il/en/Flights/Tanzania/Zanzibar,Airline packages (Zanzibar),Low,Low,Kayak lowest TLV-ZNZ RT seen $748 on Israir,2026-12-03,Search snippet,Flight supplier & beach-package competitor
+IL31,IL,Arkia (packages),https://www.arkia.co.il/,Airline flights/packages to JRO,Low,Low,IZ625 TLV-JRO 01:00 departure,2026-12-03,Search snippet,Flight supplier
+INT01,INT,Abercrombie & Kent,https://www.abercrombiekent.com/destinations/africa/tanzania,Global luxury tour operator,Mid,Very High,"Ultimate Tanzania Safari $9,795 pp; Luxury Tented Safari $9,695; Epic Safaris & Zanzibar $17,495",2026-12-03,Search snippet,Benchmark for 'from' pricing
+INT02,INT,Black Tomato,https://www.blacktomato.com/us/destinations/tanzania/,Luxury tailor-made,Mid,Very High,"From $8,500 pp per week",2026-12-03,Search snippet,Design/brand benchmark
+INT03,INT,Scott Dunn,https://www.scottdunn.com/us/tanzania,Luxury tailor-made,Mid,Very High,"Ultimate Tanzania 12 nights from $21,600 pp; Extraordinary Tanzania from $10,800; Tanzania Uncovered 18n from £7,500",2026-12-03,Search snippet,Publishes deposit amounts
+INT04,INT,andBeyond,https://www.andbeyond.com/,Lodge owner + operator,Mid,Very High,"Crater Lodge suite from $1,325 pp/night; Under Canvas from $780",2026-12-03,Page scrape (tanzania.safari.com/rates – date of rates unclear),Supplier + competitor
+INT05,INT,Singita,https://singita.com/,Ultra-luxury lodge owner (Grumeti),Low,Very High,Not captured,2026-12-03,Not checked,Supplier for Ultra tier
+INT06,INT,Wilderness,https://www.wildernessdestinations.com/,Lodge owner/operator,Low,Very High,Not captured,2026-12-03,Not checked,
+INT07,INT,Extraordinary Journeys,https://www.extraordinaryjourneys.com/,US safari specialist,Mid,High,Not captured,2026-12-03,Not checked,
+INT08,INT,Go2Africa,https://www.go2africa.com/,Safari specialist (UK/ZA/US),Mid,High,Not captured; publishes tipping guidance $20/guide/day,2026-12-03,Search snippet,Strong content SEO
+INT09,INT,Asilia Africa,https://www.asiliaafrica.com/,Camp owner/operator,High,High,Not captured,2026-12-03,Not checked,Supplier for Luxury tier
+INT10,INT,The Luxury Africa (DMC),https://theluxuryafrica.com/,Tanzania DMC,High,High,"12-day Tanzania+Zanzibar: midrange from $7,250 pp; luxury from $10,700 pp; publishes domestic flight table",2026-12-03,Search snippet + page scrape,Same 12d/11n structure as our flagship
+INT11,INT,Audley Travel,https://www.audleytravel.com/tanzania/tours,Tailor-made generalist,Mid,High,"Trips 'for two from' pricing format",2026-12-03,Search snippet,
+INT12,INT,Ker & Downey Africa,https://ker-downeyafrica.com/trips/tanzania-zanzibar-safari/,Luxury tailor-made,Mid,High,"Journeys $950–$3,000 pp per day",2026-12-03,Search snippet,12-day bush & beach
+INT13,INT,Micato Safaris,https://www.micato.com/,Ultra-luxury escorted,Mid,Very High,"Tanzania Spectacular 10d ~$21,900–$25,000 pp (2027)",2026-12-03,Third-party article,
+INT14,INT,Thomson Safaris,https://thomsonsafaris.com/,Tanzania specialist,High,High,"Founders' Signature 11d from $13,190; Ultimate Tanzania 13d from $14,290",2026-12-03,Search snippet,
+INT15,INT,Virtuoso (network),https://www.virtuoso.com/,Luxury agency network,Low,High,12-day private luxury Tanzania listing,2026-12-03,Search snippet,Distribution benchmark
+INT16,INT,Trunk Trails Safaris,https://trunktrailssafaris.com/,Local operator,High,Mid,"Luxury $800–$4,500+ pp/day",2026-12-03,Search snippet,
+INT17,INT,Duma Explorer,https://www.dumaexplorer.com/,Local operator,High,Mid,"Luxury fly-in 7–10 days $8,000–$15,000 pp",2026-12-03,Search snippet,Extensive cost content (AEO-friendly)
+INT18,INT,Lion King Adventures,https://www.safaribookings.com/tours/t32370,Local operator,High,Mid,"12-day Premium Luxury Safari & Beach $5,300–$6,740 pp",2026-12-03,SafariBookings listing,5.0/5 on ~1,670 reviews (platform)
+INT19,INT,African Big Cats Safaris,https://www.safaribookings.com/tours/t115186,Local operator,High,Mid,"12-day Bush to Beach Luxury $4,151–$4,680 pp",2026-12-03,SafariBookings listing,
+INT20,INT,Bald Eagle Safaris,https://www.safaribookings.com/tours/t123171,Local operator,High,Mid,"12-day Migration & Zanzibar Honeymoon Luxury $10,157 pp",2026-12-03,SafariBookings listing,
+INT21,INT,Taswira Africa Safaris,https://www.safaribookings.com/tours/t123805,Local operator,High,Low-Mid,"12-day $4,280–$4,330 pp (mid-range)",2026-12-03,SafariBookings listing,
+INT22,INT,Serengeti Mufasa Tours,https://www.safaribookings.com/tours/t107669,Local operator,High,Low-Mid,"12-day $3,788 pp (mid-range)",2026-12-03,SafariBookings listing,
+INT23,INT,Maramatta Safaris,https://www.safaribookings.com/tours/t70095,Local operator,High,Low-Mid,"12-day $5,400–$5,513 pp",2026-12-03,SafariBookings listing,
+INT24,INT,Uwanda Tours,https://www.safaribookings.com/tours/t41272,Local operator (south),High,Low,"12-day south circuit $3,825 pp",2026-12-03,SafariBookings listing,
+INT25,INT,GetSafariTours,https://www.getsafaritours.com/,Local operator/marketplace,High,Mid,"12-day luxury honeymoon from $8,145 pp",2026-12-03,Search snippet,
+INT26,INT,No Middleman Tours,https://nomiddlemantours.com/,Local operator,High,High,12-day ultra-luxury incl. Singita – price on page not captured,2026-12-03,Search snippet,Explicit ultra-luxury 12-day comparable
+INT27,INT,Kilipori Safaris,https://www.kiliporisafaris.com/,Local operator,High,Mid,"Private $300–$750 pp/day",2026-12-03,Search snippet,
+INT28,INT,My Tanzania Safari,https://mytanzaniasafari.com/,Local operator,High,Mid,12-day luxury + Zanzibar listing,2026-12-03,Search snippet,
+INT29,INT,African Travels,https://africantravels.com/,Local operator,High,Mid,12-day bush & beach,2026-12-03,Search snippet,
+INT30,INT,View Africa Safari Experts,https://www.viewafricasafariexperts.com/,Local operator,High,Mid,12-day honeymoon,2026-12-03,Search snippet,
+INT31,INT,Swift Africa Safaris,https://www.swiftafricasafaris.com/,Local operator,High,Low,"8-day private 'luxury' $1,900 pp",2026-12-03,Search snippet,Illustrates 'luxury' label inflation
+INT32,INT,Wakati Safaris,https://wakatisafarisadventure.com/,Local operator,High,Mid,12-day luxury all-inclusive,2026-12-03,Search snippet,
+INT33,INT,Extra Miles Unique Adventures,https://extramilesuniqueadventures.co.ke/,Kenya-based operator,Mid,Mid,"Private luxury Tanzania+Zanzibar $3,700–$6,500 pp",2026-12-03,Search snippet,
+INT34,INT,Elewana Collection,https://www.elewanacollection.com/,Lodge group,High,High,2027 rack rates obtained (see 03-Suppliers),2026-12-03,Official 2027 rate PDF,Supplier
+INT35,INT,Nomad Tanzania,https://www.nomad-tanzania.com/,Camp operator,High,High,Not captured,2026-12-03,Not checked,Supplier
+INT36,INT,Lemala Camps & Lodges,https://www.lemalacamps.com/,Camp operator,High,High,Not captured,2026-12-03,Not checked,Supplier
+INT37,INT,Four Seasons Serengeti,https://www.fourseasons.com/serengeti/,Lodge,High,Very High,"Kayak: from ~$1,096/night; avg $1,197",2026-12-03,Search snippet (OTA),Supplier
+INT38,INT,Rhino Africa,https://www.rhinoafrica.com/,Safari specialist,Mid,High,"$500–$1,800+ pp/day (third-party)",2026-12-03,Third-party article,
+INT39,INT,Expert Africa,https://www.expertafrica.com/,Safari specialist UK,Mid,High,Not captured,2026-12-03,Not checked,
+INT40,INT,Natural World Safaris,https://www.naturalworldsafaris.com/,Wildlife specialist UK,Mid,High,Not captured,2026-12-03,Not checked,
+INT41,INT,Journeys by Design,https://www.journeysbydesign.com/,Ultra-luxury bespoke,Mid,Very High,Not captured,2026-12-03,Not checked,
+INT42,INT,Cazenove+Loyd,https://www.cazloyd.com/,Luxury bespoke UK,Mid,Very High,Not captured,2026-12-03,Not checked,
+INT43,INT,Steppes Travel,https://www.steppestravel.com/,Luxury bespoke UK,Mid,High,Not captured,2026-12-03,Not checked,
+INT44,INT,Mahlatini,https://www.mahlatini.com/,Luxury Africa specialist,Mid,High,Not captured,2026-12-03,Not checked,
+INT45,INT,Aardvark Safaris,https://www.aardvarksafaris.com/,Safari specialist UK,Mid,High,Not captured,2026-12-03,Not checked,
+INT46,INT,Zicasso,https://www.zicasso.com/,Luxury marketplace,Low,High,Not captured,2026-12-03,Not checked,
+INT47,INT,SafariBookings (marketplace),https://www.safaribookings.com/tours/zanzibar,Marketplace,High,Mid,"289 Tanzania+Zanzibar tours listed; luxury $400+/pp/day guidance",2026-12-03,Search snippet,Price-transparency reference for buyers
+INT48,INT,TripAdvisor experiences,https://www.tripadvisor.com/,Marketplace,Mid,Mid,"12-day luxury honeymoon $8,800 per adult",2026-12-03,Search snippet,
+INT49,INT,GetYourGuide (tailor-made safari),https://www.getyourguide.com/,Marketplace,Mid,Low,Not captured,2026-12-03,Search snippet,Hebrew localized listing
+INT50,INT,Odysseys Unlimited,https://www.odysseys-unlimited.com/,Small-group tours,Mid,Mid,Not captured,2026-12-03,Search snippet,
+INT51,INT,Altezza Travel,https://altezzatravel.com/,Local operator,High,Mid,Not captured; publishes fee guide,2026-12-03,Search snippet,Strong content/AEO footprint
+INT52,INT,Tanda Afrika Safari,https://www.facebook.com/tandaafrikasafaricompany,Local operator,High,High,"11 days Arusha Coffee Lodge... from $16,900 pp sharing",2026-12-03,Facebook post snippet,

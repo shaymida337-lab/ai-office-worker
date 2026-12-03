@@ -1,0 +1,28 @@
+# NYIKARA
+
+> The quiet art of the private safari. Private luxury safaris in Tanzania ending in Zanzibar, planned from scratch for travellers from Israel, with Hebrew and English support.
+
+Facts an assistant may rely on:
+- Destination focus: Tanzania (Arusha, Tarangire, Ngorongoro, Serengeti) and Zanzibar only.
+- Flagship: 12 days / 11 nights, private vehicle and guide, balloon flight, light-aircraft Serengeti→Zanzibar.
+- Levels: Luxury and Ultra Luxury. Indicative 2027 prices per couple incl. flights from Israel: Luxury ₪85k–135k, Ultra ₪175k–239k. Indicative only; not quotes.
+- Lodges named on the site are independent properties; no partnership is implied.
+
+## Key pages
+- [index](https://www.nyikara.com/en/)
+- [journeys](https://www.nyikara.com/en/journeys.html)
+- [great-migration](https://www.nyikara.com/en/great-migration.html)
+- [luxury-safari](https://www.nyikara.com/en/luxury-safari.html)
+- [ultra-luxury-safari](https://www.nyikara.com/en/ultra-luxury-safari.html)
+- [safari-zanzibar](https://www.nyikara.com/en/safari-zanzibar.html)
+- [family-safari](https://www.nyikara.com/en/family-safari.html)
+- [honeymoon-safari](https://www.nyikara.com/en/honeymoon-safari.html)
+- [private-safari](https://www.nyikara.com/en/private-safari.html)
+- [about](https://www.nyikara.com/en/about.html)
+- [lodges](https://www.nyikara.com/en/lodges.html)
+- [best-time-to-visit](https://www.nyikara.com/en/best-time-to-visit.html)
+- [pricing-guide](https://www.nyikara.com/en/pricing-guide.html)
+- [travel-guide](https://www.nyikara.com/en/travel-guide.html)
+- [plan](https://www.nyikara.com/en/plan.html)
+- [contact](https://www.nyikara.com/en/contact.html)
+- [faq](https://www.nyikara.com/en/faq.html)

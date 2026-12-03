@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "title": "Flagship 12D/11N cost inputs for 2027",
+    "compiled_on": "2026-12-03",
+    "currency": "USD",
+    "status_legend": {
+      "rack_published": "Published by the supplier itself (rate sheet or official site). This is the public rack price, not our NET price.",
+      "public_third_party": "Published by a third party (OTA, blog, operator). Indicative only.",
+      "estimate": "Our working assumption. It must be replaced with a written quote before we sell.",
+      "net_verified": "Written NET quote received from the supplier (none yet)."
+    },
+    "fx": { "USD_ILS": 3.258, "source": "Bank of Israel representative rate, 02/12/2026", "url": "https://www.boi.org.il/en/economic-roles/financial-markets/exchange-rates/" }
+  },
+
+  "seasons_2027": {
+    "_note": "Elewana 2027 standard seasons. Each lodge applies its own calendar. The engine maps each month to one season per lodge.",
+    "elewana_std": { "high": [7,8,9,10,12], "mid": [1,2,3,6,11], "green": [4,5] },
+    "elewana_pioneer": { "high": [1,2,6,7,8,9,10,12], "mid": [3,11], "green": [4,5] },
+    "serengeti_np_entry": { "high": [1,2,3,6,7,8,9,10,11,12], "low": [4,5], "_note": "High 16 May–14 Mar, low 15 Mar–15 May. March and May are split; the engine uses the more expensive band for the month." },
+    "serengeti_np_concession": { "high": [7,8,9], "low": [1,2,3,4,5,6,10,11,12] },
+    "lemala_like": { "high": [6,7,8,9,12,1,2], "mid": [10,11], "low": [3,4,5] }
+  },
+
+  "migration_zone_by_month": {
+    "1": "south", "2": "south", "3": "south", "4": "central", "5": "central", "6": "west_central",
+    "7": "north", "8": "north", "9": "north", "10": "north", "11": "central", "12": "south",
+    "_note": "General pattern of the migration herds. It is not a guarantee. North (Jul–Oct) needs a fly-in from Manyara to Kogatende plus a repositioned vehicle."
+  },
+
+  "lodges": {
+    "arusha_coffee_lodge_suite": { "name": "Arusha Coffee Lodge – Plantation Suite", "area": "Arusha", "basis": "B&B", "pps": { "high": 586, "mid": 483, "green": 406 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "url": "https://stwetuproduction.blob.core.windows.net/azure-blob-resources-wetu-production/Resources/436202%2F1783324116714_ec-2027-rack-rates.pdf", "child_policy": "elewana" },
+    "arusha_coffee_lodge_room": { "name": "Arusha Coffee Lodge – Plantation Room", "area": "Arusha", "basis": "B&B", "pps": { "high": 429, "mid": 339, "green": 267 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "child_policy": "elewana" },
+    "tarangire_treetops_gp": { "name": "Tarangire Treetops – Tree House (Game Package)", "area": "Tarangire", "basis": "GP (FB + shared activities + WMA bed-night)", "pps": { "high": 1411, "mid": 1191, "green": 930 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "child_policy": "elewana" },
+    "tarangire_treetops_fb": { "name": "Tarangire Treetops – Tree House (Full Board)", "area": "Tarangire", "basis": "FB", "pps": { "high": 1111, "mid": 891, "green": 630 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "extra_pppn": 26.82, "extra_note": "WMA bed-night fee per person per night when booked on FB (from the same PDF)", "child_policy": "elewana" },
+    "manor_ngorongoro_gp": { "name": "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)", "area": "Ngorongoro highlands (Karatu)", "basis": "GP", "pps": { "high": 1449, "mid": 1209, "green": 968 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "includes_crater_fee": true, "child_policy": "elewana" },
+    "serengeti_migration_camp_fb": { "name": "Serengeti Migration Camp – Safari Tent (Full Board)", "area": "Northern Serengeti (Lobo)", "basis": "FB", "pps": { "high": 1157, "mid": 808, "green": 584 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF – we read the table as Migration Camp. Confirm this in the RFQ.", "child_policy": "elewana", "zones": ["north", "central"] },
+    "serengeti_pioneer_camp_fb": { "name": "Serengeti Pioneer Camp – Safari Tent (Full Board)", "area": "Southern/Central Serengeti (Moru)", "basis": "FB", "pps": { "high": 1051, "mid": 850, "green": 698 }, "season_map": "elewana_pioneer", "status": "rack_published", "source": "Elewana Collection Rates 2027 PDF", "child_policy": "elewana", "zones": ["south", "central", "west_central"] },
+    "chem_chem_lodge": { "name": "Chem Chem Lodge – Luxury Tented Suite", "area": "Tarangire–Manyara corridor (private concession)", "basis": "Fully inclusive incl. activities", "pps": { "low": 1420, "mid": 1740, "high": 1905 }, "season_map": "lemala_like", "status": "rack_published", "rate_year": 2026, "uplift_to_2027": 0.05, "extra_pppn": 210, "extra_note": "Conservation & community fee: US$210 pp per night (US$180 child under 15)", "source": "Chem Chem Safari – Recommended Rates 2026 PDF. The season mapping is OUR ASSUMPTION; the 2027 uplift is an ESTIMATE.", "url": "https://cdn.prod.website-files.com/63495747c486e22eccedb79b/685be6259d70a33efff2bfb2_Chem%20Chem%20Safari%20-%20Recommended%20Rates%202026.pdf", "child_flat": 425, "closed_months": [4] },
+    "lemala_mpingo_ridge": { "name": "Lemala Mpingo Ridge – Tarangire", "area": "Tarangire", "basis": "per published sheet", "pps": { "low": 585, "mid": 869, "high": 1458 }, "season_map": "lemala_like", "status": "rack_published", "source": "lemalacamps.com/rates (valid 6 Jan 2026 – 31 May 2027)", "alt_for": "tarangire" },
+    "lemala_osonjoi": { "name": "Lemala Osonjoi – Ngorongoro", "area": "Ngorongoro Conservation Area", "basis": "per published sheet", "pps": { "low": 691, "mid": 1051, "high": 1886 }, "season_map": "lemala_like", "status": "rack_published", "source": "lemalacamps.com/rates", "alt_for": "ngorongoro" },
+    "andbeyond_crater_lodge": { "name": "&Beyond Ngorongoro Crater Lodge – Suite", "area": "Ngorongoro Crater rim", "basis": "Fully inclusive incl. crater drives (crater fee to be confirmed)", "pps": { "high": 2150, "mid": 1700, "green": 1325 }, "season_map": "elewana_std", "status": "estimate", "source": "'From US$1,325 pp' on tanzania.safari.com/rates (rate year unclear) and a range of US$1,135–2,150 from third parties. Seasonal split is OUR ESTIMATE.", "url": "https://tanzania.safari.com/rates" },
+    "four_seasons_serengeti": { "name": "Four Seasons Safari Lodge Serengeti", "area": "Central Serengeti", "basis": "estimate: room + full board + game drives", "pps": { "high": 1900, "mid": 1600, "green": 1200 }, "season_map": "elewana_std", "status": "estimate", "source": "Only OTA signals found (Kayak: from ~$1,096; peak ~$2,124 per night, basis unclear). Ask for an official FIT/STO rate.", "zones": ["south", "central", "west_central"] },
+    "andbeyond_kleins_camp": { "name": "&Beyond Klein's Camp", "area": "North-east Serengeti (private concession)", "basis": "Fully inclusive", "pps": { "high": 1950, "mid": 1500, "green": 955 }, "season_map": "elewana_std", "status": "estimate", "source": "'From US$955 pp' on tanzania.safari.com/rates (date unclear). High and mid figures are OUR ESTIMATE.", "zones": ["north"] },
+    "zuri_zanzibar": { "name": "Zuri Zanzibar – Bungalow / Suite (Half Board)", "area": "Kendwa, Zanzibar", "basis": "HB", "pps": { "high": 670, "mid": 520, "green": 395 }, "season_map": "elewana_std", "status": "public_third_party", "source": "zanzibarguides.com: $790–1,340 per room HB (2026). Divided by 2. Seasonal split is OUR ESTIMATE.", "url": "https://zanzibarguides.com/where-to-stay/zuri-zanzibar", "closed_months": [5] },
+    "melia_zanzibar": { "name": "Meliá Zanzibar (The Level)", "area": "Kiwengwa, Zanzibar", "basis": "estimate HB", "pps": { "high": 420, "mid": 300, "green": 220 }, "season_map": "elewana_std", "status": "estimate", "source": "melia.com average US$368 per night (standard room). The Level upgrade and HB are OUR ESTIMATE." },
+    "andbeyond_mnemba": { "name": "&Beyond Mnemba Island – Banda", "area": "Mnemba private island", "basis": "Fully inclusive incl. transfers, diving and snorkelling", "pps": { "high": 2100, "mid": 1800, "green": 1585 }, "season_map": "elewana_std", "status": "estimate", "source": "'From US$1,585 pp' on tanzania.safari.com/rates (date unclear). High and mid figures are OUR ESTIMATE.", "includes_transfers": true },
+    "kilindi_zanzibar": { "name": "Kilindi Zanzibar – Luxury Ocean View Villa (All Inclusive)", "area": "Kendwa, Zanzibar", "basis": "AI", "pps": { "high": 1392, "mid": 1030, "green": 1030 }, "season_map": "elewana_std", "status": "rack_published", "source": "Elewana 2027 PDF. Columns were garbled in extraction, so the mapping must be confirmed.", "child_policy": "elewana" }
+  },
+
+  "tiers": {
+    "luxury": {
+      "label_he": "Luxury", "label_en": "Luxury",
+      "stays": {
+        "arusha": "arusha_coffee_lodge_room",
+        "tarangire": "tarangire_treetops_gp",
+        "ngorongoro": "manor_ngorongoro_gp",
+        "serengeti": { "south": "serengeti_pioneer_camp_fb", "central": "serengeti_pioneer_camp_fb", "west_central": "serengeti_pioneer_camp_fb", "north": "serengeti_migration_camp_fb" },
+        "zanzibar": "zuri_zanzibar"
+      },
+      "intl_cabin": "economy"
+    },
+    "ultra": {
+      "label_he": "Ultra Luxury", "label_en": "Ultra Luxury",
+      "stays": {
+        "arusha": "arusha_coffee_lodge_suite",
+        "tarangire": "chem_chem_lodge",
+        "ngorongoro": "andbeyond_crater_lodge",
+        "serengeti": { "south": "four_seasons_serengeti", "central": "four_seasons_serengeti", "west_central": "four_seasons_serengeti", "north": "andbeyond_kleins_camp" },
+        "zanzibar": "andbeyond_mnemba"
+      },
+      "intl_cabin": "business"
+    }
+  },
+
+  "nights": { "arusha": 1, "tarangire": 2, "ngorongoro": 2, "serengeti": 3, "zanzibar": 3 },
+
+  "park_fees": {
+    "_source": "Elewana 2027 PDF fee page (TANAPA/NCAA, VAT incl.) plus TANAPA tariff page. Third-party rates may change without notice.",
+    "serengeti_entry": { "adult": { "high": 82.60, "low": 70.80 }, "child": 23.60, "status": "rack_published" },
+    "serengeti_concession": { "adult": { "high": 70.80, "low": 59.00 }, "child": 11.80, "status": "rack_published" },
+    "tarangire_entry": { "adult": { "high": 59.00, "low": 53.10 }, "child": 17.70, "status": "rack_published" },
+    "ncaa_entry": { "adult": 70.80, "child": 23.60, "status": "rack_published" },
+    "crater_service_fee_per_vehicle": { "amount": 295, "status": "rack_published" },
+    "vehicle_entry_per_day": { "amount": 20, "status": "public_third_party", "source": "gokenyasafari.com 'about USD 20 per Tanzania-registered 4x4 per day'" }
+  },
+
+  "ground": {
+    "private_vehicle_guide_per_day": { "amount": 380, "status": "estimate", "note": "Land Cruiser with pop-up roof, senior private guide, fuel, water. Israeli Facebook groups report about $250 per day for a basic driver. We assume a senior guide and a premium vehicle." },
+    "max_guests_per_vehicle": 4,
+    "safari_days": 7,
+    "north_reposition_per_vehicle": { "amount": 450, "status": "estimate", "note": "Empty vehicle drives to the north while guests fly Manyara → Kogatende" },
+    "jro_arusha_transfer_per_vehicle": { "amount": 80, "status": "estimate" },
+    "znz_transfers_per_vehicle_each_way": { "amount": 95, "status": "public_third_party", "source": "zanzibarguides.com (about $95 each way to Kendwa)" },
+    "zanzibar_infra_tax_pppn": { "amount": 5, "status": "public_third_party" }
+  },
+
+  "flights": {
+    "intl_open_jaw_TLV_JRO_ZNZ_TLV": {
+      "economy": { "adult": 950, "child_factor": 0.8, "status": "estimate", "note": "TLV–ZNZ round trip seen at $616–1,142 (Skyscanner/Kayak, Dec 2026). Direct Arkia IZ625 TLV→JRO exists. An open-jaw ticket must be quoted by a ticketing partner." },
+      "business": { "adult": 3900, "child_factor": 0.75, "status": "estimate", "note": "No direct business cabin. Connects via ADD/IST/DOH. Must be quoted." }
+    },
+    "serengeti_to_zanzibar": { "adult": 601, "child": 480, "status": "public_third_party", "source": "wildfindersafaris.com citing Coastal Aviation gross fare (Oct 2026). Auric $490, Flightlink $395 net." },
+    "manyara_to_kogatende": { "adult": 423, "child": 352, "status": "rack_published", "source": "Coastal timetable (Arusha–Kogatende $355 + $68 taxes). Manyara origin assumed similar." }
+  },
+
+  "experiences": {
+    "balloon_serengeti": { "adult": 660, "child": 660, "min_age": 7, "status": "public_third_party", "source": "dumaexplorer.com: $599 in 2026, $660 from Jan 2027. Serengeti Balloon Safaris lists $599 (2026)." },
+    "private_bush_dinner": { "per_group": 750, "status": "rack_published", "source": "Chem Chem 2026 sheet (multi-course bush dinner, 1–6 guests). Used as a proxy." }
+  },
+
+  "entry_and_protection": {
+    "tz_visa_pp": { "amount": 50, "status": "rack_published", "source": "visa.immigration.go.tz" },
+    "tz_mandatory_insurance_pp": { "amount": 44, "status": "public_third_party", "source": "GN 256/2026 (via visasnews/izivisas), effective 1 Oct 2026" },
+    "evac_cover_pp": { "amount": 45, "status": "estimate", "note": "Flying-doctor evacuation membership for the trip. Get a quote." }
+  },
+
+  "service_costs": {
+    "concierge_kit_pp": { "amount": 70, "status": "estimate", "note": "Printed travel book, local SIM/eSIM, welcome amenity, duffel tags" },
+    "hebrew_support_per_booking": { "amount": 150, "status": "estimate", "note": "Hebrew phone line on call 24/7 during the trip (our own time plus on-call coverage)" },
+    "card_processing_pct": 0.015,
+    "fx_buffer_pct": 0.03,
+    "contingency_pct": 0.02
+  },
+
+  "margin_policy": {
+    "luxury": { "target_pct": 0.12, "min_ils_per_booking": 8000, "max_ils_per_booking": 20000 },
+    "ultra": { "target_pct": 0.12, "min_ils_per_booking": 12000, "max_ils_per_booking": 30000 },
+    "_note": "Hypothesis. Margin is applied on full cost including flights. The ILS caps keep us competitive on large ultra bookings."
+  },
+
+  "assumed_net_discount_vs_rack": { "value": 0.20, "status": "estimate", "note": "Working hypothesis for scenario B only. It must be replaced with signed NET contracts." }
+}
