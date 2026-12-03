@@ -210,5 +210,5 @@
     };
   }
 
-  return { quote, lodgeRate, seasonFor };
+  return { quote, lodgeRate, seasonFor, occupancyFactors };
 });

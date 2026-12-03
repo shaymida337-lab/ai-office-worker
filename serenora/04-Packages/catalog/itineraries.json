@@ -1,0 +1,5949 @@
+[
+ {
+  "id": "NY01",
+  "slug": "safari-essence-7",
+  "days": 7,
+  "nights": 6,
+  "type": "safari",
+  "audience": [
+   "couples",
+   "first-safari"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "מהות הספארי – 7 ימים",
+   "en": "Safari Essence – 7 days"
+  },
+  "pitch": {
+   "he": "הקלאסיקה של הצפון בשבוע אחד, בלי לוותר על המכתש והסרנגטי.",
+   "en": "The northern classics in one week, without skipping the crater or the Serengeti."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 2,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 4,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 5,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 6,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 7,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY02",
+  "slug": "safari-deep-8",
+  "days": 8,
+  "nights": 7,
+  "type": "safari",
+  "audience": [
+   "couples",
+   "private"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ספארי לעומק – 8 ימים",
+   "en": "Deep Safari – 8 days"
+  },
+  "pitch": {
+   "he": "שלושה לילות בסרנגטי – הזמן שבו הספארי באמת נפתח.",
+   "en": "Three Serengeti nights – the point where a safari really opens up."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 4,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 5,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 6,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 7,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 8,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY03",
+  "slug": "safari-zanzibar-10-couples",
+  "days": 10,
+  "nights": 9,
+  "type": "safari_beach",
+  "audience": [
+   "couples"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ספארי וזנזיבר לזוגות – 10 ימים",
+   "en": "Safari & Zanzibar for Couples – 10 days"
+  },
+  "pitch": {
+   "he": "שישה לילות ספארי ושלושה של חוף – האיזון שרוב הזוגות מחפשים.",
+   "en": "Six safari nights and three on the beach – the balance most couples want."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 3,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 4,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 5,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 6,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 7,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 8,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 9,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 10,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY04",
+  "slug": "honeymoon-10",
+  "days": 10,
+  "nights": 9,
+  "type": "safari_beach",
+  "audience": [
+   "honeymoon"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ירח דבש: ספארי וים – 10 ימים",
+   "en": "Honeymoon: Safari & Sea – 10 days"
+  },
+  "pitch": {
+   "he": "פחות נסיעות, יותר רגעים: ארוחת בוש פרטית וארבעה לילות על החוף.",
+   "en": "Fewer transfers, more moments: a private bush dinner and four nights by the sea."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 4,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [
+   "bush_dinner"
+  ],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 3,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 4,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 5,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 6,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 7,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 8,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 9,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 10,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY05",
+  "slug": "signature-12",
+  "days": 12,
+  "nights": 11,
+  "type": "safari_beach",
+  "audience": [
+   "couples",
+   "private"
+  ],
+  "flagship": true,
+  "title": {
+   "he": "Signature – טנזניה וזנזיבר, 12 ימים",
+   "en": "Signature – Tanzania & Zanzibar, 12 days"
+  },
+  "pitch": {
+   "he": "מסלול הדגל: שני לילות בכל אזור מרכזי, וזנזיבר כסיום.",
+   "en": "The flagship: two nights in each key area, with Zanzibar to finish."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 3,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 9,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 10,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 11,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 12,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY06",
+  "slug": "family-12",
+  "days": 12,
+  "nights": 11,
+  "type": "safari_beach",
+  "audience": [
+   "families"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "משפחה בספארי – 12 ימים",
+   "en": "Family Safari – 12 days"
+  },
+  "pitch": {
+   "he": "קצב מותאם לילדים, ימי נסיעה קצרים ולודג׳ים עם מדיניות משפחות.",
+   "en": "Child-friendly pace, short drive days and lodges with family policies."
+  },
+  "notes": {
+   "he": "גיל מינימום משתנה לפי לודג׳ (חלקם 6+ או 12+). כדור פורח מגיל 7.",
+   "en": "Minimum ages vary by lodge (some 6+ or 12+). Balloon from age 7."
+  },
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 3,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   6,
+   7,
+   8,
+   12,
+   1
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 9,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 10,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 11,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 12,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY07",
+  "slug": "bar-bat-mitzvah-10",
+  "days": 10,
+  "nights": 9,
+  "type": "safari_beach",
+  "audience": [
+   "bar-mitzvah",
+   "families"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "בר/בת מצווה בספארי – 10 ימים",
+   "en": "Bar/Bat Mitzvah Safari – 10 days"
+  },
+  "pitch": {
+   "he": "מסע התבגרות משפחתי: מפגש עם קהילה מסאית, ספארי וטקס אישי בטבע (לבקשה).",
+   "en": "A family coming-of-age journey: a Maasai community visit, safari and a personal ceremony in nature (on request)."
+  },
+  "notes": {
+   "he": "טקס/הנחת תפילין בשטח, אוכל כשר ונוכחות רב – לבקשה ובכפוף לבדיקת זמינות, לא כלול כברירת מחדל.",
+   "en": "Ceremony/tefillin in the bush, kosher food and a rabbi – on request, subject to availability; not included by default."
+  },
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 3,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   6,
+   7,
+   8,
+   10,
+   12,
+   4
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 4,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 5,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 6,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 7,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 8,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 9,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 10,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 3,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY08",
+  "slug": "migration-river-crossing-9",
+  "days": 9,
+  "nights": 8,
+  "type": "migration",
+  "audience": [
+   "migration",
+   "photography"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "הנדידה הגדולה: חציית נהר המארה – 9 ימים",
+   "en": "Great Migration: Mara River Crossings – 9 days"
+  },
+  "pitch": {
+   "he": "ארבעה לילות בצפון הסרנגטי בשיא עונת החציות.",
+   "en": "Four nights in the northern Serengeti at the peak of crossing season."
+  },
+  "notes": {
+   "he": "חציות הן תופעת טבע – אין התחייבות לתצפית.",
+   "en": "Crossings are a natural event – sightings are never guaranteed."
+  },
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 4,
+    "zone": "north"
+   }
+  ],
+  "best_months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 4,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 5,
+    "he": "טיסה פנימית לצפון הסרנגטי. בעונה זו העדרים חוצים את נהר המארה.",
+    "en": "Fly to the northern Serengeti. In this season the herds cross the Mara River."
+   },
+   {
+    "day": 6,
+    "he": "יום מלא לאורך נהר המארה, בהמתנה לחציות (טבע – ללא התחייבות לתצפית).",
+    "en": "Full day along the Mara River waiting for crossings (wildlife is never guaranteed)."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא לאורך נהר המארה, בהמתנה לחציות (טבע – ללא התחייבות לתצפית).",
+    "en": "Full day along the Mara River waiting for crossings (wildlife is never guaranteed)."
+   },
+   {
+    "day": 8,
+    "he": "יום מלא לאורך נהר המארה, בהמתנה לחציות (טבע – ללא התחייבות לתצפית).",
+    "en": "Full day along the Mara River waiting for crossings (wildlife is never guaranteed)."
+   },
+   {
+    "day": 9,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "north",
+     "lodge_key": "lemala_mara",
+     "lodges": [
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "north",
+     "lodge_key": "lemala_mara",
+     "lodges": [
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "north",
+     "lodge_key": "serengeti_migration_camp_fb",
+     "lodges": [
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "north",
+     "lodge_key": "andbeyond_kleins_camp",
+     "lodges": [
+      "&Beyond Klein's Camp"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_north",
+    "he": "סרנגטי צפון · קוגטנדה",
+    "en": "Northern Serengeti · Kogatende",
+    "lat": -1.6,
+    "lng": 34.9
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY09",
+  "slug": "calving-season-8",
+  "days": 8,
+  "nights": 7,
+  "type": "migration",
+  "audience": [
+   "migration",
+   "photography"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "עונת ההמלטות בנדוטו – 8 ימים",
+   "en": "Calving Season at Ndutu – 8 days"
+  },
+  "pitch": {
+   "he": "עשרות אלפי גורים ביום, והטורפים בעקבותיהם.",
+   "en": "Tens of thousands of calves a day, with the predators close behind."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 4,
+    "zone": "south"
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   3
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 4,
+    "he": "מעבר לנדוטו ולמישורי הדשא של הדרום – עונת ההמלטות.",
+    "en": "To Ndutu and the southern short-grass plains – calving season."
+   },
+   {
+    "day": 5,
+    "he": "יום מלא בין העדרים והטורפים של עונת ההמלטות.",
+    "en": "Full day among the calving herds and their predators."
+   },
+   {
+    "day": 6,
+    "he": "יום מלא בין העדרים והטורפים של עונת ההמלטות.",
+    "en": "Full day among the calving herds and their predators."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בין העדרים והטורפים של עונת ההמלטות.",
+    "en": "Full day among the calving herds and their predators."
+   },
+   {
+    "day": 8,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "south",
+     "lodge_key": "lemala_ndutu",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "south",
+     "lodge_key": "lemala_ndutu",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "south",
+     "lodge_key": "serengeti_pioneer_camp_fb",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "south",
+     "lodge_key": "four_seasons_serengeti",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_south",
+    "he": "סרנגטי דרום · נדוטו",
+    "en": "Southern Serengeti · Ndutu",
+    "lat": -2.99,
+    "lng": 34.98
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY10",
+  "slug": "photo-safari-10",
+  "days": 10,
+  "nights": 9,
+  "type": "safari",
+  "audience": [
+   "photography"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ספארי צילום – 10 ימים",
+   "en": "Photo Safari – 10 days"
+  },
+  "pitch": {
+   "he": "רכב לכל שני צלמים, יציאות לפני הזריחה וזמן בלי לחץ בתצפיות.",
+   "en": "One vehicle per two photographers, pre-dawn starts and unhurried sightings."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 4,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 2,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 5,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 6,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 7,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 8,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 9,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 10,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY11",
+  "slug": "private-safari-12",
+  "days": 12,
+  "nights": 11,
+  "type": "safari",
+  "audience": [
+   "private",
+   "safari-only"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ספארי פרטי מלא – 12 ימים",
+   "en": "Complete Private Safari – 12 days"
+  },
+  "pitch": {
+   "he": "שתי תחנות בסרנגטי – מרכז ואזור העדרים – בלי חוף.",
+   "en": "Two Serengeti bases – central and wherever the herds are – no beach."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": "central"
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 9,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 10,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 11,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 12,
+    "he": "טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.",
+    "en": "Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "central",
+     "lodge_key": "lemala_ewanjan",
+     "lodges": [
+      "Lemala Ewanjan Tented Camp – central Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "central",
+     "lodge_key": "lemala_ewanjan",
+     "lodges": [
+      "Lemala Ewanjan Tented Camp – central Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "central",
+     "lodge_key": "serengeti_pioneer_camp_fb",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "central",
+     "lodge_key": "four_seasons_serengeti",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY12",
+  "slug": "ultra-11",
+  "days": 11,
+  "nights": 10,
+  "type": "safari_beach",
+  "audience": [
+   "ultra",
+   "honeymoon"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "Ultra – אחוזות ואיים, 11 ימים",
+   "en": "Ultra – Estates & Islands, 11 days"
+  },
+  "pitch": {
+   "he": "הלודג׳ים האייקוניים של טנזניה וסיום באי פרטי.",
+   "en": "Tanzania's iconic lodges, ending on a private island."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 2,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [
+   "bush_dinner"
+  ],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 9,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 10,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 11,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY13",
+  "slug": "grand-tanzania-14",
+  "days": 14,
+  "nights": 13,
+  "type": "safari_beach",
+  "audience": [
+   "luxury",
+   "couples"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "טנזניה הגדולה – 14 ימים",
+   "en": "Grand Tanzania – 14 days"
+  },
+  "pitch": {
+   "he": "המסלול המלא: שני אזורי סרנגטי וארבעה לילות חוף.",
+   "en": "The full journey: two Serengeti regions and four beach nights."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 2,
+    "zone": "central"
+   },
+   {
+    "area": "serengeti",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 4,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 9,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 10,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 11,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 12,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 13,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 14,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "central",
+     "lodge_key": "lemala_ewanjan",
+     "lodges": [
+      "Lemala Ewanjan Tented Camp – central Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "central",
+     "lodge_key": "lemala_ewanjan",
+     "lodges": [
+      "Lemala Ewanjan Tented Camp – central Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "central",
+     "lodge_key": "serengeti_pioneer_camp_fb",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "central",
+     "lodge_key": "four_seasons_serengeti",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 2,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY14",
+  "slug": "slow-safari-sea-12",
+  "days": 12,
+  "nights": 11,
+  "type": "safari_beach",
+  "audience": [
+   "couples",
+   "slow"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "ספארי איטי וים – 12 ימים",
+   "en": "Slow Safari & Sea – 12 days"
+  },
+  "pitch": {
+   "he": "מעט מעברים, הרבה זמן במקום – למי שרוצה לנשום.",
+   "en": "Few moves, long stays – for travellers who want to slow down."
+  },
+  "notes": null,
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 4,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 4,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 5,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 6,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 7,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 8,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 9,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 10,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 11,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 12,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 4,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 4,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ },
+ {
+  "id": "NY15",
+  "slug": "family-grand-14",
+  "days": 14,
+  "nights": 13,
+  "type": "safari_beach",
+  "audience": [
+   "families",
+   "luxury"
+  ],
+  "flagship": false,
+  "title": {
+   "he": "משפחה – הגרסה הגדולה, 14 ימים",
+   "en": "Family Grand Journey – 14 days"
+  },
+  "pitch": {
+   "he": "ספארי מלא ושבוע כמעט שלם של חוף, בקצב של ילדים.",
+   "en": "A full safari and almost a week of beach, at a child's pace."
+  },
+  "notes": {
+   "he": "גיל מינימום משתנה לפי לודג׳.",
+   "en": "Minimum ages vary by lodge."
+  },
+  "segments": [
+   {
+    "area": "arusha",
+    "nights": 1,
+    "zone": null
+   },
+   {
+    "area": "tarangire",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "ngorongoro",
+    "nights": 2,
+    "zone": null
+   },
+   {
+    "area": "serengeti",
+    "nights": 3,
+    "zone": null
+   },
+   {
+    "area": "zanzibar",
+    "nights": 5,
+    "zone": null
+   }
+  ],
+  "best_months": [
+   6,
+   7,
+   8,
+   12,
+   1
+  ],
+  "tiers": [
+   "smart",
+   "signature",
+   "luxury",
+   "ultra"
+  ],
+  "tier_labels": {
+   "smart": {
+    "he": "Smart Luxury",
+    "en": "Smart Luxury"
+   },
+   "signature": {
+    "he": "Signature",
+    "en": "Signature"
+   },
+   "luxury": {
+    "he": "Classic Luxury",
+    "en": "Classic Luxury"
+   },
+   "ultra": {
+    "he": "Ultra",
+    "en": "Ultra"
+   }
+  },
+  "extras": [],
+  "vehicle_max_guests": 4,
+  "day_by_day": [
+   {
+    "day": 1,
+    "he": "נחיתה בקילימנג׳רו, קבלת פנים אישית והעברה פרטית לאחוזה בארושה. ערב רגוע ותדריך עם המדריך.",
+    "en": "Land at Kilimanjaro, personal meet-and-greet and private transfer to an estate in Arusha. Quiet evening and briefing with your guide."
+   },
+   {
+    "day": 2,
+    "he": "נסיעה לטרנגירה: עצי באובב ענקיים ועדרי פילים לאורך הנהר. ספארי אחר הצהריים.",
+    "en": "Drive to Tarangire: giant baobabs and elephant herds along the river. Afternoon game drive."
+   },
+   {
+    "day": 3,
+    "he": "יום מלא בטרנגירה, כולל אפשרות להליכה מודרכת או ספארי לילה (בכפוף ללודג׳).",
+    "en": "Full day in Tarangire, with an optional guided walk or night drive (lodge-dependent)."
+   },
+   {
+    "day": 4,
+    "he": "עלייה לרמות נגורונגורו. ערב מול שפת המכתש.",
+    "en": "Up to the Ngorongoro highlands. Evening on the crater rim."
+   },
+   {
+    "day": 5,
+    "he": "ירידה מוקדמת למכתש: קרנפים שחורים, אריות ופלמינגו. פיקניק על שפת אגם.",
+    "en": "Early descent into the crater: black rhino, lions and flamingos. Picnic by the lake."
+   },
+   {
+    "day": 6,
+    "he": "מעבר לסרנגטי לפי מיקום העדרים בעונה. ספארי בדרך.",
+    "en": "Into the Serengeti, positioned for where the herds are this season. Game drive en route."
+   },
+   {
+    "day": 7,
+    "he": "יום מלא בסרנגטי. אפשרות לטיסת כדור פורח בזריחה.",
+    "en": "Full Serengeti day. Optional sunrise balloon flight."
+   },
+   {
+    "day": 8,
+    "he": "יום נוסף בסרנגטי בקצב שלכם: ספארי בוקר, מנוחה בצהריים, ספארי שקיעה.",
+    "en": "Another Serengeti day at your own pace: morning drive, midday rest, sunset drive."
+   },
+   {
+    "day": 9,
+    "he": "טיסה קלה לזנזיבר והעברה לריזורט על החוף.",
+    "en": "Light-aircraft flight to Zanzibar and transfer to a beach resort."
+   },
+   {
+    "day": 10,
+    "he": "יום חופשי בזנזיבר: חוף, ספא או שייט דאו בשקיעה.",
+    "en": "Free day in Zanzibar: beach, spa or a sunset dhow."
+   },
+   {
+    "day": 11,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 12,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 13,
+    "he": "אפשרות לסיור בסטון טאון או שנורקלינג באטול מנמבה.",
+    "en": "Optional Stone Town walk or snorkelling at Mnemba Atoll."
+   },
+   {
+    "day": 14,
+    "he": "העברה לשדה התעופה בזנזיבר וטיסה הביתה.",
+    "en": "Transfer to Zanzibar airport and fly home."
+   }
+  ],
+  "lodge_options": {
+   "smart": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "retreat_ngorongoro",
+     "lodges": [
+      "The Retreat at Ngorongoro – villa"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 5,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "signature": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "hamerkop_house",
+     "lodges": [
+      "Hamerkop House by Lemala – Arusha"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_mpingo_ridge",
+     "lodges": [
+      "Lemala Mpingo Ridge – Tarangire"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "lemala_ngorongoro_tc",
+     "lodges": [
+      "Lemala Ngorongoro Tented Camp – crater rim"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Lemala Ndutu Tented Camp – calving plains",
+      "Lemala Ewanjan Tented Camp – central Serengeti",
+      "Lemala Mara Tented Camp – northern Serengeti"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 5,
+     "zone": null,
+     "lodge_key": "baraza_zanzibar",
+     "lodges": [
+      "Baraza Resort & Spa – one-bedroom villa with plunge pool (All Inclusive)"
+     ]
+    }
+   ],
+   "luxury": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_room",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Room"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "tarangire_treetops_gp",
+     "lodges": [
+      "Tarangire Treetops – Tree House (Game Package)"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "manor_ngorongoro_gp",
+     "lodges": [
+      "The Manor at Ngorongoro – Manor Suite (Game Package, incl. 1 crater vehicle fee per booking)"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Serengeti Pioneer Camp – Safari Tent (Full Board)",
+      "Serengeti Migration Camp – Safari Tent (Full Board)"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 5,
+     "zone": null,
+     "lodge_key": "zuri_zanzibar",
+     "lodges": [
+      "Zuri Zanzibar – Bungalow / Suite (Half Board)"
+     ]
+    }
+   ],
+   "ultra": [
+    {
+     "area": "arusha",
+     "nights": 1,
+     "zone": null,
+     "lodge_key": "arusha_coffee_lodge_suite",
+     "lodges": [
+      "Arusha Coffee Lodge – Plantation Suite"
+     ]
+    },
+    {
+     "area": "tarangire",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "chem_chem_lodge",
+     "lodges": [
+      "Chem Chem Lodge – Luxury Tented Suite"
+     ]
+    },
+    {
+     "area": "ngorongoro",
+     "nights": 2,
+     "zone": null,
+     "lodge_key": "andbeyond_crater_lodge",
+     "lodges": [
+      "&Beyond Ngorongoro Crater Lodge – Suite"
+     ]
+    },
+    {
+     "area": "serengeti",
+     "nights": 3,
+     "zone": "by-month",
+     "lodge_key": "by-month",
+     "lodges": [
+      "Four Seasons Safari Lodge Serengeti",
+      "&Beyond Klein's Camp"
+     ]
+    },
+    {
+     "area": "zanzibar",
+     "nights": 5,
+     "zone": null,
+     "lodge_key": "andbeyond_mnemba",
+     "lodges": [
+      "&Beyond Mnemba Island – Banda"
+     ]
+    }
+   ]
+  },
+  "map": [
+   {
+    "id": "jro",
+    "he": "קילימנג׳רו (JRO)",
+    "en": "Kilimanjaro (JRO)",
+    "lat": -3.43,
+    "lng": 37.07
+   },
+   {
+    "id": "arusha",
+    "he": "ארושה",
+    "en": "Arusha",
+    "lat": -3.37,
+    "lng": 36.68
+   },
+   {
+    "id": "tarangire",
+    "he": "טרנגירה",
+    "en": "Tarangire",
+    "lat": -3.83,
+    "lng": 36
+   },
+   {
+    "id": "ngorongoro",
+    "he": "נגורונגורו",
+    "en": "Ngorongoro",
+    "lat": -3.2,
+    "lng": 35.5
+   },
+   {
+    "id": "serengeti_central",
+    "he": "סרנגטי מרכז · סרונרה",
+    "en": "Central Serengeti · Seronera",
+    "lat": -2.45,
+    "lng": 34.83
+   },
+   {
+    "id": "zanzibar",
+    "he": "זנזיבר",
+    "en": "Zanzibar",
+    "lat": -6.1,
+    "lng": 39.3
+   }
+  ],
+  "included": {
+   "he": [
+    "רכב לנד קרוזר פרטי ומדריך בכיר לכל אורך הספארי",
+    "לינה בלודג׳ים שנבחרו, לפי בסיס הארוחות של כל לודג׳",
+    "דמי כניסה לשמורות ואגרות שימור",
+    "טיסות פנימיות והעברות לפי המסלול",
+    "ויזה לטנזניה (אלקטרונית) וביטוח החובה של טנזניה",
+    "כיסוי פינוי אווירי",
+    "תמיכה בעברית 24/7 במהלך הטיול",
+    "ערכת נסיעה אישית"
+   ],
+   "en": [
+    "Private Land Cruiser and senior guide throughout the safari",
+    "Selected lodges, on each lodge's meal basis",
+    "Park entry and conservation fees",
+    "Domestic flights and transfers as per itinerary",
+    "Tanzania e-Visa and Tanzania mandatory inbound insurance",
+    "Air evacuation cover",
+    "Hebrew 24/7 on-trip support",
+    "Personal travel kit"
+   ]
+  },
+  "excluded": {
+   "he": [
+    "טיסות בינלאומיות מישראל – מוצעות בנפרד (מחיר משתנה לפי תאריך ומחלקה)",
+    "ביטוח נסיעות רפואי וביטול (חובה)",
+    "טיפים למדריכים ולצוותי הלודג׳ים",
+    "משקאות פרימיום, ספא והוצאות אישיות",
+    "פעילויות אופציונליות שלא צוינו (כדור פורח – לפי בחירה)",
+    "חיסונים ובדיקות רפואיות"
+   ],
+   "en": [
+    "International flights from Israel – offered separately (price varies by date and cabin)",
+    "Medical and cancellation travel insurance (required)",
+    "Tips for guides and lodge teams",
+    "Premium drinks, spa and personal expenses",
+    "Optional activities not listed (balloon – optional)",
+    "Vaccinations and medical checks"
+   ]
+  },
+  "price_status": "on_request_until_verified",
+  "price_note": {
+   "he": "המחיר יוצג לאחר אימות עלויות ספקים וזמינות לתאריכים שלכם.",
+   "en": "Price is shown after supplier costs and availability are verified for your dates."
+  }
+ }
+]

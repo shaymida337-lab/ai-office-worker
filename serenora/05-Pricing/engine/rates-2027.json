@@ -1010,6 +1010,12 @@
    "child": 352,
    "status": "rack_published",
    "source": "Coastal timetable (Arusha–Kogatende $355 + $68 taxes). Manyara origin assumed similar."
+  },
+  "serengeti_to_arusha": {
+   "adult": 380,
+   "child": 300,
+   "status": "estimate",
+   "note": "Phase 3: needed for safari-only itineraries. Same order as Coastal Arusha–Kogatende ($355 + $68 taxes). Replace with a written quote."
   }
  },
  "experiences": {
@@ -1075,5 +1081,16 @@
   "value": 0.2,
   "status": "estimate",
   "note": "Working hypothesis for scenario B only. It must be replaced with signed NET contracts."
+ },
+ "meals_extra": {
+  "bb_pppd": 60,
+  "hb_pppd": 30,
+  "status": "estimate",
+  "note": "Phase 3: lunch/dinner not in the lodge basis (B&B, HB). Replace with lodge F&B quotes."
+ },
+ "single_room_factor": {
+  "value": 1.5,
+  "status": "estimate",
+  "note": "Phase 3: single-occupancy multiplier on the per-person-sharing rate when every adult takes their own room. Lodge sheets vary (1.3–2.0)."
  }
 }
