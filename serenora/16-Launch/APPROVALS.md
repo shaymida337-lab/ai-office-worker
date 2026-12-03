@@ -30,3 +30,15 @@ Reply with the numbers you approve. Nothing below has been done.
 | A21 | Partner outreach to 10 of the 20 priority-A partners (list in 12-Marketing/partners) after A19 terms | 0 | Lowest-CAC channel |
 | A22 | Approve partner commission structure (D19) and agreement template | 0 | Partners |
 | A23 | Domain (A2), WhatsApp business number and founder name (A4) – still open | ~US$10–15/yr | Live site, contact |
+
+## Phase 4 – new approvals (2026-12-03). Nothing below has been done.
+| # | Approval | Cost | Unblocks |
+|---|---|---|---|
+| A24 | Send RFQs to 5 tourism lawyers + 3 accountants (drafts in 07-Legal/phase4) | 0 | s.12A, T&Cs, VAT |
+| A25 | Operating entity details for supplier registration forms (Lemala, Zanzibar Collection, Shidolya) | 0 | Trade rates from 3 suppliers |
+| A26 | Choose ONE process that sends supplier email from hello@aut8.co.il (parallel sender found) | 0 | No duplicates |
+| A27 | Buy nyikara.com (+ nyikara.co.il) | ≈$12 + ≈₪60–100/yr | Live site |
+| A28 | Owner opens Google Ads account for Keyword Planner only (A17) | 0 | Volumes/CPC |
+| A29 | s.12A client-money insurance quotes from 2–3 brokers | 0 | Taking deposits |
+| A30 | Manual ILPO/TMview trademark search | 0 | Brand safety |
+| A31 | Ignored Build Step on the 2 backend Vercel projects (manual dashboard) | 0 | Green checks |

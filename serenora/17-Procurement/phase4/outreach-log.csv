@@ -1,0 +1,10 @@
+date,approval,supplier_id,supplier,to,type,gmail_message_or_thread,gmail_dedupe_check,status
+2026-12-03,A14,SUP121,Lion Crest Expeditions,info@lioncrestsafaris.com,reply in existing thread: scenarios A/B/C,1a23abcb9794deeb,existing thread only (they asked for dates),sent
+2026-12-03,A15,SUP112,Africa Spirit,enquiries@africa-spirit.com,first delivery (old address bounced),1a23abd944ebfb4a,only the bounced thread existed,sent
+2026-12-03,A16,SUP047,Hoopoe Safaris,information@hoopoe.com,new: scenarios A/B/C,1a23abd91fdb1551,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP056,Shadows of Africa,info@shadowsofafrica.com,new: scenarios A/B/C,1a23abd861d8d443,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP055,Duma Explorer,info@dumaexplorer.com,new: scenarios A/B/C,1a23abd88bd556f5,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP062,Easy Travel & Tours,info@easytravel.co.tz,new: scenarios A/B/C,1a23abd8a6c4cee8,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP059,Zara Tours,zara@zaratours.com,new: scenarios A/B/C,1a23abd8e44ea913,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP005,Chem Chem (Auberge),enquiries@auberge.co.tz,new: lodge/Zanzibar rates,1a23abdce0842150,0 prior threads to/from domain,sent
+2026-12-03,A16,SUP061,ZanTours,contact@zantours.com,new: lodge/Zanzibar rates,1a23abdd03f4f06e,0 prior threads to/from domain,sent

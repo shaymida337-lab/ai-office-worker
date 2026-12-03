@@ -1,0 +1,5 @@
+target_profit_ils_month,fixed_costs_ils_month,vat_case,net_per_booking_ils,bookings_per_month,bookings_per_year,avg_sell_ils,monthly_sales_ils,note
+50000,11775,vatFull,20056,3.1,37,145501,448169,pre-tax; equal A/B/C mix; 60% direct organic / 40% partner
+50000,11775,vat50,22275,2.8,33,145501,403510,pre-tax; equal A/B/C mix; 60% direct organic / 40% partner
+100000,29100,vatFull,20056,6.4,77,145501,936602,pre-tax; equal A/B/C mix; 60% direct organic / 40% partner
+100000,29100,vat50,22275,5.8,70,145501,843273,pre-tax; equal A/B/C mix; 60% direct organic / 40% partner

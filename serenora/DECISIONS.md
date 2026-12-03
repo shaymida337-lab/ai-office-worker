@@ -22,3 +22,6 @@
 | D19 | 2026-12-03 | Proposed partner terms: referral 5% (7% from 3rd booking), B2B agents 8%, benefits clubs = client discount; paid only after full payment + travel + signed agreement | Keeps every booking profitable (NY01 at 8% still +₪5.9k net) | Owner |
 | D20 | 2026-12-03 | Quotes: price printed only when verified + owner-approved + valid (quote generator gate) | Avoids accidental binding prices | — |
 | D21 | 2026-12-03 | No cash, ever; hosted payment page only; no passports/cards in CRM | Cash law (≤10%/₪6k) + privacy amendment 13 | — |
+| D22 | 2026-12-03 | Scheduled supplier check-in changed to **report-only** (no automatic follow-ups) | Parallel sender on the same mailbox | — |
+| D23 | 2026-12-03 | Supplier quotes requiring **cash on arrival** are not acceptable as-is; balance must be paid before travel by traceable transfer | D21, client-money protection | — |
+| D24 | 2026-12-03 | No NYIKARA sell price until **3 comparable written NETs** for the same scenario | Model 2.5–3× above Another World; first NET far below engine land cost | Owner |

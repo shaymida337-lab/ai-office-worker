@@ -1,0 +1,10 @@
+scenario,package,pax,tier,model,land_cost_ils_estimate,flights_engine_ils,flights_verified_ils,total_cost_ils,margin_pct,sell_ils,sell_pp_ils,sell_pp_usd,net_direct_vatfull,net_direct_vat50,net_partner_vatfull,net_partner_vat50,estimate_share_of_cost
+A,Signature 12d – 2 adults – Sep 2027,2,signature,M1,93569,6190,11132,104701,0.15,125390,62695,19243,13976,15411,8707,10142,68%
+A,Signature 12d – 2 adults – Sep 2027,2,signature,M1,93569,6190,11132,104701,0.2,133377,66689,20469,20523,22558,14854,16889,68%
+A,Signature 12d – 2 adults – Sep 2027,2,signature,M1,93569,6190,11132,104701,0.25,142450,71225,21862,27961,30677,21839,24555,68%
+B,Safari & Zanzibar couples 10d – 2 adults – Feb 2027,2,signature,M1,64813,6190,10708,75521,0.15,90445,45222,13880,9409,10444,5887,6922,60%
+B,Safari & Zanzibar couples 10d – 2 adults – Feb 2027,2,signature,M1,64813,6190,10708,75521,0.2,96206,48103,14765,14131,15599,10321,11789,60%
+B,Safari & Zanzibar couples 10d – 2 adults – Feb 2027,2,signature,M1,64813,6190,10708,75521,0.25,102750,51375,15769,19496,21455,15359,17318,60%
+C,"Family 12d – 2+2 (13,10) – Jul 2027",4,signature,M1,140472,11761,21960,162432,0.15,194530,48632,14927,22886,25112,14160,16386,65%
+C,"Family 12d – 2+2 (13,10) – Jul 2027",4,signature,M1,140472,11761,21960,162432,0.2,206920,51730,15878,33043,36199,23697,26853,65%
+C,"Family 12d – 2+2 (13,10) – Jul 2027",4,signature,M1,140472,11761,21960,162432,0.25,220997,55249,16958,44582,48796,34532,38746,65%

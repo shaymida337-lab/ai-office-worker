@@ -24,3 +24,7 @@
 | B21 | AI-visibility baseline not measurable | AEO progress unmeasured | Live site + manual checks or tool credits | Owner |
 | B22 | Cancellation law for packages wholly abroad vs supplier non-refundable deposits | Possible loss in the 14-day window | Lawyer opinion (07-Legal/phase3 §4) | Lawyer |
 | B23 | Tanzanian rule on foreign escorts/guides unconfirmed | Hebrew escort model at risk | Confirm with DMC/TTB | Owner |
+| B24 | Parallel process sends supplier email from hello@aut8.co.il (~92 sent threads 2026-12-03 vs 9 by this session) | Duplicate/inconsistent supplier messages | A26 | Owner |
+| B25 | Lemala, Zanzibar Collection, Shidolya require company registration before trade rates | No NET from 3 key suppliers | A25 | Owner |
+| B26 | Only 1 supplier's NET so far (Serengeti Wakanda, mid-range, cash balance on arrival) | Can't price Signature tier | Wait for Wildlux/ZanTours/Kiwoito/Lindo/Lion Crest | Us |
+| B27 | Keyword Planner needs owner's Google Ads account | No volumes/CPC | A28 | Owner |

@@ -45,3 +45,16 @@
 | 12 | 100 partners + commission plan | ✔ 107 mapped, 0 contacted | 12-Marketing/partners/ |
 | 13 | Legal / ops readiness | ✔ official sources; lawyer/accountant needed | 07-Legal/phase3/LEGAL-OPS-READINESS.md |
 | 14 | QA + final report | ✔ | 15-QA/QA-REPORT.md, 16-Launch/PHASE3-FINAL-REPORT.md |
+
+## Phase 4 (2026-12-03) – see 16-Launch/PHASE4-REPORT.md
+| # | Item | Status |
+|---|---|---|
+| 1 | Gmail dedupe | ✔ this session; ⚠ parallel sender (B24) |
+| 2 | ≥5 NET quotes | ◐ 3 from Serengeti Wakanda; 5+ in preparation |
+| 3–4 | Flights + competitors, 3 lead packages | ✔ 05-Pricing/v4 |
+| 5 | Keyword Planner | ✖ owner account needed (A28) |
+| 6 | Vercel preview | ✔ nyikara-preview (login-protected) |
+| 7 | Domains/trademarks | ✔ available; not purchased |
+| 8–9 | Advisors, client money | ✔ 07-Legal/phase4 (RFQs not sent) |
+| 10–11 | First 10 clients, organic plan | ✔ 12-Marketing/phase4, 13-SEO-AEO/phase4 |
+| 12 | ₪50k/₪100k model | ✔ 3.1 / 6.4 bookings per month |

@@ -1,0 +1,12 @@
+item,monthly_ils_at_50k_level,monthly_ils_at_100k_level,status
+"Accountant: bookkeeping, VAT reports, annual statements (Ltd)",1500,2500,to_quote
+"Lawyer: T&Cs, supplier/partner agreements (one-off ~₪15–25k amortised 12m)",1700,1700,to_quote
+s.12A client-money security (insurance policy/guarantee),1500,2500,to_quote – no public price found
+Professional liability + business insurance,500,800,to_quote
+"ITTAA membership (optional; base ₪4,500/yr + turnover-based addition, per passportnews)",375,700,published (year not verified)
+"Software: Workspace, CRM, WhatsApp Business, domain ($12/yr), hosting (Vercel free)",400,700,estimate
+"Organic content: photo licences, freelance writing/video",3000,5000,estimate
+Familiarisation trip to Tanzania (≈₪24k/yr amortised),2000,2000,estimate
+"Phone, bank, card terminal monthly, misc",800,1200,estimate
+Operations assistant (needed at ~6+ bookings/month),0,12000,estimate
+TOTAL,11775,29100,
