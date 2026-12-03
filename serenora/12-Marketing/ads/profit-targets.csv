@@ -1,0 +1,7 @@
+target_monthly_profit_ils,scenario,cac_ils,bookings_needed_per_month (blended mix),ad_budget_needed_ils_per_month,bookings_needed_if_all_7day_smart
+50000,conservative,25984,not viable (CAC > contribution),n/a,not viable
+50000,base,4688,3.6,16795,9.7
+50000,optimistic,1135,3.0,3400,6.3
+100000,conservative,25984,not viable (CAC > contribution),n/a,not viable
+100000,base,4688,6.3,29713,17.1
+100000,optimistic,1135,5.3,6016,11.2
