@@ -52,6 +52,7 @@ const DAY = {
   ],
   depart_zanzibar: { he: 'העברה לשדה התעופה בזנזיבר וטיסה הביתה.', en: 'Transfer to Zanzibar airport and fly home.' },
   depart_safari: { he: 'טיסה פנימית מהסרנגטי לארושה/קילימנג׳רו וטיסה הביתה.', en: 'Light-aircraft flight from the Serengeti to Arusha/Kilimanjaro and fly home.' },
+  depart_drive: { he: 'נסיעה חזרה לארושה/קילימנג׳רו (בדרך: שוק או בית קפה מקומי) וטיסה הביתה.', en: 'Drive back to Arusha/Kilimanjaro (a local market or coffee farm en route) and fly home.' },
 };
 
 // Lodge options per tier and area (keys of rates-2027.json). The Serengeti follows the month's migration zone unless the itinerary fixes one.
@@ -98,7 +99,8 @@ function plan(it) {
     for (let i = 0; i < nights; i++) push(tpl[Math.min(i, tpl.length - 1)]);
   }
   const hasBeach = it.seg.some((s) => s[0] === 'zanzibar');
-  push(hasBeach ? DAY.depart_zanzibar : DAY.depart_safari);
+  const lastSafari = [...it.seg].reverse().find((s) => s[0] !== 'zanzibar' && s[0] !== 'arusha');
+  push(hasBeach ? DAY.depart_zanzibar : lastSafari && lastSafari[0] === 'serengeti' ? DAY.depart_safari : DAY.depart_drive);
   return days;
 }
 

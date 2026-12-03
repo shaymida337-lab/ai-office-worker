@@ -1,0 +1,17 @@
+key,value,status,note
+net_discount_vs_rack,0.2,estimate,Contract (STO/NET) discount vs rack. Replace per lodge with signed NET.
+dmc_markup_on_net,0.15,estimate,DMC margin on lodge NET + its own ground.
+dmc_vehicle_day,300,estimate,DMC own-fleet cost per vehicle-day before its markup.
+dmc_markup_domestic_flights,0.05,estimate,DMC handling on scheduled light aircraft tickets.
+wire_fee_per_supplier_usd,35,public_third_party,Order of magnitude of a USD SWIFT transfer; confirm with the bank.
+cancellation_reserve_pct_sell,0.015,estimate,
+wire_fees_pct_cost,0.006,public_third_party,
+fx_buffer_consumed,0.33,estimate,
+contingency_consumed,0.5,estimate,
+cac_direct_ils,2500,estimate,Overwritten by the CAC model (08-Marketing/ads) per budget level.
+ops_per_booking_ils,1200,estimate,
+ops_extra_by_model_ils,"{""rack"":1200,""M1"":0,""M2"":400,""M3"":1200}",estimate,Extra coordination work when we buy from more suppliers.
+agent_commission_pct_sell,0.08,estimate,Commission to an Israeli travel agent/partner on sell price (see 21-Partners). Direct = 0.
+agent_support_ils,600,estimate,
+vat_on_margin_pct,0.18,to_confirm,Conservative: 18% of the margin (margin is VAT-inclusive: VAT = margin × 18/118). Confirm with an accountant.
+installments_extra_pct,0.015,estimate,

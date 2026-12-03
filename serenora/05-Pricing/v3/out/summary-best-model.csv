@@ -1,0 +1,961 @@
+itinerary,title_en,tier,season,party,reference_sell_ils (rack cost +20%),net_M1_ils,net_M2_ils,net_M3_ils,best_model_at_same_price,best_cost_ils,rack_cost_ils,saving_vs_rack_ils,breakeven_ils,min_price_9k_couple_ils,min_margin_pct_for_9k_couple
+NY01,Safari Essence – 7 days,smart,green_may,2 adults,46740,4985,4585,4099,M1,35786,36691,905,40659,45468,0.2
+NY01,Safari Essence – 7 days,smart,green_may,4 adults,80734,10996,10596,11587,M3,59422,63376,3954,66600,78601,0.25
+NY01,Safari Essence – 7 days,smart,green_may,6 adults,126821,19683,19283,21158,M3,93623,99554,5931,101011,122459,0.25
+NY01,Safari Essence – 7 days,smart,green_may,8 adults,160815,25694,25294,28645,M3,118330,126239,7909,125871,156681,0.25
+NY01,Safari Essence – 7 days,smart,shoulder_nov,2 adults,51160,5962,5562,5400,M1,38994,40160,1166,43886,48725,0.2
+NY01,Safari Essence – 7 days,smart,shoulder_nov,4 adults,89573,12950,12550,14188,M3,65053,70315,5262,72266,84318,0.25
+NY01,Safari Essence – 7 days,smart,shoulder_nov,6 adults,140079,22614,22214,25059,M3,102070,109962,7892,109510,131035,0.25
+NY01,Safari Essence – 7 days,smart,shoulder_nov,8 adults,178492,29601,29201,33847,M3,129593,140116,10523,137203,168115,0.25
+NY01,Safari Essence – 7 days,smart,calving_feb,2 adults,62254,8027,7627,8381,M3,44941,48870,3929,52030,54762,0.2
+NY01,Safari Essence – 7 days,smart,calving_feb,4 adults,111762,17080,16680,20151,M3,79876,87733,7857,87180,99366,0.2
+NY01,Safari Essence – 7 days,smart,calving_feb,6 adults,173362,28808,28408,34004,M3,124304,136090,11786,131881,153608,0.2
+NY01,Safari Essence – 7 days,smart,calving_feb,8 adults,222870,37861,37461,45774,M3,159239,174953,15714,167031,198212,0.2
+NY01,Safari Essence – 7 days,smart,peak_aug,2 adults,75957,10675,10275,11759,M3,54465,59626,5161,61613,64432,0.15
+NY01,Safari Essence – 7 days,smart,peak_aug,4 adults,137206,22037,21637,26567,M3,97385,107707,10322,104797,117142,0.2
+NY01,Safari Essence – 7 days,smart,peak_aug,6 adults,212510,36414,36014,43798,M3,151337,166820,15483,159081,181053,0.15
+NY01,Safari Essence – 7 days,smart,peak_aug,8 adults,273759,47777,47377,58607,M3,194257,214901,20644,202265,233764,0.2
+NY01,Safari Essence – 7 days,signature,green_may,2 adults,46740,4985,4585,4099,M1,35786,36691,905,40659,45468,0.2
+NY01,Safari Essence – 7 days,signature,green_may,4 adults,80734,10996,10596,11587,M3,59422,63376,3954,66600,78601,0.25
+NY01,Safari Essence – 7 days,signature,green_may,6 adults,126821,19683,19283,21158,M3,93623,99554,5931,101011,122459,0.25
+NY01,Safari Essence – 7 days,signature,green_may,8 adults,160815,25694,25294,28645,M3,118330,126239,7909,125871,156681,0.25
+NY01,Safari Essence – 7 days,signature,shoulder_nov,2 adults,56536,7735,7335,7464,M1,42188,44380,2192,47100,51967,0.2
+NY01,Safari Essence – 7 days,signature,shoulder_nov,4 adults,100324,16494,16094,18315,M3,70735,78755,8020,77982,90086,0.2
+NY01,Safari Essence – 7 days,signature,shoulder_nov,6 adults,156206,27930,27530,31250,M3,110592,122622,12030,118084,139687,0.2
+NY01,Safari Essence – 7 days,signature,shoulder_nov,8 adults,199995,36690,36290,42102,M3,140956,156996,16040,148635,179651,0.25
+NY01,Safari Essence – 7 days,signature,calving_feb,2 adults,68567,10430,10030,11094,M3,47926,53825,5899,55033,57793,0.2
+NY01,Safari Essence – 7 days,signature,calving_feb,4 adults,124387,21886,21486,25576,M3,85846,97644,11798,93187,105428,0.2
+NY01,Safari Essence – 7 days,signature,calving_feb,6 adults,192301,36019,35619,42143,M3,133259,150956,17697,140891,162700,0.2
+NY01,Safari Essence – 7 days,signature,calving_feb,8 adults,248121,47474,47074,56625,M3,171179,194775,23596,179045,210334,0.2
+NY01,Safari Essence – 7 days,signature,peak_aug,2 adults,82897,13219,12819,14661,M3,57845,65074,7229,65013,67862,0.15
+NY01,Safari Essence – 7 days,signature,peak_aug,4 adults,151087,27126,26726,32372,M3,104144,118603,14459,111597,124004,0.15
+NY01,Safari Essence – 7 days,signature,peak_aug,6 adults,233331,44047,43647,52505,M3,161475,183165,21690,169281,191345,0.15
+NY01,Safari Essence – 7 days,signature,peak_aug,8 adults,301520,57953,57553,70215,M3,207774,236693,28919,215865,247486,0.15
+NY01,Safari Essence – 7 days,luxury,green_may,2 adults,68830,10574,10174,11386,M3,47834,54032,6198,54941,57700,0.2
+NY01,Safari Essence – 7 days,luxury,green_may,4 adults,126199,22395,21995,26381,M3,86672,99067,12395,94017,106266,0.2
+NY01,Safari Essence – 7 days,luxury,green_may,6 adults,194376,36671,36271,43238,M3,133993,152585,18592,141630,163445,0.2
+NY01,Safari Essence – 7 days,luxury,green_may,8 adults,251745,48492,48092,58234,M3,172831,197620,24789,180706,212011,0.2
+NY01,Safari Essence – 7 days,luxury,shoulder_nov,2 adults,78840,12804,12404,14373,M3,54161,61890,7729,61306,64123,0.15
+NY01,Safari Essence – 7 days,luxury,shoulder_nov,4 adults,146219,26855,26455,32356,M3,99325,114782,15457,106749,119112,0.2
+NY01,Safari Essence – 7 days,luxury,shoulder_nov,6 adults,224406,43361,42961,52201,M3,152973,176159,23186,160727,182714,0.15
+NY01,Safari Essence – 7 days,luxury,shoulder_nov,8 adults,291785,57411,57011,70184,M3,198137,229051,30914,206169,237703,0.2
+NY01,Safari Essence – 7 days,luxury,calving_feb,2 adults,82344,13589,13189,15431,M3,56361,64640,8279,63520,66357,0.15
+NY01,Safari Essence – 7 days,luxury,calving_feb,4 adults,153227,28425,28025,34471,M3,103726,120283,16557,111176,123579,0.15
+NY01,Safari Essence – 7 days,luxury,calving_feb,6 adults,234917,45716,45316,55373,M3,159574,184410,24836,167368,189415,0.15
+NY01,Safari Essence – 7 days,luxury,calving_feb,8 adults,305800,60552,60152,74413,M3,206938,240053,33115,215024,246638,0.15
+NY01,Safari Essence – 7 days,luxury,peak_aug,2 adults,96930,16435,16035,19074,M3,66441,76090,9649,73662,76590,0.15
+NY01,Safari Essence – 7 days,luxury,peak_aug,4 adults,180439,33780,33380,41421,M3,122345,141644,19299,129910,142482,0.15
+NY01,Safari Essence – 7 days,luxury,peak_aug,6 adults,276716,53916,53516,65967,M3,188273,217222,28949,196243,218551,0.15
+NY01,Safari Essence – 7 days,luxury,peak_aug,8 adults,360224,71260,70860,88313,M3,244177,282776,38599,252492,284444,0.15
+NY01,Safari Essence – 7 days,ultra,green_may,2 adults,118732,13709,13309,17013,M3,90609,93204,2595,97978,101126,0.15
+NY01,Safari Essence – 7 days,ultra,green_may,4 adults,224717,28443,28043,37413,M3,171211,176403,5192,179077,192093,0.15
+NY01,Safari Essence – 7 days,ultra,green_may,6 adults,342795,45853,45453,59897,M3,261307,269094,7787,269727,292697,0.15
+NY01,Safari Essence – 7 days,ultra,green_may,8 adults,448780,60587,60187,80298,M3,341909,352292,10383,350826,383664,0.15
+NY01,Safari Essence – 7 days,ultra,shoulder_nov,2 adults,136098,15575,15175,20471,M3,103676,106837,3161,111126,114392,0.15
+NY01,Safari Essence – 7 days,ultra,shoulder_nov,4 adults,259449,32176,31776,44329,M3,197346,203667,6321,205372,218625,0.15
+NY01,Safari Essence – 7 days,ultra,shoulder_nov,6 adults,394893,51452,51052,70271,M3,300508,309991,9483,309170,332496,0.15
+NY01,Safari Essence – 7 days,ultra,shoulder_nov,8 adults,518244,68053,67653,94130,M3,394178,406822,12644,403416,436729,0.15
+NY01,Safari Essence – 7 days,ultra,calving_feb,2 adults,137608,15914,15514,20926,M3,104624,108022,3398,112080,115354,0.15
+NY01,Safari Essence – 7 days,ultra,calving_feb,4 adults,262469,32852,32452,45241,M3,199242,206038,6796,207280,220550,0.15
+NY01,Safari Essence – 7 days,ultra,calving_feb,6 adults,399423,52467,52067,71638,M3,303353,313547,10194,312032,335384,0.15
+NY01,Safari Essence – 7 days,ultra,calving_feb,8 adults,524284,69406,69006,95952,M3,397971,411563,13592,407233,440580,0.15
+NY01,Safari Essence – 7 days,ultra,peak_aug,2 adults,158304,18052,17652,24608,M3,120730,124269,3539,128285,131705,0.15
+NY01,Safari Essence – 7 days,ultra,peak_aug,4 adults,301900,36791,36391,52266,M3,229914,236992,7078,238141,251689,0.15
+NY01,Safari Essence – 7 days,ultra,peak_aug,6 adults,459551,58545,58145,82346,M3,350130,360747,10617,359097,382874,0.15
+NY01,Safari Essence – 7 days,ultra,peak_aug,8 adults,603147,77284,76884,110004,M3,459315,473470,14155,468954,502858,0.15
+NY02,Deep Safari – 8 days,smart,green_may,2 adults,48961,5711,5311,4826,M1,37113,38434,1321,41994,46815,0.2
+NY02,Deep Safari – 8 days,smart,green_may,4 adults,83432,12049,11649,12740,M3,60705,65494,4789,67891,79904,0.25
+NY02,Deep Safari – 8 days,smart,green_may,6 adults,131740,21462,21062,23038,M3,96232,103416,7184,103636,125109,0.25
+NY02,Deep Safari – 8 days,smart,green_may,8 adults,166211,27800,27400,30952,M3,120897,130476,9579,128454,159287,0.25
+NY02,Deep Safari – 8 days,smart,shoulder_nov,2 adults,53616,6736,6336,6184,M1,40497,42089,1592,45399,50251,0.2
+NY02,Deep Safari – 8 days,smart,shoulder_nov,4 adults,92743,14099,13699,15457,M3,66665,72803,6138,73887,85954,0.25
+NY02,Deep Safari – 8 days,smart,shoulder_nov,6 adults,145705,24536,24136,27112,M3,105172,114378,9206,112631,134184,0.25
+NY02,Deep Safari – 8 days,smart,shoulder_nov,8 adults,184831,31898,31498,36384,M3,132817,145093,12276,140446,171388,0.25
+NY02,Deep Safari – 8 days,smart,calving_feb,2 adults,69110,9787,9387,10494,M3,49194,54251,5057,56309,59080,0.2
+NY02,Deep Safari – 8 days,smart,calving_feb,4 adults,123730,20199,19799,24075,M3,87013,97128,10115,94361,106613,0.2
+NY02,Deep Safari – 8 days,smart,calving_feb,6 adults,192187,33688,33288,40041,M3,135694,150866,15172,143341,165172,0.2
+NY02,Deep Safari – 8 days,smart,calving_feb,8 adults,246807,44101,43701,53622,M3,173514,193743,20229,181394,212704,0.2
+NY02,Deep Safari – 8 days,smart,peak_aug,2 adults,83275,12533,12133,13997,M3,59025,65371,6346,66200,69061,0.15
+NY02,Deep Safari – 8 days,smart,peak_aug,4 adults,150100,25355,24955,30745,M3,105136,117828,12692,112595,125011,0.15
+NY02,Deep Safari – 8 days,smart,peak_aug,6 adults,232721,41589,41189,50213,M3,163647,182686,19039,171467,193550,0.15
+NY02,Deep Safari – 8 days,smart,peak_aug,8 adults,299545,54410,54010,66960,M3,209758,235143,25385,217861,249501,0.15
+NY02,Deep Safari – 8 days,signature,green_may,2 adults,48961,5711,5311,4826,M1,37113,38434,1321,41994,46815,0.2
+NY02,Deep Safari – 8 days,signature,green_may,4 adults,83432,12049,11649,12740,M3,60705,65494,4789,67891,79904,0.25
+NY02,Deep Safari – 8 days,signature,green_may,6 adults,131740,21462,21062,23038,M3,96232,103416,7184,103636,125109,0.25
+NY02,Deep Safari – 8 days,signature,green_may,8 adults,166211,27800,27400,30952,M3,120897,130476,9579,128454,159287,0.25
+NY02,Deep Safari – 8 days,signature,shoulder_nov,2 adults,58992,8508,8108,8248,M1,43691,46309,2618,48613,53494,0.2
+NY02,Deep Safari – 8 days,signature,shoulder_nov,4 adults,103494,17643,17243,19584,M3,72346,81243,8897,79604,91722,0.2
+NY02,Deep Safari – 8 days,signature,shoulder_nov,6 adults,161833,29853,29453,33304,M3,113694,127039,13345,121206,142836,0.2
+NY02,Deep Safari – 8 days,signature,shoulder_nov,8 adults,206335,38987,38587,44640,M3,144180,161973,17793,151879,182924,0.2
+NY02,Deep Safari – 8 days,signature,calving_feb,2 adults,75423,12190,11790,13207,M3,52179,59207,7028,59312,62111,0.15
+NY02,Deep Safari – 8 days,signature,calving_feb,4 adults,136356,25007,24607,29501,M3,92983,107039,14056,100368,112674,0.2
+NY02,Deep Safari – 8 days,signature,calving_feb,6 adults,211125,40898,40498,48179,M3,144649,165733,21084,152352,174263,0.2
+NY02,Deep Safari – 8 days,signature,calving_feb,8 adults,272058,53715,53315,64474,M3,185454,213565,28111,193407,224826,0.2
+NY02,Deep Safari – 8 days,signature,peak_aug,2 adults,90215,15077,14677,16899,M3,62404,70819,8415,69600,72491,0.15
+NY02,Deep Safari – 8 days,signature,peak_aug,4 adults,163980,30442,30042,36549,M3,111894,128724,16830,119395,131872,0.15
+NY02,Deep Safari – 8 days,signature,peak_aug,6 adults,253542,49221,48821,58920,M3,173785,199030,25245,181666,203842,0.15
+NY02,Deep Safari – 8 days,signature,peak_aug,8 adults,327306,64586,64186,78569,M3,223275,256936,33661,231461,263223,0.15
+NY02,Deep Safari – 8 days,luxury,green_may,2 adults,74476,12068,11668,13146,M3,51311,58464,7153,58439,61230,0.15
+NY02,Deep Safari – 8 days,luxury,green_may,4 adults,135748,24984,24584,29601,M3,92258,106562,14304,99637,111937,0.2
+NY02,Deep Safari – 8 days,luxury,green_may,6 adults,209571,40754,40354,48220,M3,143056,164513,21457,150748,172646,0.2
+NY02,Deep Safari – 8 days,luxury,green_may,8 adults,270843,53670,53270,64675,M3,184002,212612,28610,191947,223352,0.2
+NY02,Deep Safari – 8 days,luxury,shoulder_nov,2 adults,85914,14612,14212,16551,M3,58551,67442,8891,65723,68579,0.15
+NY02,Deep Safari – 8 days,luxury,shoulder_nov,4 adults,158623,30072,29672,36411,M3,106736,124519,17783,114205,126636,0.15
+NY02,Deep Safari – 8 days,luxury,shoulder_nov,6 adults,243884,48387,47987,58435,M3,164774,191449,26675,172600,194694,0.15
+NY02,Deep Safari – 8 days,luxury,shoulder_nov,8 adults,316593,63847,63447,78295,M3,212959,248526,35567,221082,252750,0.15
+NY02,Deep Safari – 8 days,luxury,calving_feb,2 adults,91169,15790,15390,18137,M3,61851,71568,9717,69044,71930,0.15
+NY02,Deep Safari – 8 days,luxury,calving_feb,4 adults,169135,32428,32028,39584,M3,113337,132771,19434,120847,133337,0.15
+NY02,Deep Safari – 8 days,luxury,calving_feb,6 adults,259650,51919,51519,63192,M3,174675,203825,29150,182562,204746,0.15
+NY02,Deep Safari – 8 days,luxury,calving_feb,8 adults,337615,68557,68157,84639,M3,226161,265028,38867,234365,266153,0.15
+NY02,Deep Safari – 8 days,luxury,peak_aug,2 adults,106783,18861,18461,22078,M3,72591,83824,11233,79850,82834,0.15
+NY02,Deep Safari – 8 days,luxury,peak_aug,4 adults,198400,38232,37832,47127,M3,133278,155744,22466,140911,153582,0.15
+NY02,Deep Safari – 8 days,luxury,peak_aug,6 adults,304529,60794,60394,74676,M3,205357,239055,33698,213433,235895,0.15
+NY02,Deep Safari – 8 days,luxury,peak_aug,8 adults,396146,80165,79765,99725,M3,266043,310975,44932,274493,306643,0.15
+NY02,Deep Safari – 8 days,ultra,green_may,2 adults,128753,14625,14225,18739,M3,98475,101071,2596,105894,109112,0.15
+NY02,Deep Safari – 8 days,ultra,green_may,4 adults,243016,29877,29477,40566,M3,185576,190768,5192,193531,206676,0.15
+NY02,Deep Safari – 8 days,ultra,green_may,6 adults,371116,48204,47804,64777,M3,283539,291326,7787,292096,315268,0.15
+NY02,Deep Safari – 8 days,ultra,green_may,8 adults,485379,63456,63056,86603,M3,370639,381023,10384,379733,412832,0.15
+NY02,Deep Safari – 8 days,ultra,shoulder_nov,2 adults,149708,16771,16371,22815,M3,114360,117521,3161,121876,125239,0.15
+NY02,Deep Safari – 8 days,ultra,shoulder_nov,4 adults,284927,34170,33770,48719,M3,217346,223667,6321,225495,238929,0.15
+NY02,Deep Safari – 8 days,ultra,shoulder_nov,6 adults,433981,54642,54242,77005,M3,331192,340675,9483,340043,363647,0.15
+NY02,Deep Safari – 8 days,ultra,shoulder_nov,8 adults,569199,72040,71640,102908,M3,434178,446822,12644,443662,477338,0.15
+NY02,Deep Safari – 8 days,ultra,calving_feb,2 adults,151218,17110,16710,23271,M3,115308,118706,3398,122830,126201,0.15
+NY02,Deep Safari – 8 days,ultra,calving_feb,4 adults,287947,34847,34447,49630,M3,219242,226038,6796,227403,240855,0.15
+NY02,Deep Safari – 8 days,ultra,calving_feb,6 adults,438511,55658,55258,78372,M3,334037,344231,10194,342905,366535,0.15
+NY02,Deep Safari – 8 days,ultra,calving_feb,8 adults,575239,73394,72994,104731,M3,437971,451563,13592,447479,481189,0.15
+NY02,Deep Safari – 8 days,ultra,peak_aug,2 adults,175068,19496,19096,27496,M3,133889,137428,3539,141525,145065,0.15
+NY02,Deep Safari – 8 days,ultra,peak_aug,4 adults,333685,39280,38880,57743,M3,254865,261942,7077,263245,277020,0.15
+NY02,Deep Safari – 8 days,ultra,peak_aug,6 adults,508099,62476,62076,90710,M3,388241,398857,10616,397442,421564,0.15
+NY02,Deep Safari – 8 days,ultra,peak_aug,8 adults,666716,82260,81860,120957,M3,509216,523372,14156,519162,553519,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,green_may,2 adults,65913,7150,8045,7633,M2,50508,51742,1234,56099,60414,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,green_may,4 adults,118252,15183,17488,18625,M3,88038,92827,4789,95531,107653,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,green_may,6 adults,183511,26034,29748,31843,M3,136872,144056,7184,144666,166368,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,green_may,8 adults,235849,34066,39190,42835,M3,175563,185142,9579,183595,214785,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,shoulder_nov,2 adults,70568,8174,9070,8991,M2,53893,55396,1503,59504,63850,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,shoulder_nov,4 adults,127562,17232,19536,21342,M3,93998,100136,6138,101528,113704,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,shoulder_nov,6 adults,197476,29107,32821,35918,M3,145812,155019,9207,153660,175444,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,shoulder_nov,8 adults,254470,38165,43288,48268,M3,187483,199759,12276,195588,226886,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,smart,calving_feb,2 adults,88570,11414,12690,13732,M3,64470,69527,5057,71818,74589,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,calving_feb,4 adults,163565,23710,26776,30824,M3,118284,128399,10115,125963,138359,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,calving_feb,6 adults,251481,38825,43681,50142,M3,182241,197413,15172,190313,212427,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,calving_feb,8 adults,326477,51122,57769,67234,M3,236054,256284,20230,244458,276197,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,peak_aug,2 adults,106043,14409,16006,17806,M3,76897,83243,6346,84322,87205,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,peak_aug,4 adults,196550,29362,33071,38633,M3,141599,154291,12692,149422,162029,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,peak_aug,6 adults,301939,47472,53293,62025,M3,217983,237022,19039,226276,248714,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,smart,peak_aug,8 adults,392446,62426,70357,82852,M3,282685,308070,25385,291376,323538,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,green_may,2 adults,65913,7150,8045,7633,M2,50508,51742,1234,56099,60414,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,green_may,4 adults,118252,15183,17488,18625,M3,88038,92827,4789,95531,107653,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,green_may,6 adults,183511,26034,29748,31843,M3,136872,144056,7184,144666,166368,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,green_may,8 adults,235849,34066,39190,42835,M3,175563,185142,9579,183595,214785,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,shoulder_nov,2 adults,72948,9008,9903,9970,M3,53505,57264,3759,60786,63457,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,shoulder_nov,4 adults,132320,18897,21202,23298,M3,96354,103872,7518,103899,116096,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,shoulder_nov,6 adults,204614,31606,35320,38854,M3,149346,160622,11276,157217,179032,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,shoulder_nov,8 adults,263987,41496,46620,52183,M3,192195,207230,15035,200330,231671,0.2
+NY03,Safari & Zanzibar for Couples – 10 days,signature,calving_feb,2 adults,91418,12562,13839,15036,M3,65720,71763,6043,73076,75858,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,calving_feb,4 adults,169261,26007,29074,33431,M3,120784,132870,12086,128479,140898,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,calving_feb,6 adults,260025,42271,47127,54052,M3,185992,204120,18128,194087,216235,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,calving_feb,8 adults,337868,55715,62362,72447,M3,241056,265226,24170,249491,281275,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,peak_aug,2 adults,109204,15627,17225,19203,M3,78345,85725,7380,85778,88675,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,peak_aug,4 adults,202873,31800,35509,41429,M3,144494,159255,14761,152334,164968,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,peak_aug,6 adults,311424,51129,56949,66218,M3,222325,244467,22142,230645,253122,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,signature,peak_aug,8 adults,405092,67301,75233,88443,M3,288474,317997,29523,297201,329416,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,green_may,2 adults,85005,11767,12663,13754,M3,60901,66729,5828,68227,70965,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,green_may,4 adults,157720,24638,26943,31088,M3,112155,123811,11656,119796,132137,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,green_may,6 adults,242072,40108,43822,50428,M3,172543,190026,17483,180556,202581,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,green_may,8 adults,314787,52979,58102,67762,M3,223797,247108,23311,232125,263753,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,shoulder_nov,2 adults,94211,13907,14714,16502,M3,66718,73956,7238,74080,76872,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,shoulder_nov,4 adults,176133,28919,31046,36585,M3,123790,138265,14475,131503,143949,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,shoulder_nov,6 adults,269691,46528,49975,58673,M3,189995,211707,21712,198116,220300,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,shoulder_nov,8 adults,351613,61539,66307,78756,M3,247067,276016,28949,255539,287378,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,calving_feb,2 adults,99467,15085,15892,18088,M3,70019,78081,8062,77401,80222,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,calving_feb,4 adults,186644,31274,33401,39757,M3,130391,146516,16125,138145,150651,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,calving_feb,6 adults,285457,50060,53508,63431,M3,199897,224084,24187,208078,230352,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,calving_feb,8 adults,372635,66250,71018,85100,M3,260269,292518,32249,268822,300781,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,peak_aug,2 adults,116910,17982,19169,22073,M3,82524,91775,9251,89984,92918,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,peak_aug,4 adults,219570,36730,39618,47389,M3,153863,172363,18500,161761,174480,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,peak_aug,6 adults,335827,58413,63003,75048,M3,235874,263624,27750,244277,266877,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,luxury,peak_aug,8 adults,438487,77161,83453,100364,M3,307212,344212,37000,316054,348438,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,green_may,2 adults,162274,17229,20740,24400,M3,124789,127385,2596,132508,135826,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,green_may,4 adults,311800,35483,43019,52302,M3,239572,244763,5191,247997,261494,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,green_may,6 adults,473420,56413,67974,82288,M3,363848,371635,7787,373038,396800,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,green_may,8 adults,622947,74668,90253,110190,M3,478630,489014,10384,488527,522467,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,shoulder_nov,2 adults,185582,19552,23609,28882,M3,142521,145682,3161,150349,153828,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,shoulder_nov,4 adults,358417,40129,48757,61266,M3,275036,281357,6321,283679,297498,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,shoulder_nov,6 adults,543345,63382,76581,95733,M3,417043,426526,9483,426561,450805,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,shoulder_nov,8 adults,716180,83959,101729,128117,M3,549558,562202,12644,559891,594475,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,calving_feb,2 adults,187092,19890,23947,29338,M3,143469,146867,3398,151303,154791,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,calving_feb,4 adults,361437,40806,49434,62177,M3,276932,283728,6796,285588,299423,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,calving_feb,6 adults,547875,64397,77596,97100,M3,419888,430082,10194,429424,453694,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,calving_feb,8 adults,722220,85313,103082,129940,M3,553351,566943,13592,563708,598326,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,peak_aug,2 adults,214863,22570,27389,34238,M3,165129,168668,3539,173096,176781,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,peak_aug,4 adults,415019,45828,55980,71641,M3,318712,325790,7078,327625,341840,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,peak_aug,6 adults,629229,72100,87584,111465,M3,483328,493945,10617,493254,518100,0.15
+NY03,Safari & Zanzibar for Couples – 10 days,ultra,peak_aug,8 adults,829385,95359,116175,148868,M3,636911,651067,14156,647782,683159,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,green_may,2 adults,66758,6463,7828,7232,M2,51611,52405,794,57209,61534,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,green_may,4 adults,118415,13644,16888,17446,M3,89768,92956,3188,97132,109409,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,green_may,6 adults,181251,23245,28369,29587,M3,137500,142282,4782,145158,167005,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,green_may,8 adults,232909,30427,37430,39802,M3,176457,182833,6376,184355,215692,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,shoulder_nov,2 adults,68507,6839,8204,7720,M2,52894,53778,884,58499,62837,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,shoulder_nov,4 adults,121915,14397,17641,18423,M3,92062,95703,3641,99441,111738,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,shoulder_nov,6 adults,186500,24374,29497,31051,M3,140941,146403,5462,148621,170499,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,shoulder_nov,8 adults,239907,31931,38933,41754,M3,181046,188327,7281,188972,220351,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,smart,calving_feb,2 adults,88195,10261,12134,12801,M3,65365,69233,3868,72579,75497,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,calving_feb,4 adults,161290,21241,25501,28585,M3,118876,126613,7737,126420,138961,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,calving_feb,6 adults,245564,34641,41288,46295,M3,181162,192767,11605,189089,211332,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,calving_feb,8 adults,318659,45621,54655,62078,M3,234674,250147,15473,242930,274796,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,peak_aug,2 adults,101002,12047,14348,15324,M3,75035,79286,4251,82309,85314,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,peak_aug,4 adults,184942,24473,29590,33292,M3,136677,145180,8503,144330,157032,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,peak_aug,6 adults,282022,39658,47590,53524,M3,208633,221387,12754,216729,239221,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,smart,peak_aug,8 adults,365962,52085,62832,71492,M3,270275,287280,17005,278750,310939,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,green_may,2 adults,66758,6463,7828,7232,M2,51611,52405,794,57209,61534,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,green_may,4 adults,118415,13644,16888,17446,M3,89768,92956,3188,97132,109409,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,green_may,6 adults,181251,23245,28369,29587,M3,137500,142282,4782,145158,167005,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,green_may,8 adults,232909,30427,37430,39802,M3,176457,182833,6376,184355,215692,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,shoulder_nov,2 adults,70887,7672,9037,8699,M2,54249,55646,1397,59863,64212,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,shoulder_nov,4 adults,126674,16063,19307,20381,M3,94419,99439,5020,101812,114131,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,shoulder_nov,6 adults,193638,26872,31996,33987,M3,144476,152006,7530,152177,174087,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,shoulder_nov,8 adults,249425,35263,42266,45669,M3,185758,195799,10041,193714,225135,0.2
+NY04,Honeymoon: Safari & Sea – 10 days,signature,calving_feb,2 adults,91043,11410,13283,14104,M3,66615,71469,4854,73837,76767,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,calving_feb,4 adults,166986,23538,27798,31191,M3,121377,131084,9707,128936,141499,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,calving_feb,6 adults,254107,38086,44733,50204,M3,184913,199474,14561,192863,215140,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,calving_feb,8 adults,330050,50215,59249,67291,M3,239675,259089,19414,247962,279873,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,peak_aug,2 adults,104163,13265,15566,16721,M3,76482,81768,5286,83765,86784,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,peak_aug,4 adults,191265,26911,32028,36087,M3,139571,150143,10572,147243,159971,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,peak_aug,6 adults,291506,43314,51246,57717,M3,212975,228833,15858,221098,243629,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,signature,peak_aug,8 adults,378609,56961,67708,77084,M3,276064,297208,21144,284575,316816,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,green_may,2 adults,82842,10406,11771,12445,M3,60476,65031,4555,67660,70534,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,green_may,4 adults,151871,21753,24998,28095,M3,110108,119218,9110,117598,130059,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,green_may,6 adults,230791,35298,40421,45449,M3,167505,181171,13666,175348,197467,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,green_may,8 adults,299819,46644,53647,61099,M3,217137,235358,18221,225285,256992,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,shoulder_nov,2 adults,89679,12050,13296,14491,M3,64790,70398,5608,72001,74914,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,shoulder_nov,4 adults,165544,25040,28048,32187,M3,118737,129952,11215,126280,138819,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,shoulder_nov,6 adults,251301,40229,44996,51587,M3,180448,197271,16823,188371,210607,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,shoulder_nov,8 adults,327165,53218,59747,69281,M3,234395,256825,22430,242649,274512,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,calving_feb,2 adults,94935,13228,14475,16078,M3,68091,74524,6433,75322,78265,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,calving_feb,4 adults,176055,27396,30403,35359,M3,125338,138203,12865,132921,145520,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,calving_feb,6 adults,267067,43761,48529,56344,M3,190350,209648,19298,198333,220660,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,calving_feb,8 adults,348187,57929,64457,75625,M3,247597,273327,25730,255932,287915,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,peak_aug,2 adults,111768,15793,17547,19709,M3,80419,87738,7319,87726,90780,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,peak_aug,4 adults,207761,32189,36212,42284,M3,148453,163092,14639,156179,168988,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,peak_aug,6 adults,315607,51120,57412,66901,M3,225793,247751,21958,233995,256643,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,luxury,peak_aug,8 adults,411599,67515,76075,89476,M3,293828,323105,29277,302448,334851,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,green_may,2 adults,162369,15132,19985,22848,M3,126904,127459,555,134497,137973,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,green_may,4 adults,310465,31125,41344,48821,M3,242604,243715,1111,250909,264573,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,green_may,6 adults,468912,49395,64981,76577,M3,366429,368096,1667,375496,399420,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,green_may,8 adults,617008,65388,86340,102550,M3,482129,484352,2223,491909,526020,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,shoulder_nov,2 adults,184571,16931,22511,26760,M3,144227,144888,661,151927,155561,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,shoulder_nov,4 adults,354870,34723,46398,56645,M3,277251,278573,1322,285769,299747,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,shoulder_nov,6 adults,535519,54792,72561,88313,M3,418399,420382,1983,427786,452182,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,shoulder_nov,8 adults,705818,72584,96448,118198,M3,551423,554067,2644,561629,596369,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,calving_feb,2 adults,184571,16931,22511,26760,M3,144227,144888,661,151927,155561,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,calving_feb,4 adults,354870,34723,46398,56645,M3,277251,278573,1322,285769,299747,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,calving_feb,6 adults,535519,54792,72561,88313,M3,418399,420382,1983,427786,452182,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,calving_feb,8 adults,705818,72584,96448,118198,M3,551423,554067,2644,561629,596369,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,peak_aug,2 adults,214957,19807,26403,32111,M3,167940,168741,801,175785,179634,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,peak_aug,4 adults,413681,40138,53844,67009,M3,323136,324740,1604,331937,346331,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,peak_aug,6 adults,624716,63083,83900,104029,M3,487997,490402,2405,497812,522839,0.15
+NY04,Honeymoon: Safari & Sea – 10 days,ultra,peak_aug,8 adults,823441,83415,111342,138928,M3,643194,646401,3207,653964,689537,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,green_may,2 adults,76974,9321,10217,10198,M2,58869,60425,1556,64511,68902,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,green_may,4 adults,136887,18728,21032,23156,M3,101066,107457,6391,108640,120880,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,green_may,6 adults,213208,31751,35465,38940,M3,157783,167368,9585,165705,187597,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,green_may,8 adults,273121,41157,46280,51898,M3,201620,214400,12780,209812,241238,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,shoulder_nov,2 adults,84535,10995,11890,12427,M3,62042,66360,4318,69375,72124,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,shoulder_nov,4 adults,152008,22073,24378,27612,M3,110691,119326,8635,118324,130651,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,shoulder_nov,6 adults,235889,36769,40483,45625,M3,172220,185173,12953,180232,202254,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,shoulder_nov,8 adults,303363,47849,52972,60811,M3,220870,238140,17270,229180,260781,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,calving_feb,2 adults,103572,14255,15532,17298,M3,75057,81304,6247,82470,85337,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,calving_feb,4 adults,190083,28595,31662,37355,M3,136722,149215,12493,144514,157078,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,calving_feb,6 adults,293001,46552,51408,60238,M3,211266,230006,18740,219517,241894,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,calving_feb,8 adults,379512,60892,67539,80295,M3,272930,297917,24987,281561,313635,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,peak_aug,2 adults,126813,18542,20140,23112,M3,91107,99549,8442,98619,101632,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,peak_aug,4 adults,234605,36832,40541,48645,M3,167283,184165,16882,175263,188104,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,peak_aug,6 adults,360765,59077,64897,77343,M3,257877,283200,25323,266415,289215,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",smart,peak_aug,8 adults,468556,77366,85298,102875,M3,334052,367817,33765,343059,375688,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,green_may,2 adults,76974,9321,10217,10198,M2,58869,60425,1556,64511,68902,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,green_may,4 adults,136887,18728,21032,23156,M3,101066,107457,6391,108640,120880,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,green_may,6 adults,213208,31751,35465,38940,M3,157783,167368,9585,165705,187597,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,green_may,8 adults,273121,41157,46280,51898,M3,201620,214400,12780,209812,241238,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,shoulder_nov,2 adults,89910,12766,13662,14490,M3,64883,70580,5697,72233,75008,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,shoulder_nov,4 adults,162760,25618,27923,31740,M3,116373,127767,11394,124040,136419,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,shoulder_nov,6 adults,252017,42087,45801,51817,M3,180743,197833,17090,188806,210906,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,shoulder_nov,8 adults,324866,54938,60061,69066,M3,232233,255020,22787,240613,272317,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,calving_feb,2 adults,109885,16659,17935,20011,M3,78042,86259,8217,85474,88368,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,calving_feb,4 adults,202708,33402,36468,42780,M3,142692,159126,16434,150521,163139,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,calving_feb,6 adults,311939,53762,58618,68376,M3,220221,244872,24651,228528,250986,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,calving_feb,8 adults,404763,70505,77152,91146,M3,284871,317739,32868,293575,325757,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,peak_aug,2 adults,133754,21087,22684,26014,M3,94487,104997,10510,102019,105063,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,peak_aug,4 adults,248485,41920,45629,54449,M3,174041,195061,21020,182063,194966,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,peak_aug,6 adults,381586,66709,72529,86049,M3,268015,299545,31530,276615,299507,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",signature,peak_aug,8 adults,496317,87542,95474,114484,M3,347569,389609,42040,356659,389410,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,green_may,2 adults,105496,16352,17247,19426,M3,74390,82815,8425,81799,84659,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,green_may,4 adults,195217,33010,35315,41832,M3,136395,153245,16850,144186,156747,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,green_may,6 adults,300060,53064,56778,66844,M3,210272,235547,25275,218517,240885,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,green_may,8 adults,389780,69721,74845,89250,M3,272278,305978,33700,280905,312972,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,shoulder_nov,2 adults,119129,19481,20288,23504,M3,82995,93516,10521,90457,93396,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,shoulder_nov,4 adults,222483,39269,41395,49988,M3,153607,174649,21042,161503,174220,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,shoulder_nov,6 adults,340959,62452,65899,79078,M3,236089,267653,31564,244493,267095,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,shoulder_nov,8 adults,444313,82239,87007,105562,M3,306700,348785,42085,315539,347919,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,calving_feb,2 adults,124385,20659,21466,25090,M3,86296,97642,11346,93778,96747,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,calving_feb,4 adults,232994,41624,43751,53160,M3,160208,182900,22692,168145,180921,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,calving_feb,6 adults,356725,65984,69431,83835,M3,245990,280029,34039,254455,277147,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,calving_feb,8 adults,465335,86950,91717,111906,M3,319902,365288,45386,328822,361322,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,peak_aug,2 adults,145838,24455,25642,30285,M3,101319,114482,13163,108894,111999,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,peak_aug,4 adults,273939,48877,51766,63212,M3,188715,215042,26327,196827,209863,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,peak_aug,6 adults,419123,77033,81623,99082,M3,289520,329011,39491,298253,321340,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",luxury,peak_aug,8 adults,547224,101455,107746,132009,M3,376916,429571,52655,386187,419204,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,green_may,2 adults,192596,22202,25713,31307,M3,146552,151188,4636,154405,157921,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,green_may,4 adults,368960,44632,52168,65516,M3,280361,289633,9272,289038,302905,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,green_may,6 adults,560902,70535,82096,102408,M3,426400,440308,13908,435976,460305,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,green_may,8 adults,737265,92964,108550,136616,M3,560209,578753,18544,570608,605289,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,shoulder_nov,2 adults,222153,25436,29493,37245,M3,168729,174390,5661,176719,180436,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,shoulder_nov,4 adults,428073,51099,59727,77391,M3,324715,336037,11322,333665,347934,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,shoulder_nov,6 adults,649572,80236,93435,120221,M3,492931,509914,16983,502916,527849,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,shoulder_nov,8 adults,855492,105899,123669,160367,M3,648917,671561,22644,659862,695348,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,calving_feb,2 adults,225173,26113,30170,38156,M3,170626,176761,6135,178627,182361,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,calving_feb,4 adults,434113,52453,61080,79213,M3,328508,340778,12270,337481,351785,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,calving_feb,6 adults,658632,82266,95465,122955,M3,498621,517026,18405,508641,533625,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,calving_feb,8 adults,867572,108606,126376,164012,M3,656504,681044,24540,667495,703049,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,peak_aug,2 adults,256866,29087,33906,43732,M3,195364,201640,6276,203518,207476,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,peak_aug,4 adults,495539,58065,68216,90028,M3,376446,388998,12552,385714,400453,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,peak_aug,6 adults,751752,90854,106338,139347,M3,571297,590125,18828,581764,607408,0.15
+NY05,"Signature – Tanzania & Zanzibar, 12 days",ultra,peak_aug,8 adults,990424,119831,140647,185642,M3,752379,777483,25104,763961,800385,0.15
+NY06,Family Safari – 12 days,smart,green_may,2 adults,76974,9321,10217,10198,M2,58869,60425,1556,64511,68902,0.15
+NY06,Family Safari – 12 days,smart,green_may,4 adults,136887,18728,21032,23156,M3,101066,107457,6391,108640,120880,0.15
+NY06,Family Safari – 12 days,smart,green_may,6 adults,213208,31751,35465,38940,M3,157783,167368,9585,165705,187597,0.15
+NY06,Family Safari – 12 days,smart,green_may,8 adults,273121,41157,46280,51898,M3,201620,214400,12780,209812,241238,0.15
+NY06,Family Safari – 12 days,smart,green_may,"family 2+2 (10,14)",112179,14861,16461,17581,M3,83268,88061,4793,90732,102810,0.2
+NY06,Family Safari – 12 days,smart,shoulder_nov,2 adults,84535,10995,11890,12427,M3,62042,66360,4318,69375,72124,0.15
+NY06,Family Safari – 12 days,smart,shoulder_nov,4 adults,152008,22073,24378,27612,M3,110691,119326,8635,118324,130651,0.15
+NY06,Family Safari – 12 days,smart,shoulder_nov,6 adults,235889,36769,40483,45625,M3,172220,185173,12953,180232,202254,0.15
+NY06,Family Safari – 12 days,smart,shoulder_nov,8 adults,303363,47849,52972,60811,M3,220870,238140,17270,229180,260781,0.15
+NY06,Family Safari – 12 days,smart,shoulder_nov,"family 2+2 (10,14)",123314,17335,18935,20888,M3,90325,96802,6477,97833,109975,0.2
+NY06,Family Safari – 12 days,smart,calving_feb,2 adults,103572,14255,15532,17298,M3,75057,81304,6247,82470,85337,0.15
+NY06,Family Safari – 12 days,smart,calving_feb,4 adults,190083,28595,31662,37355,M3,136722,149215,12493,144514,157078,0.15
+NY06,Family Safari – 12 days,smart,calving_feb,6 adults,293001,46552,51408,60238,M3,211266,230006,18740,219517,241894,0.15
+NY06,Family Safari – 12 days,smart,calving_feb,8 adults,379512,60892,67539,80295,M3,272930,297917,24987,281561,313635,0.15
+NY06,Family Safari – 12 days,smart,calving_feb,"family 2+2 (10,14)",151870,22226,24397,28195,M3,109848,119218,9370,117475,129795,0.15
+NY06,Family Safari – 12 days,smart,peak_aug,2 adults,126813,18542,20140,23112,M3,91107,99549,8442,98619,101632,0.15
+NY06,Family Safari – 12 days,smart,peak_aug,4 adults,234605,36832,40541,48645,M3,167283,184165,16882,175263,188104,0.15
+NY06,Family Safari – 12 days,smart,peak_aug,6 adults,360765,59077,64897,77343,M3,257877,283200,25323,266415,289215,0.15
+NY06,Family Safari – 12 days,smart,peak_aug,8 adults,468556,77366,85298,102875,M3,334052,367817,33765,343059,375688,0.15
+NY06,Family Safari – 12 days,smart,peak_aug,"family 2+2 (10,14)",187132,28677,31330,36985,M3,134237,146898,12661,142014,154555,0.15
+NY06,Family Safari – 12 days,signature,green_may,2 adults,76974,9321,10217,10198,M2,58869,60425,1556,64511,68902,0.15
+NY06,Family Safari – 12 days,signature,green_may,4 adults,136887,18728,21032,23156,M3,101066,107457,6391,108640,120880,0.15
+NY06,Family Safari – 12 days,signature,green_may,6 adults,213208,31751,35465,38940,M3,157783,167368,9585,165705,187597,0.15
+NY06,Family Safari – 12 days,signature,green_may,8 adults,273121,41157,46280,51898,M3,201620,214400,12780,209812,241238,0.15
+NY06,Family Safari – 12 days,signature,green_may,"family 2+2 (10,14)",112179,14861,16461,17581,M3,83268,88061,4793,90732,102810,0.2
+NY06,Family Safari – 12 days,signature,shoulder_nov,2 adults,89910,12766,13662,14490,M3,64883,70580,5697,72233,75008,0.15
+NY06,Family Safari – 12 days,signature,shoulder_nov,4 adults,162760,25618,27923,31740,M3,116373,127767,11394,124040,136419,0.15
+NY06,Family Safari – 12 days,signature,shoulder_nov,6 adults,252017,42087,45801,51817,M3,180743,197833,17090,188806,210906,0.15
+NY06,Family Safari – 12 days,signature,shoulder_nov,8 adults,324866,54938,60061,69066,M3,232233,255020,22787,240613,272317,0.15
+NY06,Family Safari – 12 days,signature,shoulder_nov,"family 2+2 (10,14)",131275,19976,21576,23966,M3,94506,103051,8545,102039,114219,0.2
+NY06,Family Safari – 12 days,signature,calving_feb,2 adults,109885,16659,17935,20011,M3,78042,86259,8217,85474,88368,0.15
+NY06,Family Safari – 12 days,signature,calving_feb,4 adults,202708,33402,36468,42780,M3,142692,159126,16434,150521,163139,0.15
+NY06,Family Safari – 12 days,signature,calving_feb,6 adults,311939,53762,58618,68376,M3,220221,244872,24651,228528,250986,0.15
+NY06,Family Safari – 12 days,signature,calving_feb,8 adults,404763,70505,77152,91146,M3,284871,317739,32868,293575,325757,0.15
+NY06,Family Safari – 12 days,signature,calving_feb,"family 2+2 (10,14)",161236,25813,27985,32246,M3,114245,126571,12326,121899,134259,0.15
+NY06,Family Safari – 12 days,signature,peak_aug,2 adults,133754,21087,22684,26014,M3,94487,104997,10510,102019,105063,0.15
+NY06,Family Safari – 12 days,signature,peak_aug,4 adults,248485,41920,45629,54449,M3,174041,195061,21020,182063,194966,0.15
+NY06,Family Safari – 12 days,signature,peak_aug,6 adults,381586,66709,72529,86049,M3,268015,299545,31530,276615,299507,0.15
+NY06,Family Safari – 12 days,signature,peak_aug,8 adults,496317,87542,95474,114484,M3,347569,389609,42040,356659,389410,0.15
+NY06,Family Safari – 12 days,signature,peak_aug,"family 2+2 (10,14)",197439,32475,35128,41320,M3,139225,154990,15765,147033,159619,0.15
+NY06,Family Safari – 12 days,luxury,green_may,2 adults,105496,16352,17247,19426,M3,74390,82815,8425,81799,84659,0.15
+NY06,Family Safari – 12 days,luxury,green_may,4 adults,195217,33010,35315,41832,M3,136395,153245,16850,144186,156747,0.15
+NY06,Family Safari – 12 days,luxury,green_may,6 adults,300060,53064,56778,66844,M3,210272,235547,25275,218517,240885,0.15
+NY06,Family Safari – 12 days,luxury,green_may,8 adults,389780,69721,74845,89250,M3,272278,305978,33700,280905,312972,0.15
+NY06,Family Safari – 12 days,luxury,green_may,"family 2+2 (10,14)",135613,21031,22631,25484,M3,96978,106456,9478,104526,116729,0.2
+NY06,Family Safari – 12 days,luxury,shoulder_nov,2 adults,119129,19481,20288,23504,M3,82995,93516,10521,90457,93396,0.15
+NY06,Family Safari – 12 days,luxury,shoulder_nov,4 adults,222483,39269,41395,49988,M3,153607,174649,21042,161503,174220,0.15
+NY06,Family Safari – 12 days,luxury,shoulder_nov,6 adults,340959,62452,65899,79078,M3,236089,267653,31564,244493,267095,0.15
+NY06,Family Safari – 12 days,luxury,shoulder_nov,8 adults,444313,82239,87007,105562,M3,306700,348785,42085,315539,347919,0.15
+NY06,Family Safari – 12 days,luxury,shoulder_nov,"family 2+2 (10,14)",151045,24601,26067,30087,M3,106734,118571,11837,114342,126634,0.15
+NY06,Family Safari – 12 days,luxury,calving_feb,2 adults,124385,20659,21466,25090,M3,86296,97642,11346,93778,96747,0.15
+NY06,Family Safari – 12 days,luxury,calving_feb,4 adults,232994,41624,43751,53160,M3,160208,182900,22692,168145,180921,0.15
+NY06,Family Safari – 12 days,luxury,calving_feb,6 adults,356725,65984,69431,83835,M3,245990,280029,34039,254455,277147,0.15
+NY06,Family Safari – 12 days,luxury,calving_feb,8 adults,465335,86950,91717,111906,M3,319902,365288,45386,328822,361322,0.15
+NY06,Family Safari – 12 days,luxury,calving_feb,"family 2+2 (10,14)",156958,25926,27393,31872,M3,110447,123212,12765,118078,130403,0.15
+NY06,Family Safari – 12 days,luxury,peak_aug,2 adults,145838,24455,25642,30285,M3,101319,114482,13163,108894,111999,0.15
+NY06,Family Safari – 12 days,luxury,peak_aug,4 adults,273939,48877,51766,63212,M3,188715,215042,26327,196827,209863,0.15
+NY06,Family Safari – 12 days,luxury,peak_aug,6 adults,419123,77033,81623,99082,M3,289520,329011,39491,298253,321340,0.15
+NY06,Family Safari – 12 days,luxury,peak_aug,8 adults,547224,101455,107746,132009,M3,376916,429571,52655,386187,419204,0.15
+NY06,Family Safari – 12 days,luxury,peak_aug,"family 2+2 (10,14)",185196,30666,32704,38423,M3,130570,145379,14809,138324,150832,0.15
+NY06,Family Safari – 12 days,ultra,green_may,2 adults,192596,22202,25713,31307,M3,146552,151188,4636,154405,157921,0.15
+NY06,Family Safari – 12 days,ultra,green_may,4 adults,368960,44632,52168,65516,M3,280361,289633,9272,289038,302905,0.15
+NY06,Family Safari – 12 days,ultra,green_may,6 adults,560902,70535,82096,102408,M3,426400,440308,13908,435976,460305,0.15
+NY06,Family Safari – 12 days,ultra,green_may,8 adults,737265,92964,108550,136616,M3,560209,578753,18544,570608,605289,0.15
+NY06,Family Safari – 12 days,ultra,green_may,"family 2+2 (10,14)",292779,35203,40727,49945,M3,223524,229831,6307,231851,245202,0.15
+NY06,Family Safari – 12 days,ultra,shoulder_nov,2 adults,222153,25436,29493,37245,M3,168729,174390,5661,176719,180436,0.15
+NY06,Family Safari – 12 days,ultra,shoulder_nov,4 adults,428073,51099,59727,77391,M3,324715,336037,11322,333665,347934,0.15
+NY06,Family Safari – 12 days,ultra,shoulder_nov,6 adults,649572,80236,93435,120221,M3,492931,509914,16983,502916,527849,0.15
+NY06,Family Safari – 12 days,ultra,shoulder_nov,8 adults,855492,105899,123669,160367,M3,648917,671561,22644,659862,695348,0.15
+NY06,Family Safari – 12 days,ultra,shoulder_nov,"family 2+2 (10,14)",335192,39634,45976,58298,M3,255551,263126,7575,264075,277717,0.15
+NY06,Family Safari – 12 days,ultra,calving_feb,2 adults,225173,26113,30170,38156,M3,170626,176761,6135,178627,182361,0.15
+NY06,Family Safari – 12 days,ultra,calving_feb,4 adults,434113,52453,61080,79213,M3,328508,340778,12270,337481,351785,0.15
+NY06,Family Safari – 12 days,ultra,calving_feb,6 adults,658632,82266,95465,122955,M3,498621,517026,18405,508641,533625,0.15
+NY06,Family Safari – 12 days,ultra,calving_feb,8 adults,867572,108606,126376,164012,M3,656504,681044,24540,667495,703049,0.15
+NY06,Family Safari – 12 days,ultra,calving_feb,"family 2+2 (10,14)",338967,40480,46822,59437,M3,257921,266089,8168,266460,280123,0.15
+NY06,Family Safari – 12 days,ultra,peak_aug,2 adults,256866,29087,33906,43732,M3,195364,201640,6276,203518,207476,0.15
+NY06,Family Safari – 12 days,ultra,peak_aug,4 adults,495539,58065,68216,90028,M3,376446,388998,12552,385714,400453,0.15
+NY06,Family Safari – 12 days,ultra,peak_aug,6 adults,751752,90854,106338,139347,M3,571297,590125,18828,581764,607408,0.15
+NY06,Family Safari – 12 days,ultra,peak_aug,8 adults,990424,119831,140647,185642,M3,752379,777483,25104,763961,800385,0.15
+NY06,Family Safari – 12 days,ultra,peak_aug,"family 2+2 (10,14)",386570,44886,52371,67769,M3,295131,303458,8327,303899,317900,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,green_may,2 adults,64137,6511,7406,6983,M2,49518,50347,829,55102,59409,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,green_may,4 adults,114699,13904,16209,17324,M3,86084,90039,3955,93565,105669,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,green_may,6 adults,178182,24116,27830,29892,M3,133941,139873,5932,141717,163392,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,green_may,8 adults,228744,31509,36633,40234,M3,171655,179564,7909,179663,210818,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,green_may,"family 2+2 (10,14)",95001,11102,12702,13115,M3,71610,74576,2966,79002,90974,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,shoulder_nov,2 adults,68556,7488,8383,8283,M2,52726,53817,1091,58330,62666,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,shoulder_nov,4 adults,123538,15858,18163,19925,M3,91716,96977,5261,99231,111386,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,shoulder_nov,6 adults,191440,27047,30761,33793,M3,142388,150280,7892,150216,171968,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,shoulder_nov,8 adults,246422,35418,40541,45436,M3,182918,193441,10523,190995,222252,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,shoulder_nov,"family 2+2 (10,14)",101501,12545,14145,15043,M3,75732,79678,3946,83150,95160,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,calving_feb,2 adults,83573,9848,11124,11941,M3,61676,65605,3929,69007,71752,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,calving_feb,4 adults,153571,20578,23644,27240,M3,112696,120553,7857,120341,132686,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,calving_feb,6 adults,236490,34126,38983,44766,M3,173859,185645,11786,181880,203918,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,calving_feb,8 adults,306488,44856,51503,60066,M3,224879,240593,15714,233214,264852,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,calving_feb,"family 2+2 (10,14)",124026,16084,18256,20530,M3,91468,97361,5893,98982,111135,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,peak_aug,2 adults,100583,12744,14341,15887,M3,73797,78958,5161,81202,84058,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,peak_aug,4 adults,185631,26033,29742,34797,M3,135398,145720,10322,143183,155734,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,peak_aug,6 adults,285560,42478,48299,56269,M3,208682,224165,15483,216918,239271,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,peak_aug,8 adults,370608,55767,63699,75179,M3,270283,290927,20644,278898,310948,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,smart,peak_aug,"family 2+2 (10,14)",149992,20457,23110,26528,M3,110003,117744,7741,117631,129952,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,green_may,2 adults,64137,6511,7406,6983,M2,49518,50347,829,55102,59409,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,green_may,4 adults,114699,13904,16209,17324,M3,86084,90039,3955,93565,105669,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,green_may,6 adults,178182,24116,27830,29892,M3,133941,139873,5932,141717,163392,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,green_may,8 adults,228744,31509,36633,40234,M3,171655,179564,7909,179663,210818,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,green_may,"family 2+2 (10,14)",95001,11102,12702,13115,M3,71610,74576,2966,79002,90974,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,shoulder_nov,2 adults,73932,9260,10155,10347,M3,54027,58037,4010,61310,63986,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,shoulder_nov,4 adults,134289,19402,21707,24052,M3,97397,105417,8020,104948,117154,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,shoulder_nov,6 adults,207568,32364,36078,39985,M3,150910,162941,12031,158790,180620,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,shoulder_nov,8 adults,267925,42507,47630,53691,M3,194281,210321,16040,202428,233788,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,shoulder_nov,"family 2+2 (10,14)",109462,15185,16785,18122,M3,79913,85928,6015,87356,99404,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,calving_feb,2 adults,89886,12251,13527,14654,M3,64661,70560,5899,72010,74783,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,calving_feb,4 adults,166196,25384,28450,32665,M3,118666,130464,11798,126348,138747,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,calving_feb,6 adults,255428,41336,46193,52904,M3,182814,200511,17697,190891,213009,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,calving_feb,8 adults,331739,54470,61117,70917,M3,236819,260415,23596,245228,276974,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,calving_feb,"family 2+2 (10,14)",133392,19671,21843,24581,M3,95865,104713,8848,103406,115599,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,peak_aug,2 adults,107523,15288,16885,18789,M3,77176,84406,7230,84602,87488,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,peak_aug,4 adults,199511,31121,34830,40601,M3,142157,156616,14459,149983,162596,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,peak_aug,6 adults,306381,50110,55931,64976,M3,218819,240509,21690,227117,249563,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,peak_aug,8 adults,398369,65943,73875,86787,M3,283800,312720,28920,292498,324670,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,signature,peak_aug,"family 2+2 (10,14)",160300,24256,26909,30864,M3,114991,125835,10844,122650,135016,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,green_may,2 adults,86227,12100,12995,14269,M3,61491,67688,6197,68820,71564,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,green_may,4 adults,160164,25303,27608,32118,M3,113334,125729,12395,120983,133334,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,green_may,6 adults,245737,41105,44819,51973,M3,174312,192904,18592,182336,204378,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,green_may,8 adults,319675,54309,59432,69823,M3,226156,250945,24789,234499,266148,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,green_may,"family 2+2 (10,14)",114107,16302,17902,19711,M3,82602,89574,6972,90061,102134,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,shoulder_nov,2 adults,96106,14396,15202,17234,M3,67715,75443,7728,75083,77883,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,shoulder_nov,4 adults,179923,29896,32023,38049,M3,125782,141239,15457,133508,145972,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,shoulder_nov,6 adults,275375,47993,51440,60868,M3,192984,216169,23185,201123,223334,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,shoulder_nov,8 adults,359192,63493,68261,81683,M3,251052,281966,30914,259548,291423,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,shoulder_nov,"family 2+2 (10,14)",125336,18938,20405,23067,M3,89694,98389,8695,97197,109334,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,calving_feb,2 adults,99610,15181,15988,18291,M3,69915,78194,8279,77296,80117,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,calving_feb,4 adults,186930,31466,33593,40163,M3,130183,146740,16557,137935,150440,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,calving_feb,6 adults,285886,50348,53796,64040,M3,199585,224421,24836,207764,230035,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,calving_feb,8 adults,373207,66634,71402,85912,M3,259853,292967,33114,268403,300358,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,calving_feb,"family 2+2 (10,14)",129277,19821,21287,24256,M3,92169,101483,9314,99688,111847,0.2
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,peak_aug,2 adults,118118,18322,19509,22611,M3,83073,92723,9650,90536,93475,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,peak_aug,4 adults,221986,37410,40298,48464,M3,154960,174259,19299,162865,175594,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,peak_aug,6 adults,339451,59433,64023,76661,M3,237520,266469,28949,245933,268548,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,peak_aug,8 adults,443319,78521,84813,102515,M3,309407,348005,38598,318262,350667,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,luxury,peak_aug,"family 2+2 (10,14)",154216,23826,25864,29825,M3,110204,121059,10855,117833,130156,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,green_may,2 adults,162232,17116,20627,24393,M3,124756,127352,2596,132475,135793,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,green_may,4 adults,311717,35257,42793,52288,M3,239506,244698,5192,247931,261428,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,green_may,6 adults,473295,56075,67635,82266,M3,363749,371536,7787,372939,396700,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,green_may,8 adults,622780,74216,89801,110161,M3,478499,488882,10383,488395,522334,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,green_may,"family 2+2 (10,14)",250053,28231,33755,40241,M3,192825,196291,3466,200963,214036,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,shoulder_nov,2 adults,185219,19404,23461,28819,M3,142236,145397,3161,150063,153539,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,shoulder_nov,4 adults,357692,39835,48463,61141,M3,274466,280788,6322,283107,296920,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,shoulder_nov,6 adults,542258,62941,76140,95546,M3,416189,425672,9483,425702,449939,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,shoulder_nov,8 adults,714730,83371,101141,127867,M3,548420,561063,12643,558746,593319,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,shoulder_nov,"family 2+2 (10,14)",283422,31422,37764,46562,M3,218327,222486,4159,226622,239926,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,calving_feb,2 adults,186729,19743,23800,29275,M3,143185,146583,3398,151017,154502,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,calving_feb,4 adults,360712,40512,49139,62052,M3,276363,283159,6796,285015,298846,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,calving_feb,6 adults,546788,63957,77155,96913,M3,419034,429228,10194,428564,452827,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,calving_feb,8 adults,720770,84725,102494,129690,M3,552213,565805,13592,562562,597170,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,calving_feb,"family 2+2 (10,14)",285309,31845,38187,47131,M3,219512,223968,4456,227814,241129,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,peak_aug,2 adults,215270,22471,27290,34309,M3,165448,168987,3539,173417,177104,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,peak_aug,4 adults,415832,45630,55782,71781,M3,319350,326428,7078,328267,342487,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,peak_aug,6 adults,630447,71802,87286,111675,M3,484284,494901,10617,494216,519071,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,peak_aug,8 adults,831009,94961,115778,149147,M3,638187,652342,14155,649066,684453,0.15
+NY07,Bar/Bat Mitzvah Safari – 10 days,ultra,peak_aug,"family 2+2 (10,14)",328234,35890,43375,54658,M3,253049,257663,4614,261558,275177,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,green_may,2 adults,63454,8219,7819,7668,M1,48477,49811,1334,53428,58353,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,green_may,4 adults,108713,16326,15926,17784,M3,79716,85340,5624,87019,99204,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,green_may,6 adults,171513,28245,27845,30923,M3,126202,134638,8436,133791,155535,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,green_may,8 adults,216773,36353,35953,41040,M3,158919,170167,11248,166709,197887,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,shoulder_nov,2 adults,68344,9290,8890,9083,M1,52038,53650,1612,57011,61968,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,shoulder_nov,4 adults,118495,18470,18070,20616,M3,86004,93018,7014,93345,105588,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,shoulder_nov,6 adults,186185,31461,31061,35170,M3,135634,146156,10522,143281,165111,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,shoulder_nov,8 adults,236336,40641,40241,46704,M3,171495,185524,14029,179362,210655,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,calving_feb,2 adults,74362,10217,9817,10533,M3,54366,58374,4008,61513,64331,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,calving_feb,4 adults,130530,20324,19924,23515,M3,94450,102466,8016,101844,114163,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,calving_feb,6 adults,204239,34243,33843,39520,M3,148304,160327,12023,156028,177973,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,calving_feb,8 adults,260407,44350,43950,52503,M3,188388,204419,16031,196359,227805,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,smart,peak_aug,2 adults,97217,15317,14917,17377,M3,68784,76315,7531,76019,78968,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,peak_aug,4 adults,176240,30524,30124,37203,M3,123286,138349,15063,130856,143437,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,peak_aug,6 adults,272804,49544,49144,60052,M3,191556,214151,22595,199547,221885,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,smart,peak_aug,8 adults,351827,64750,64350,79878,M3,246058,276184,30126,254384,286353,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,green_may,2 adults,63454,8219,7819,7668,M1,48477,49811,1334,53428,58353,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,green_may,4 adults,108713,16326,15926,17784,M3,79716,85340,5624,87019,99204,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,green_may,6 adults,171513,28245,27845,30923,M3,126202,134638,8436,133791,155535,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,green_may,8 adults,216773,36353,35953,41040,M3,158919,170167,11248,166709,197887,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,shoulder_nov,2 adults,73720,11062,10662,11147,M3,52984,57870,4886,60122,62928,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,shoulder_nov,4 adults,129246,22014,21614,24743,M3,91685,101458,9773,99062,111356,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,shoulder_nov,6 adults,202313,36778,36378,41362,M3,144156,158816,14660,151855,173763,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,shoulder_nov,8 adults,257839,47730,47330,54959,M3,182858,202404,19546,190795,222191,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,calving_feb,2 adults,80675,12621,12221,13246,M3,57351,63330,5979,64516,67362,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,calving_feb,4 adults,143156,25131,24731,28941,M3,100421,112377,11956,107851,120224,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,calving_feb,6 adults,223177,41453,41053,47659,M3,157259,175194,17935,165039,187065,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,calving_feb,8 adults,285658,53964,53564,63354,M3,200328,224241,23913,208373,239927,0.2
+NY08,Great Migration: Mara River Crossings – 9 days,signature,peak_aug,2 adults,104157,17861,17461,20279,M3,72163,81764,9601,79419,82399,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,peak_aug,4 adults,190121,35613,35213,43008,M3,130044,149245,19201,137656,150298,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,peak_aug,6 adults,293625,57176,56776,68758,M3,201694,230495,28801,209747,232176,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,signature,peak_aug,8 adults,379588,74926,74526,91487,M3,259575,297977,38402,267984,300076,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,green_may,2 adults,88420,14452,14052,15822,M3,61926,69409,7483,69119,72006,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,green_may,4 adults,159931,29015,28615,34314,M3,110579,125546,14967,118071,130537,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,green_may,6 adults,247697,47168,46768,55608,M3,171991,194442,22451,179862,202022,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,green_may,8 adults,319208,61730,61330,74100,M3,220644,250578,29934,228814,260552,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,shoulder_nov,2 adults,103795,17873,17473,20402,M3,71654,81479,9825,78907,81882,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,shoulder_nov,4 adults,190681,35857,35457,43474,M3,130035,149685,19650,137648,150290,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,shoulder_nov,6 adults,293823,57432,57032,69348,M3,201176,230651,29475,209227,231651,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,shoulder_nov,8 adults,380709,75416,75016,92420,M3,259557,298857,39300,267967,300058,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,calving_feb,2 adults,103795,17873,17473,20402,M3,71654,81479,9825,78907,81882,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,calving_feb,4 adults,190681,35857,35457,43474,M3,130035,149685,19650,137648,150290,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,calving_feb,6 adults,293823,57432,57032,69348,M3,201176,230651,29475,209227,231651,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,calving_feb,8 adults,380709,75416,75016,92420,M3,259557,298857,39300,267967,300058,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,peak_aug,2 adults,123259,22213,21813,26222,M3,83942,96758,12816,91271,94357,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,peak_aug,4 adults,229609,44537,44137,55115,M3,154611,180243,25632,162375,175240,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,peak_aug,6 adults,352214,70452,70052,86809,M3,238040,276488,38448,246317,269076,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,luxury,peak_aug,8 adults,458564,92776,92376,115701,M3,308709,359973,51264,317421,349958,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,green_may,2 adults,142505,16681,16281,21108,M3,109270,111866,2596,116755,120071,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,green_may,4 adults,266815,33250,32850,44666,M3,204259,209450,5191,212328,225643,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,green_may,6 adults,408666,53632,53232,71245,M3,313016,320803,7787,321754,345194,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,green_may,8 adults,532977,70203,69803,94804,M3,408004,418387,10383,417327,450765,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,shoulder_nov,2 adults,172104,19486,19086,26674,M3,131941,135102,3161,139565,143087,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,shoulder_nov,4 adults,326014,38862,38462,55797,M3,249599,255921,6322,257947,271674,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,shoulder_nov,6 adults,497464,62050,61650,87942,M3,381027,390509,9482,390184,414240,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,shoulder_nov,8 adults,651374,81426,81026,117066,M3,498685,511329,12644,508566,542828,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,calving_feb,2 adults,173614,19825,19425,27130,M3,132889,136287,3398,140519,144050,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,calving_feb,4 adults,329034,39539,39139,56709,M3,251496,258292,6796,259856,273600,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,calving_feb,6 adults,501994,63065,62665,89310,M3,383872,394065,10193,393046,417128,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,calving_feb,8 adults,657414,82779,82379,118889,M3,502478,516070,13592,512383,546678,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,peak_aug,2 adults,198455,21865,21465,31525,M3,152249,155787,3538,159998,163704,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,peak_aug,4 adults,378717,43621,43221,65501,M3,290215,297293,7078,298813,312908,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,peak_aug,6 adults,576518,69188,68788,102497,M3,441950,452567,10617,451482,476092,0.15
+NY08,Great Migration: Mara River Crossings – 9 days,ultra,peak_aug,8 adults,756780,90943,90543,136473,M3,579916,594072,14156,590298,625296,0.15
+NY09,Calving Season at Ndutu – 8 days,smart,green_may,2 adults,54049,6814,6414,6047,M1,40833,42429,1596,45737,50592,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,green_may,4 adults,93609,14255,13855,15182,M3,67859,73483,5624,75089,87167,0.25
+NY09,Calving Season at Ndutu – 8 days,smart,green_may,6 adults,147005,24770,24370,26701,M3,106963,115399,8436,114433,136003,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,green_may,8 adults,186564,32210,31810,35835,M3,135205,146453,11248,142849,173812,0.25
+NY09,Calving Season at Ndutu – 8 days,smart,shoulder_nov,2 adults,58940,7886,7486,7463,M1,44394,46268,1874,49320,54207,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,shoulder_nov,4 adults,103390,16398,15998,18013,M3,74147,81162,7015,81416,93550,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,shoulder_nov,6 adults,161677,27986,27586,30948,M3,116395,126916,10521,123923,145579,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,shoulder_nov,8 adults,206127,36498,36098,41499,M3,147781,161810,14029,155503,186580,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,calving_feb,2 adults,77419,11816,11416,12856,M3,54588,60774,6186,61736,64556,0.15
+NY09,Calving Season at Ndutu – 8 days,smart,calving_feb,4 adults,140348,24259,23859,28800,M3,97801,110174,12373,105215,117564,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,calving_feb,6 adults,217114,39777,39377,47129,M3,151875,170434,18559,159622,181599,0.15
+NY09,Calving Season at Ndutu – 8 days,smart,calving_feb,8 adults,280043,52219,51819,63073,M3,195088,219834,24746,203101,234608,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,peak_aug,2 adults,77980,11921,11521,12973,M3,55004,61214,6210,62155,64979,0.15
+NY09,Calving Season at Ndutu – 8 days,smart,peak_aug,4 adults,141469,24467,24067,29032,M3,98634,111053,12419,106053,118410,0.2
+NY09,Calving Season at Ndutu – 8 days,smart,peak_aug,6 adults,218795,40089,39689,47476,M3,153125,171754,18629,160879,182868,0.15
+NY09,Calving Season at Ndutu – 8 days,smart,peak_aug,8 adults,282285,52637,52237,63536,M3,196755,221594,24839,204778,236299,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,green_may,2 adults,54049,6814,6414,6047,M1,40833,42429,1596,45737,50592,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,green_may,4 adults,93609,14255,13855,15182,M3,67859,73483,5624,75089,87167,0.25
+NY09,Calving Season at Ndutu – 8 days,signature,green_may,6 adults,147005,24770,24370,26701,M3,106963,115399,8436,114433,136003,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,green_may,8 adults,186564,32210,31810,35835,M3,135205,146453,11248,142849,173812,0.25
+NY09,Calving Season at Ndutu – 8 days,signature,shoulder_nov,2 adults,61320,8719,8319,8442,M1,45749,48136,2387,50683,55583,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,shoulder_nov,4 adults,108149,18064,17664,19971,M3,76504,84897,8393,83786,95943,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,shoulder_nov,6 adults,168815,30485,30085,33885,M3,119929,132520,12591,127480,149167,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,shoulder_nov,8 adults,215645,39831,39431,45414,M3,152494,169281,16787,160245,191364,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,calving_feb,2 adults,80267,12965,12565,14160,M3,55838,63010,7172,62994,65825,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,calving_feb,4 adults,146044,26556,26156,31407,M3,100301,114645,14344,107731,120103,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,calving_feb,6 adults,225657,43222,42822,51038,M3,155626,177141,21515,163396,185407,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,calving_feb,8 adults,291435,56814,56414,68286,M3,200090,228776,28686,208133,239685,0.2
+NY09,Calving Season at Ndutu – 8 days,signature,peak_aug,2 adults,81141,13139,12739,14370,M3,56452,63696,7244,63611,66448,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,peak_aug,4 adults,147792,26905,26505,31828,M3,101529,116017,14488,108966,121349,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,peak_aug,6 adults,228280,43746,43346,51670,M3,157467,179200,21733,165248,187276,0.15
+NY09,Calving Season at Ndutu – 8 days,signature,peak_aug,8 adults,294931,57512,57112,69128,M3,202544,231521,28977,210603,242177,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,green_may,2 adults,76566,12199,11799,13201,M3,53322,60105,6783,60462,63271,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,green_may,4 adults,139928,25246,24846,29712,M3,96278,109844,13566,103682,116018,0.2
+NY09,Calving Season at Ndutu – 8 days,luxury,green_may,6 adults,215841,41146,40746,48386,M3,149086,169435,20349,156816,178768,0.2
+NY09,Calving Season at Ndutu – 8 days,luxury,green_may,8 adults,279203,54193,53793,64896,M3,192042,219174,27132,200037,231515,0.2
+NY09,Calving Season at Ndutu – 8 days,luxury,shoulder_nov,2 adults,87331,14587,14187,16390,M3,60154,68555,8401,67337,70208,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,shoulder_nov,4 adults,161458,30023,29623,36090,M3,109944,126744,16800,117432,129892,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,shoulder_nov,6 adults,248135,48311,47911,57951,M3,169585,194786,25201,177441,199579,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,shoulder_nov,8 adults,322262,63746,63346,77651,M3,219374,252976,33602,227536,259263,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,calving_feb,2 adults,94338,16157,15757,18505,M3,64555,74056,9501,71765,74675,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,calving_feb,4 adults,175473,33163,32763,40319,M3,118745,137746,19001,126288,138827,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,calving_feb,6 adults,269157,53021,52621,64295,M3,182787,211288,28501,190724,212982,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,calving_feb,8 adults,350291,70027,69627,86109,M3,236977,274979,38002,245247,277134,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,peak_aug,2 adults,99543,17302,16902,20022,M3,67888,78142,10254,75118,78059,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,peak_aug,4 adults,185883,35453,35053,43354,M3,125412,145918,20506,132996,145595,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,peak_aug,6 adults,284772,56457,56057,68848,M3,192787,223546,30759,200785,223134,0.15
+NY09,Calving Season at Ndutu – 8 days,luxury,peak_aug,8 adults,371111,74607,74207,92179,M3,250310,291322,41012,258663,290670,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,green_may,2 adults,132107,15202,14802,19317,M3,101108,103704,2596,108542,111785,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,green_may,4 adults,249724,31030,30630,41721,M3,190842,196033,5191,198828,212022,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,green_may,6 adults,381177,49933,49533,66510,M3,291437,299224,7787,300042,323286,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,green_may,8 adults,498794,65761,65361,88914,M3,381170,391553,10383,390328,423523,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,shoulder_nov,2 adults,153383,17382,16982,23449,M3,117245,120405,3160,124778,128167,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,shoulder_nov,4 adults,292276,35391,34991,49985,M3,223115,229436,6321,231300,244786,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,shoulder_nov,6 adults,445005,56474,56074,78905,M3,339846,349329,9483,348750,372432,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,shoulder_nov,8 adults,583898,74483,74083,105441,M3,445716,458360,12644,455271,489052,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,calving_feb,2 adults,154893,17721,17321,23904,M3,118193,121591,3398,125732,129130,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,calving_feb,4 adults,295296,36068,35668,50896,M3,225011,231807,6796,233208,246712,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,calving_feb,6 adults,449535,57489,57089,80272,M3,342691,352885,10194,351612,375321,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,calving_feb,8 adults,589937,75835,75435,107263,M3,449509,463101,13592,459088,492903,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,peak_aug,2 adults,170583,19074,18674,26724,M3,130368,133907,3539,137983,141491,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,peak_aug,4 adults,326675,38773,38373,56534,M3,249362,256440,7078,257709,271434,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,peak_aug,6 adults,496604,61548,61148,88730,M3,379218,389834,10616,388364,412404,0.15
+NY09,Calving Season at Ndutu – 8 days,ultra,peak_aug,8 adults,652697,81248,80848,118541,M3,498212,512367,14155,508090,542347,0.15
+NY10,Photo Safari – 10 days,smart,green_may,2 adults,61798,8522,8122,8042,M1,46463,48512,2049,51402,56308,0.2
+NY10,Photo Safari – 10 days,smart,green_may,4 adults,122943,20746,20346,21556,M3,89285,96510,7225,96647,108919,0.2
+NY10,Photo Safari – 10 days,smart,green_may,6 adults,184088,32970,32570,35070,M3,133672,144509,10837,141306,163118,0.2
+NY10,Photo Safari – 10 days,smart,green_may,8 adults,245233,45194,44794,48584,M3,178058,192508,14450,185966,217318,0.2
+NY10,Photo Safari – 10 days,smart,shoulder_nov,2 adults,69595,10243,9843,10329,M3,49876,54632,4756,56995,59773,0.2
+NY10,Photo Safari – 10 days,smart,shoulder_nov,4 adults,138536,24187,23787,26129,M3,99239,108750,9511,106662,119024,0.2
+NY10,Photo Safari – 10 days,smart,shoulder_nov,6 adults,207476,38131,37731,41928,M3,148602,162869,14267,156329,178276,0.2
+NY10,Photo Safari – 10 days,smart,shoulder_nov,8 adults,276417,52075,51675,57728,M3,197965,216988,19023,205995,237528,0.2
+NY10,Photo Safari – 10 days,smart,calving_feb,2 adults,89109,14194,13794,15851,M3,62575,69951,7376,69772,72665,0.15
+NY10,Photo Safari – 10 days,smart,calving_feb,4 adults,177564,32090,31690,37174,M3,124637,139388,14751,132216,144809,0.15
+NY10,Photo Safari – 10 days,smart,calving_feb,6 adults,266020,49986,49586,58497,M3,186699,208825,22126,194660,216953,0.15
+NY10,Photo Safari – 10 days,smart,calving_feb,8 adults,354475,67882,67482,79819,M3,248761,278263,29502,257104,289097,0.15
+NY10,Photo Safari – 10 days,smart,peak_aug,2 adults,109505,18331,17931,21221,M3,76335,85962,9627,83617,86635,0.15
+NY10,Photo Safari – 10 days,smart,peak_aug,4 adults,218357,40365,39965,47915,M3,152158,171410,19252,159906,172749,0.15
+NY10,Photo Safari – 10 days,smart,peak_aug,6 adults,327209,62398,61998,74608,M3,227980,256859,28879,236195,258863,0.15
+NY10,Photo Safari – 10 days,smart,peak_aug,8 adults,436061,84431,84031,101302,M3,303802,342308,38506,312484,344977,0.15
+NY10,Photo Safari – 10 days,signature,green_may,2 adults,61798,8522,8122,8042,M1,46463,48512,2049,51402,56308,0.2
+NY10,Photo Safari – 10 days,signature,green_may,4 adults,122943,20746,20346,21556,M3,89285,96510,7225,96647,108919,0.2
+NY10,Photo Safari – 10 days,signature,green_may,6 adults,184088,32970,32570,35070,M3,133672,144509,10837,141306,163118,0.2
+NY10,Photo Safari – 10 days,signature,green_may,8 adults,245233,45194,44794,48584,M3,178058,192508,14450,185966,217318,0.2
+NY10,Photo Safari – 10 days,signature,shoulder_nov,2 adults,74970,12015,11615,12392,M3,52717,58852,6135,59853,62657,0.15
+NY10,Photo Safari – 10 days,signature,shoulder_nov,4 adults,149287,27731,27331,30256,M3,104920,117190,12270,112378,124792,0.15
+NY10,Photo Safari – 10 days,signature,shoulder_nov,6 adults,223604,43448,43048,48120,M3,157124,175529,18405,164903,186928,0.15
+NY10,Photo Safari – 10 days,signature,shoulder_nov,8 adults,297921,59165,58765,65984,M3,209328,233868,24540,217428,249064,0.15
+NY10,Photo Safari – 10 days,signature,calving_feb,2 adults,95422,16598,16198,18564,M3,65560,74906,9346,72776,75696,0.15
+NY10,Photo Safari – 10 days,signature,calving_feb,4 adults,190190,36897,36497,42600,M3,130607,149299,18692,138223,150870,0.15
+NY10,Photo Safari – 10 days,signature,calving_feb,6 adults,284958,57196,56796,66635,M3,195654,223692,28038,203671,226045,0.15
+NY10,Photo Safari – 10 days,signature,calving_feb,8 adults,379726,77496,77096,90671,M3,260701,298085,37384,269118,301220,0.15
+NY10,Photo Safari – 10 days,signature,peak_aug,2 adults,116446,20876,20476,24124,M3,79714,91410,11696,87017,90065,0.15
+NY10,Photo Safari – 10 days,signature,peak_aug,4 adults,232238,45453,45053,53720,M3,158916,182307,23391,166706,179610,0.15
+NY10,Photo Safari – 10 days,signature,peak_aug,6 adults,348030,70030,69630,83315,M3,238117,273203,35086,246395,269155,0.15
+NY10,Photo Safari – 10 days,signature,peak_aug,8 adults,463822,94607,94207,112910,M3,317319,364100,46781,326084,358699,0.15
+NY10,Photo Safari – 10 days,luxury,green_may,2 adults,93746,16321,15921,18304,M3,64210,73590,9380,71418,74325,0.15
+NY10,Photo Safari – 10 days,luxury,green_may,4 adults,186838,36342,35942,42079,M3,127907,146668,18761,135507,148129,0.15
+NY10,Photo Safari – 10 days,luxury,green_may,6 adults,279930,56364,55964,65854,M3,191605,219745,28140,199596,221934,0.15
+NY10,Photo Safari – 10 days,luxury,green_may,8 adults,373022,76386,75986,89628,M3,255302,292822,37520,263685,295738,0.15
+NY10,Photo Safari – 10 days,luxury,shoulder_nov,2 adults,108937,19698,19298,22821,M3,73831,85516,11685,81098,84093,0.15
+NY10,Photo Safari – 10 days,luxury,shoulder_nov,4 adults,217221,43097,42697,51114,M3,147149,170518,23369,154867,167664,0.15
+NY10,Photo Safari – 10 days,luxury,shoulder_nov,6 adults,325504,66496,66096,79407,M3,220467,255521,35054,228636,251236,0.15
+NY10,Photo Safari – 10 days,luxury,shoulder_nov,8 adults,433788,89896,89496,107700,M3,293786,340523,46737,302406,334808,0.15
+NY10,Photo Safari – 10 days,luxury,calving_feb,2 adults,115945,21268,20868,24936,M3,78232,91016,12784,85525,88560,0.15
+NY10,Photo Safari – 10 days,luxury,calving_feb,4 adults,231235,46237,45837,55343,M3,155951,181520,25569,163723,176600,0.15
+NY10,Photo Safari – 10 days,luxury,calving_feb,6 adults,346526,71207,70807,85751,M3,233669,272023,38354,241920,264639,0.15
+NY10,Photo Safari – 10 days,luxury,calving_feb,8 adults,461817,96176,95776,116158,M3,311388,362526,51138,320117,352678,0.15
+NY10,Photo Safari – 10 days,luxury,peak_aug,2 adults,134502,24993,24593,29752,M3,90837,105584,14747,98208,101358,0.15
+NY10,Photo Safari – 10 days,luxury,peak_aug,4 adults,268350,53688,53288,64974,M3,181161,210655,29494,189088,202194,0.15
+NY10,Photo Safari – 10 days,luxury,peak_aug,6 adults,402198,82382,81982,100197,M3,271485,315726,44241,279968,303031,0.15
+NY10,Photo Safari – 10 days,luxury,peak_aug,8 adults,536047,111077,110677,135421,M3,361809,420797,58988,370848,403867,0.15
+NY10,Photo Safari – 10 days,ultra,green_may,2 adults,159118,19712,19312,25653,M3,120271,124907,4636,127824,131240,0.15
+NY10,Photo Safari – 10 days,ultra,green_may,4 adults,317582,43125,42725,56778,M3,240030,249302,9272,248319,261959,0.15
+NY10,Photo Safari – 10 days,ultra,green_may,6 adults,476045,66537,66137,87902,M3,359788,373696,13908,368814,392678,0.15
+NY10,Photo Safari – 10 days,ultra,green_may,8 adults,634509,89951,89551,119027,M3,479546,498090,18544,489309,523397,0.15
+NY10,Photo Safari – 10 days,ultra,shoulder_nov,2 adults,186642,22803,22403,31241,M3,140853,146514,5661,148532,152135,0.15
+NY10,Photo Safari – 10 days,ultra,shoulder_nov,4 adults,372630,49307,48907,67953,M3,281193,292514,11321,289735,303749,0.15
+NY10,Photo Safari – 10 days,ultra,shoulder_nov,6 adults,558618,75811,75411,104665,M3,421532,438515,16983,430939,455363,0.15
+NY10,Photo Safari – 10 days,ultra,shoulder_nov,8 adults,744606,102315,101915,141377,M3,561872,584515,22643,572142,606977,0.15
+NY10,Photo Safari – 10 days,ultra,calving_feb,2 adults,189662,23480,23080,32152,M3,142749,148884,6135,150440,154060,0.15
+NY10,Photo Safari – 10 days,ultra,calving_feb,4 adults,378670,50660,50260,69775,M3,284986,297256,12270,293552,307600,0.15
+NY10,Photo Safari – 10 days,ultra,calving_feb,6 adults,567678,77841,77441,107399,M3,427222,445627,18405,436663,461139,0.15
+NY10,Photo Safari – 10 days,ultra,calving_feb,8 adults,756686,105022,104622,145022,M3,569458,593998,24540,579775,614678,0.15
+NY10,Photo Safari – 10 days,ultra,peak_aug,2 adults,216665,26112,25712,36921,M3,163806,170082,6276,171626,175437,0.15
+NY10,Photo Safari – 10 days,ultra,peak_aug,4 adults,432675,55925,55525,79312,M3,327098,339650,12552,335923,350354,0.15
+NY10,Photo Safari – 10 days,ultra,peak_aug,6 adults,648686,85738,85338,121704,M3,490391,509219,18828,500221,525270,0.15
+NY10,Photo Safari – 10 days,ultra,peak_aug,8 adults,864697,115551,115151,164095,M3,653683,678787,25104,664519,700186,0.15
+NY11,Complete Private Safari – 12 days,smart,green_may,2 adults,76176,11365,10965,11208,M1,57306,59798,2492,62312,67316,0.15
+NY11,Complete Private Safari – 12 days,smart,green_may,4 adults,130889,21760,21360,24302,M3,93854,102748,8894,101243,113557,0.2
+NY11,Complete Private Safari – 12 days,smart,green_may,6 adults,206411,36826,36426,40981,M3,148691,162033,13342,156419,178367,0.2
+NY11,Complete Private Safari – 12 days,smart,green_may,8 adults,261125,47222,46822,54076,M3,187194,204983,17789,195159,226593,0.2
+NY11,Complete Private Safari – 12 days,smart,shoulder_nov,2 adults,84444,13181,12781,13610,M3,60656,66288,5632,67841,70717,0.15
+NY11,Complete Private Safari – 12 days,smart,shoulder_nov,4 adults,147425,25391,24991,29106,M3,104464,115728,11264,111919,124329,0.15
+NY11,Complete Private Safari – 12 days,smart,shoulder_nov,6 adults,231214,42272,41872,48186,M3,164607,181503,16896,172432,194525,0.15
+NY11,Complete Private Safari – 12 days,smart,shoulder_nov,8 adults,294196,54484,54084,63683,M3,208415,230944,22529,216510,248137,0.15
+NY11,Complete Private Safari – 12 days,smart,calving_feb,2 adults,102350,16772,16372,18533,M3,72345,80345,8000,79742,82584,0.15
+NY11,Complete Private Safari – 12 days,smart,calving_feb,4 adults,183237,32573,32173,39066,M3,127842,143841,15999,135580,148063,0.15
+NY11,Complete Private Safari – 12 days,smart,calving_feb,6 adults,284934,53047,52647,63185,M3,199675,223673,23998,207855,230126,0.15
+NY11,Complete Private Safari – 12 days,smart,calving_feb,8 adults,365821,68849,68449,83719,M3,255172,287170,31998,263693,295606,0.15
+NY11,Complete Private Safari – 12 days,smart,peak_aug,2 adults,127763,22023,21623,25391,M3,89288,100294,11006,96789,99785,0.15
+NY11,Complete Private Safari – 12 days,smart,peak_aug,4 adults,232103,42738,42338,52445,M3,160189,182201,22012,168126,180903,0.15
+NY11,Complete Private Safari – 12 days,smart,peak_aug,6 adults,359212,68461,68061,83421,M3,248964,281981,33017,257448,280167,0.15
+NY11,Complete Private Safari – 12 days,smart,peak_aug,8 adults,463552,89176,88776,110475,M3,319865,363888,44023,328785,361284,0.15
+NY11,Complete Private Safari – 12 days,signature,green_may,2 adults,76176,11365,10965,11208,M1,57306,59798,2492,62312,67316,0.15
+NY11,Complete Private Safari – 12 days,signature,green_may,4 adults,130889,21760,21360,24302,M3,93854,102748,8894,101243,113557,0.2
+NY11,Complete Private Safari – 12 days,signature,green_may,6 adults,206411,36826,36426,40981,M3,148691,162033,13342,156419,178367,0.2
+NY11,Complete Private Safari – 12 days,signature,green_may,8 adults,261125,47222,46822,54076,M3,187194,204983,17789,195159,226593,0.2
+NY11,Complete Private Safari – 12 days,signature,shoulder_nov,2 adults,89819,14952,14552,15673,M3,63497,70508,7011,70700,73601,0.15
+NY11,Complete Private Safari – 12 days,signature,shoulder_nov,4 adults,158176,28935,28535,33233,M3,110145,124168,14023,117635,130097,0.15
+NY11,Complete Private Safari – 12 days,signature,shoulder_nov,6 adults,247342,47590,47190,54378,M3,173129,194163,21034,181007,203177,0.15
+NY11,Complete Private Safari – 12 days,signature,shoulder_nov,8 adults,315699,61573,61173,71938,M3,219778,247824,28046,227943,259673,0.15
+NY11,Complete Private Safari – 12 days,signature,calving_feb,2 adults,108663,19176,18776,21246,M3,75330,85300,9970,82745,85614,0.15
+NY11,Complete Private Safari – 12 days,signature,calving_feb,4 adults,195863,37381,36981,44492,M3,133813,153752,19939,141587,154124,0.15
+NY11,Complete Private Safari – 12 days,signature,calving_feb,6 adults,303872,60257,59857,71324,M3,208630,238539,29909,216865,239218,0.15
+NY11,Complete Private Safari – 12 days,signature,calving_feb,8 adults,391072,78462,78062,94570,M3,267112,306992,39880,275707,307728,0.15
+NY11,Complete Private Safari – 12 days,signature,peak_aug,2 adults,134703,24566,24166,28293,M3,92667,105742,13075,100189,103216,0.15
+NY11,Complete Private Safari – 12 days,signature,peak_aug,4 adults,245983,47825,47425,58249,M3,166947,193097,26150,174926,187764,0.15
+NY11,Complete Private Safari – 12 days,signature,peak_aug,6 adults,380033,76094,75694,92127,M3,259102,298326,39224,267648,290459,0.15
+NY11,Complete Private Safari – 12 days,signature,peak_aug,8 adults,491313,99352,98952,122083,M3,333382,385680,52298,342385,375007,0.15
+NY11,Complete Private Safari – 12 days,luxury,green_may,2 adults,114974,20698,20298,23537,M3,78964,90254,11290,86262,89304,0.15
+NY11,Complete Private Safari – 12 days,luxury,green_may,4 adults,209770,40647,40247,49180,M3,142089,164670,22581,149776,162527,0.15
+NY11,Complete Private Safari – 12 days,luxury,green_may,6 adults,324090,65047,64647,78188,M3,220540,254411,33871,228709,251310,0.15
+NY11,Complete Private Safari – 12 days,luxury,green_may,8 adults,418887,84997,84597,103832,M3,283665,328826,45161,292223,324533,0.15
+NY11,Complete Private Safari – 12 days,luxury,shoulder_nov,2 adults,133020,24705,24305,28889,M3,90410,104421,14011,97779,100924,0.15
+NY11,Complete Private Safari – 12 days,luxury,shoulder_nov,4 adults,245864,48661,48261,59886,M3,164982,193003,28021,172809,185768,0.15
+NY11,Complete Private Safari – 12 days,luxury,shoulder_nov,6 adults,378230,77067,76667,94246,M3,254879,296911,42032,263260,286172,0.15
+NY11,Complete Private Safari – 12 days,luxury,shoulder_nov,8 adults,491074,101024,100624,125244,M3,329450,385493,56043,338290,371016,0.15
+NY11,Complete Private Safari – 12 days,luxury,calving_feb,2 adults,143531,27060,26660,32061,M3,97011,112672,15661,104420,107626,0.15
+NY11,Complete Private Safari – 12 days,luxury,calving_feb,4 adults,266886,53372,52972,66230,M3,178184,209505,31321,186092,199171,0.15
+NY11,Complete Private Safari – 12 days,luxury,calving_feb,6 adults,409764,84134,83734,103763,M3,274682,321664,46982,283184,306276,0.15
+NY11,Complete Private Safari – 12 days,luxury,calving_feb,8 adults,533118,110445,110045,137932,M3,355854,418498,62644,364857,397822,0.15
+NY11,Complete Private Safari – 12 days,luxury,peak_aug,2 adults,161371,30614,30214,36520,M3,109198,126676,17478,116821,119998,0.15
+NY11,Complete Private Safari – 12 days,luxury,peak_aug,4 adults,300603,60141,59741,74922,M3,201018,235974,34956,209206,222353,0.15
+NY11,Complete Private Safari – 12 days,luxury,peak_aug,6 adults,461320,94456,94056,117027,M3,309702,362136,52434,318560,341830,0.15
+NY11,Complete Private Safari – 12 days,luxury,peak_aug,8 adults,600553,123984,123584,155431,M3,401522,471434,69912,410944,444185,0.15
+NY11,Complete Private Safari – 12 days,ultra,green_may,2 adults,189096,22935,22535,30818,M3,143804,148440,4636,151502,155131,0.15
+NY11,Complete Private Safari – 12 days,ultra,green_may,4 adults,356730,44901,44501,63523,M3,270761,280033,9272,279239,293158,0.15
+NY11,Complete Private Safari – 12 days,ultra,green_may,6 adults,545172,71537,71137,99812,M3,414052,427960,13908,423412,447769,0.15
+NY11,Complete Private Safari – 12 days,ultra,green_may,8 adults,712806,93503,93103,132517,M3,541008,559553,18545,551150,585795,0.15
+NY11,Complete Private Safari – 12 days,ultra,shoulder_nov,2 adults,223798,26586,26186,37642,M3,170021,175682,5661,177879,181747,0.15
+NY11,Complete Private Safari – 12 days,ultra,shoulder_nov,4 adults,426134,52201,51801,77170,M3,323194,334515,11321,331995,346389,0.15
+NY11,Complete Private Safari – 12 days,ultra,shoulder_nov,6 adults,649279,82489,82089,120284,M3,492701,509684,16983,502546,527616,0.15
+NY11,Complete Private Safari – 12 days,ultra,shoulder_nov,8 adults,851615,108105,107705,159812,M3,645874,668518,22644,656661,692258,0.15
+NY11,Complete Private Safari – 12 days,ultra,calving_feb,2 adults,226818,27262,26862,38553,M3,171917,178052,6135,179787,183672,0.15
+NY11,Complete Private Safari – 12 days,ultra,calving_feb,4 adults,432174,53555,53155,78993,M3,326987,339257,12270,335811,350240,0.15
+NY11,Complete Private Safari – 12 days,ultra,calving_feb,6 adults,658339,84519,84119,123018,M3,498391,516796,18405,508270,533392,0.15
+NY11,Complete Private Safari – 12 days,ultra,calving_feb,8 adults,863695,110812,110412,163458,M3,653460,678000,24540,664294,699960,0.15
+NY11,Complete Private Safari – 12 days,ultra,peak_aug,2 adults,258821,30291,29891,44069,M3,196898,203174,6276,205061,209034,0.15
+NY11,Complete Private Safari – 12 days,ultra,peak_aug,4 adults,494218,59274,58874,89801,M3,375409,387961,12552,384671,399400,0.15
+NY11,Complete Private Safari – 12 days,ultra,peak_aug,6 adults,752384,93265,92865,139455,M3,571794,590622,18828,582264,607913,0.15
+NY11,Complete Private Safari – 12 days,ultra,peak_aug,8 adults,987782,122249,121849,185187,M3,750305,775409,25104,761874,798279,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,green_may,2 adults,182007,21720,23889,29483,M3,138239,142875,4636,146041,149481,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,green_may,4 adults,344512,43103,47955,61303,M3,261170,270442,9272,269729,283421,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,green_may,6 adults,522597,67961,75496,95809,M3,396330,410238,13908,405721,429777,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,green_may,8 adults,685102,89344,99563,127629,M3,519261,537805,18544,529408,563717,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,shoulder_nov,2 adults,209689,24812,27345,35097,M3,158945,164606,5661,166875,170503,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,shoulder_nov,4 adults,399877,49288,54869,72532,M3,302582,313904,11322,311395,325464,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,shoulder_nov,6 adults,605645,77239,85867,112653,M3,458448,475431,16983,468221,492841,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,shoulder_nov,8 adults,795833,101715,113390,150088,M3,602085,624729,22644,612742,647802,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,calving_feb,2 adults,212709,25489,28022,36008,M3,160842,166977,6135,168783,172428,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,calving_feb,4 adults,405917,50642,56222,74355,M3,306375,318645,12270,315212,329315,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,calving_feb,6 adults,614705,79269,87897,115387,M3,464138,482543,18405,473946,498617,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,calving_feb,8 adults,807913,104422,116097,153734,M3,609671,634212,24541,620375,655504,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,peak_aug,2 adults,241788,28267,31308,41134,M3,183528,189804,6276,191609,195460,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,peak_aug,4 adults,462114,55861,62457,84270,M3,350208,362760,12552,359314,373815,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,peak_aug,6 adults,699981,87267,97419,130427,M3,530657,549485,18828,540874,566149,0.15
+NY12,"Ultra – Estates & Islands, 11 days",ultra,peak_aug,8 adults,920307,114861,128567,173562,M3,697337,722441,25104,708580,744504,0.15
+NY13,Grand Tanzania – 14 days,smart,green_may,2 adults,87388,10883,12248,12337,M3,64987,68599,3612,72338,75114,0.15
+NY13,Grand Tanzania – 14 days,smart,green_may,4 adults,155971,21450,24694,27132,M3,115212,122437,7225,122873,135241,0.15
+NY13,Grand Tanzania – 14 days,smart,green_may,6 adults,242705,36034,41157,45055,M3,179686,190524,10838,187743,209834,0.15
+NY13,Grand Tanzania – 14 days,smart,green_may,8 adults,311289,46602,53605,59850,M3,229912,244362,14450,238278,269961,0.15
+NY13,Grand Tanzania – 14 days,smart,shoulder_nov,2 adults,95184,12603,13968,14623,M3,69964,74719,4755,77345,80166,0.15
+NY13,Grand Tanzania – 14 days,smart,shoulder_nov,4 adults,171564,24891,28136,31705,M3,125166,134677,9511,132887,145346,0.15
+NY13,Grand Tanzania – 14 days,smart,shoulder_nov,6 adults,266094,41195,46319,51913,M3,194616,208884,14268,202765,224991,0.15
+NY13,Grand Tanzania – 14 days,smart,shoulder_nov,8 adults,342473,53483,60486,68994,M3,249819,268842,19023,258307,290171,0.15
+NY13,Grand Tanzania – 14 days,smart,calving_feb,2 adults,112990,15393,17266,18839,M3,82411,88697,6286,90008,92803,0.15
+NY13,Grand Tanzania – 14 days,smart,calving_feb,4 adults,207176,30471,34731,40251,M3,150061,162633,12572,158074,170620,0.15
+NY13,Grand Tanzania – 14 days,smart,calving_feb,6 adults,319512,49565,56212,64789,M3,231958,250817,18859,240476,262902,0.15
+NY13,Grand Tanzania – 14 days,smart,calving_feb,8 adults,413698,64644,73678,86201,M3,299608,324753,25145,308542,340719,0.15
+NY13,Grand Tanzania – 14 days,smart,peak_aug,2 adults,140524,20472,22774,25792,M3,101346,110312,8966,109060,112027,0.15
+NY13,Grand Tanzania – 14 days,smart,peak_aug,4 adults,260284,40294,45410,53820,M3,186392,204323,17931,194629,207504,0.15
+NY13,Grand Tanzania – 14 days,smart,peak_aug,6 adults,400155,64468,72400,85313,M3,287225,314121,26896,296083,319010,0.15
+NY13,Grand Tanzania – 14 days,smart,peak_aug,8 adults,519914,84288,95036,113340,M3,372271,408133,35862,381652,414488,0.15
+NY13,Grand Tanzania – 14 days,signature,green_may,2 adults,87388,10883,12248,12337,M3,64987,68599,3612,72338,75114,0.15
+NY13,Grand Tanzania – 14 days,signature,green_may,4 adults,155971,21450,24694,27132,M3,115212,122437,7225,122873,135241,0.15
+NY13,Grand Tanzania – 14 days,signature,green_may,6 adults,242705,36034,41157,45055,M3,179686,190524,10838,187743,209834,0.15
+NY13,Grand Tanzania – 14 days,signature,green_may,8 adults,311289,46602,53605,59850,M3,229912,244362,14450,238278,269961,0.15
+NY13,Grand Tanzania – 14 days,signature,shoulder_nov,2 adults,100560,14375,15740,16687,M3,72804,78939,6135,80204,83050,0.15
+NY13,Grand Tanzania – 14 days,signature,shoulder_nov,4 adults,182315,28435,31680,35832,M3,130847,143117,12270,138604,151114,0.15
+NY13,Grand Tanzania – 14 days,signature,shoulder_nov,6 adults,282221,46512,51635,58104,M3,203139,221544,18405,211340,233643,0.15
+NY13,Grand Tanzania – 14 days,signature,shoulder_nov,8 adults,363977,60573,67575,77250,M3,261182,285722,24540,269740,301707,0.15
+NY13,Grand Tanzania – 14 days,signature,calving_feb,2 adults,119303,17797,19669,21552,M3,85396,93653,8257,93012,95833,0.15
+NY13,Grand Tanzania – 14 days,signature,calving_feb,4 adults,219801,35278,39538,45676,M3,156031,172544,16513,164081,176681,0.15
+NY13,Grand Tanzania – 14 days,signature,calving_feb,6 adults,338450,56775,63422,72927,M3,240913,265684,24771,249486,271993,0.15
+NY13,Grand Tanzania – 14 days,signature,calving_feb,8 adults,438949,74258,83292,97052,M3,311548,344575,33027,320556,352841,0.15
+NY13,Grand Tanzania – 14 days,signature,peak_aug,2 adults,147465,23017,25318,28695,M3,104725,115760,11035,112460,115457,0.15
+NY13,Grand Tanzania – 14 days,signature,peak_aug,4 adults,274164,45381,50498,59624,M3,193150,215219,22069,201429,214366,0.15
+NY13,Grand Tanzania – 14 days,signature,peak_aug,6 adults,420976,72100,80032,94019,M3,297362,330466,33104,306283,329302,0.15
+NY13,Grand Tanzania – 14 days,signature,peak_aug,8 adults,547675,94464,105212,124948,M3,385787,429925,44138,395252,428210,0.15
+NY13,Grand Tanzania – 14 days,luxury,green_may,2 adults,119335,18680,20045,22598,M3,84298,93678,9380,91768,94719,0.15
+NY13,Grand Tanzania – 14 days,luxury,green_may,4 adults,221151,37267,40512,47876,M3,154844,173604,18760,162748,175476,0.15
+NY13,Grand Tanzania – 14 days,luxury,green_may,6 adults,339833,59650,64773,76060,M3,238628,266769,28141,247048,269673,0.15
+NY13,Grand Tanzania – 14 days,luxury,green_may,8 adults,441649,78237,85239,101338,M3,309174,346695,37521,318028,350431,0.15
+NY13,Grand Tanzania – 14 days,luxury,shoulder_nov,2 adults,134352,22146,23393,27086,M3,93782,105466,11684,101310,104347,0.15
+NY13,Grand Tanzania – 14 days,luxury,shoulder_nov,4 adults,251186,44200,47207,56852,M3,173812,197181,23369,181833,194733,0.15
+NY13,Grand Tanzania – 14 days,luxury,shoulder_nov,6 adults,384884,70047,74815,89523,M3,267081,302134,35053,275676,298559,0.15
+NY13,Grand Tanzania – 14 days,luxury,shoulder_nov,8 adults,501717,92100,98629,119289,M3,347111,393848,46737,356198,388945,0.15
+NY13,Grand Tanzania – 14 days,luxury,calving_feb,2 adults,141359,23716,24963,29200,M3,98183,110967,12784,105738,108815,0.15
+NY13,Grand Tanzania – 14 days,luxury,calving_feb,4 adults,265200,47340,50347,61081,M3,182613,208182,25569,190688,203668,0.15
+NY13,Grand Tanzania – 14 days,luxury,calving_feb,6 adults,405906,74758,79526,95867,M3,280283,318636,38353,288959,311962,0.15
+NY13,Grand Tanzania – 14 days,luxury,calving_feb,8 adults,529747,98381,104910,127748,M3,364713,415851,51138,373909,406815,0.15
+NY13,Grand Tanzania – 14 days,luxury,peak_aug,2 adults,163299,27421,29176,34246,M3,113733,128189,14456,121523,124602,0.15
+NY13,Grand Tanzania – 14 days,luxury,peak_aug,4 adults,307118,54411,58434,70947,M3,212174,241087,28913,220570,233679,0.15
+NY13,Grand Tanzania – 14 days,luxury,peak_aug,6 adults,469762,85532,91824,110892,M3,325393,368763,43370,334486,357760,0.15
+NY13,Grand Tanzania – 14 days,luxury,peak_aug,8 adults,613581,112522,121082,147593,M3,423834,481661,57827,433533,466837,0.15
+NY13,Grand Tanzania – 14 days,ultra,green_may,2 adults,219787,24628,29480,35991,M3,167897,172533,4636,175882,179591,0.15
+NY13,Grand Tanzania – 14 days,ultra,green_may,4 adults,421599,49085,59304,74585,M3,321683,330955,9272,330614,344856,0.15
+NY13,Grand Tanzania – 14 days,ultra,green_may,6 adults,640732,77413,92999,116161,M3,489067,502975,13908,499028,523926,0.15
+NY13,Grand Tanzania – 14 days,ultra,green_may,8 adults,842544,101870,122822,154754,M3,642853,661397,18544,653760,689191,0.15
+NY13,Grand Tanzania – 14 days,ultra,shoulder_nov,2 adults,254807,28282,33863,42870,M3,194363,200023,5660,202510,206459,0.15
+NY13,Grand Tanzania – 14 days,ultra,shoulder_nov,4 adults,491638,56393,68068,88342,M3,374614,385936,11322,383871,398593,0.15
+NY13,Grand Tanzania – 14 days,ultra,shoulder_nov,6 adults,745791,88377,106146,136797,M3,568463,585446,16983,578913,604531,0.15
+NY13,Grand Tanzania – 14 days,ultra,shoulder_nov,8 adults,982622,116487,140351,182269,M3,748715,771358,22643,760274,796665,0.15
+NY13,Grand Tanzania – 14 days,ultra,calving_feb,2 adults,257827,28959,34540,43782,M3,196259,202394,6135,204418,208385,0.15
+NY13,Grand Tanzania – 14 days,ultra,calving_feb,4 adults,497678,57747,69422,90165,M3,378407,390677,12270,387687,402444,0.15
+NY13,Grand Tanzania – 14 days,ultra,calving_feb,6 adults,754851,90407,108176,139532,M3,574153,592558,18405,584638,610308,0.15
+NY13,Grand Tanzania – 14 days,ultra,calving_feb,8 adults,994702,119194,143058,185914,M3,756301,780841,24540,767907,804366,0.15
+NY13,Grand Tanzania – 14 days,ultra,peak_aug,2 adults,294417,32312,38908,50088,M3,224841,231117,6276,233315,237402,0.15
+NY13,Grand Tanzania – 14 days,ultra,peak_aug,4 adults,568897,64115,77821,102553,M3,434032,446584,12552,443794,458916,0.15
+NY13,Grand Tanzania – 14 days,ultra,peak_aug,6 adults,862660,100128,120945,158340,M3,658360,677188,18828,669503,695797,0.15
+NY13,Grand Tanzania – 14 days,ultra,peak_aug,8 adults,1137140,131931,159858,210805,M3,867551,892655,25104,880102,917311,0.15
+NY14,Slow Safari & Sea – 12 days,smart,green_may,2 adults,77972,9454,10819,10829,M3,57596,61208,3612,64762,67610,0.15
+NY14,Slow Safari & Sea – 12 days,smart,green_may,4 adults,141912,19613,22857,24824,M3,104176,111401,7225,111629,124037,0.15
+NY14,Slow Safari & Sea – 12 days,smart,green_may,6 adults,219230,32768,37891,41124,M3,161258,172096,10838,169063,191125,0.15
+NY14,Slow Safari & Sea – 12 days,smart,green_may,8 adults,283170,42927,49929,55120,M3,207839,222289,14450,215930,247552,0.15
+NY14,Slow Safari & Sea – 12 days,smart,shoulder_nov,2 adults,85768,11174,12539,13115,M3,62572,67328,4756,69770,72662,0.15
+NY14,Slow Safari & Sea – 12 days,smart,shoulder_nov,4 adults,157504,23053,26297,29396,M3,114129,123641,9512,121644,134142,0.15
+NY14,Slow Safari & Sea – 12 days,smart,shoulder_nov,6 adults,242619,37929,43052,47983,M3,176189,190456,14267,184085,206283,0.15
+NY14,Slow Safari & Sea – 12 days,smart,shoulder_nov,8 adults,314355,49808,56811,64264,M3,227746,246769,19023,235960,267762,0.15
+NY14,Slow Safari & Sea – 12 days,smart,calving_feb,2 adults,107684,15306,17179,19051,M3,77156,84532,7376,84443,87468,0.15
+NY14,Slow Safari & Sea – 12 days,smart,calving_feb,4 adults,201335,31317,35577,41269,M3,143297,158048,14751,150991,163754,0.15
+NY14,Slow Safari & Sea – 12 days,smart,calving_feb,6 adults,308366,50326,56973,65793,M3,219941,242067,22126,228106,250701,0.15
+NY14,Slow Safari & Sea – 12 days,smart,calving_feb,8 adults,402017,66337,75371,88010,M3,286082,315583,29501,294654,326986,0.15
+NY14,Slow Safari & Sea – 12 days,smart,peak_aug,2 adults,131873,19668,21970,25075,M3,93894,103521,9627,101284,104461,0.15
+NY14,Slow Safari & Sea – 12 days,smart,peak_aug,4 adults,247753,39704,44821,52979,M3,175234,194486,19252,183124,196176,0.15
+NY14,Slow Safari & Sea – 12 days,smart,peak_aug,6 adults,378973,63075,71007,83526,M3,268615,297494,28879,277080,300116,0.15
+NY14,Slow Safari & Sea – 12 days,smart,peak_aug,8 adults,494853,83111,93858,111431,M3,349954,388460,38506,358920,391831,0.15
+NY14,Slow Safari & Sea – 12 days,signature,green_may,2 adults,77972,9454,10819,10829,M3,57596,61208,3612,64762,67610,0.15
+NY14,Slow Safari & Sea – 12 days,signature,green_may,4 adults,141912,19613,22857,24824,M3,104176,111401,7225,111629,124037,0.15
+NY14,Slow Safari & Sea – 12 days,signature,green_may,6 adults,219230,32768,37891,41124,M3,161258,172096,10838,169063,191125,0.15
+NY14,Slow Safari & Sea – 12 days,signature,green_may,8 adults,283170,42927,49929,55120,M3,207839,222289,14450,215930,247552,0.15
+NY14,Slow Safari & Sea – 12 days,signature,shoulder_nov,2 adults,85768,11174,12539,13115,M3,62572,67328,4756,69770,72662,0.15
+NY14,Slow Safari & Sea – 12 days,signature,shoulder_nov,4 adults,157504,23053,26297,29396,M3,114129,123641,9512,121644,134142,0.15
+NY14,Slow Safari & Sea – 12 days,signature,shoulder_nov,6 adults,242619,37929,43052,47983,M3,176189,190456,14267,184085,206283,0.15
+NY14,Slow Safari & Sea – 12 days,signature,shoulder_nov,8 adults,314355,49808,56811,64264,M3,227746,246769,19023,235960,267762,0.15
+NY14,Slow Safari & Sea – 12 days,signature,calving_feb,2 adults,107684,15306,17179,19051,M3,77156,84532,7376,84443,87468,0.15
+NY14,Slow Safari & Sea – 12 days,signature,calving_feb,4 adults,201335,31317,35577,41269,M3,143297,158048,14751,150991,163754,0.15
+NY14,Slow Safari & Sea – 12 days,signature,calving_feb,6 adults,308366,50326,56973,65793,M3,219941,242067,22126,228106,250701,0.15
+NY14,Slow Safari & Sea – 12 days,signature,calving_feb,8 adults,402017,66337,75371,88010,M3,286082,315583,29501,294654,326986,0.15
+NY14,Slow Safari & Sea – 12 days,signature,peak_aug,2 adults,131873,19668,21970,25075,M3,93894,103521,9627,101284,104461,0.15
+NY14,Slow Safari & Sea – 12 days,signature,peak_aug,4 adults,247753,39704,44821,52979,M3,175234,194486,19252,183124,196176,0.15
+NY14,Slow Safari & Sea – 12 days,signature,peak_aug,6 adults,378973,63075,71007,83526,M3,268615,297494,28879,277080,300116,0.15
+NY14,Slow Safari & Sea – 12 days,signature,peak_aug,8 adults,494853,83111,93858,111431,M3,349954,388460,38506,358920,391831,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,green_may,2 adults,98358,13995,15360,16913,M3,70480,77211,6731,77726,80690,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,green_may,4 adults,182684,28695,31939,36993,M3,129945,143407,13462,137557,150198,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,green_may,6 adults,280388,46391,51514,59377,M3,199912,220105,20193,207954,230367,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,green_may,8 adults,364714,61091,68093,79457,M3,259377,286301,26924,267785,299875,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,shoulder_nov,2 adults,109174,16519,17766,20133,M3,77326,85702,8376,84614,87641,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,shoulder_nov,4 adults,204316,33744,36751,43433,M3,143637,160388,16751,151333,164098,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,shoulder_nov,6 adults,312837,53965,58733,69038,M3,220450,245577,25127,228619,251218,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,shoulder_nov,8 adults,407979,71190,77718,92338,M3,286760,320263,33503,295337,327675,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,calving_feb,2 adults,116182,18090,19337,22248,M3,81727,91203,9476,89042,92108,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,calving_feb,4 adults,218331,36884,39892,47662,M3,152438,171390,18952,160188,173034,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,calving_feb,6 adults,333859,58676,63443,75382,M3,233652,262079,28427,241902,264621,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,calving_feb,8 adults,436008,77470,83999,100796,M3,304363,342267,37904,313048,345546,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,peak_aug,2 adults,135168,21164,22919,26596,M3,95325,106107,10782,102724,105914,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,peak_aug,4 adults,254342,42695,46718,56019,M3,178096,199659,21563,186004,199082,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,peak_aug,6 adults,388857,67562,73853,88087,M3,272908,305252,32344,281400,304476,0.15
+NY14,Slow Safari & Sea – 12 days,luxury,peak_aug,8 adults,508031,89093,97653,117511,M3,355679,398804,43125,364680,397644,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,green_may,2 adults,191302,21766,26619,31198,M3,145536,150172,4636,153244,156889,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,green_may,4 adults,369400,44380,54599,65706,M3,280707,289979,9272,289246,303256,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,green_may,6 adults,560048,69847,85433,102375,M3,425730,439638,13908,435162,459624,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,green_may,8 adults,738146,92462,113414,136882,M3,560900,579444,18544,571165,605990,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,shoulder_nov,2 adults,219785,24929,30510,36951,M3,166870,172531,5661,174709,178548,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,shoulder_nov,4 adults,426365,50706,62381,77210,M3,323375,334697,11322,332177,346574,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,shoulder_nov,6 adults,645496,79336,97106,119632,M3,489732,506715,16983,499558,524601,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,shoulder_nov,8 adults,852077,105113,128977,159892,M3,646237,668880,22643,657026,692626,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,calving_feb,2 adults,222805,25606,31186,37862,M3,168767,174902,6135,176617,180474,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,calving_feb,4 adults,432405,52059,63734,79033,M3,327168,339438,12270,335994,350424,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,calving_feb,6 adults,654556,81366,99136,122366,M3,495422,513827,18405,505283,530377,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,calving_feb,8 adults,864157,107820,131684,163538,M3,653823,678363,24540,664659,700328,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,peak_aug,2 adults,251805,28328,34924,42974,M3,191391,197667,6276,199381,203443,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,peak_aug,4 adults,488445,57167,70873,88920,M3,370878,383430,12552,379972,394800,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,peak_aug,6 adults,739597,89197,110014,137366,M3,561756,580584,18828,572025,597721,0.15
+NY14,Slow Safari & Sea – 12 days,ultra,peak_aug,8 adults,976237,118035,145962,183312,M3,741242,766346,25104,752616,789078,0.15
+NY15,Family Grand Journey – 14 days,smart,green_may,2 adults,86736,10064,11899,11881,M2,66531,68088,1557,72221,76682,0.15
+NY15,Family Grand Journey – 14 days,smart,green_may,4 adults,156411,20213,24396,26520,M3,116392,122782,6390,124060,136439,0.15
+NY15,Family Grand Journey – 14 days,smart,green_may,6 adults,242493,33978,40511,43986,M3,180771,190357,9586,188835,210935,0.15
+NY15,Family Grand Journey – 14 days,smart,green_may,8 adults,312167,44126,53007,58624,M3,232271,245051,12780,240652,272356,0.15
+NY15,Family Grand Journey – 14 days,smart,green_may,"family 2+2 (10,14)",126865,15982,18991,20111,M3,94797,99589,4792,102331,114514,0.2
+NY15,Family Grand Journey – 14 days,smart,shoulder_nov,2 adults,94296,11737,13571,14109,M3,69705,74022,4317,77085,79903,0.15
+NY15,Family Grand Journey – 14 days,smart,shoulder_nov,4 adults,171531,23558,27742,30976,M3,126017,134652,8635,133744,146210,0.15
+NY15,Family Grand Journey – 14 days,smart,shoulder_nov,6 adults,265174,38996,45529,50671,M3,195209,208161,12952,203361,225593,0.15
+NY15,Family Grand Journey – 14 days,smart,shoulder_nov,8 adults,342409,50817,59699,67538,M3,251521,268791,17270,260020,291899,0.15
+NY15,Family Grand Journey – 14 days,smart,shoulder_nov,"family 2+2 (10,14)",138000,18456,21465,23419,M3,101854,108330,6476,109432,121679,0.15
+NY15,Family Grand Journey – 14 days,smart,calving_feb,2 adults,115948,15194,17664,19430,M3,84773,91019,6246,92246,95201,0.15
+NY15,Family Grand Journey – 14 days,smart,calving_feb,4 adults,214835,30472,35926,41619,M3,156152,168646,12494,164065,176805,0.15
+NY15,Family Grand Journey – 14 days,smart,calving_feb,6 adults,330129,49367,57804,66634,M3,240412,259152,18740,248843,271484,0.15
+NY15,Family Grand Journey – 14 days,smart,calving_feb,8 adults,429017,64646,76068,88824,M3,311792,336778,24986,320662,353088,0.15
+NY15,Family Grand Journey – 14 days,smart,calving_feb,"family 2+2 (10,14)",170478,23642,27603,31401,M3,124455,133825,9370,132173,144625,0.15
+NY15,Family Grand Journey – 14 days,smart,peak_aug,2 adults,141395,19647,22653,25624,M3,102554,110995,8441,110136,113253,0.15
+NY15,Family Grand Journey – 14 days,smart,peak_aug,4 adults,263768,39042,45566,53670,M3,190175,207057,16882,198297,211346,0.15
+NY15,Family Grand Journey – 14 days,smart,peak_aug,6 adults,404509,62390,72434,84879,M3,292216,317539,25323,300966,324077,0.15
+NY15,Family Grand Journey – 14 days,smart,peak_aug,8 adults,526881,81784,95346,112924,M3,379838,413602,33764,389127,422170,0.15
+NY15,Family Grand Journey – 14 days,smart,peak_aug,"family 2+2 (10,14)",209047,30341,35105,40760,M3,151441,164102,12661,159324,172021,0.15
+NY15,Family Grand Journey – 14 days,signature,green_may,2 adults,86736,10064,11899,11881,M2,66531,68088,1557,72221,76682,0.15
+NY15,Family Grand Journey – 14 days,signature,green_may,4 adults,156411,20213,24396,26520,M3,116392,122782,6390,124060,136439,0.15
+NY15,Family Grand Journey – 14 days,signature,green_may,6 adults,242493,33978,40511,43986,M3,180771,190357,9586,188835,210935,0.15
+NY15,Family Grand Journey – 14 days,signature,green_may,8 adults,312167,44126,53007,58624,M3,232271,245051,12780,240652,272356,0.15
+NY15,Family Grand Journey – 14 days,signature,green_may,"family 2+2 (10,14)",126865,15982,18991,20111,M3,94797,99589,4792,102331,114514,0.2
+NY15,Family Grand Journey – 14 days,signature,shoulder_nov,2 adults,99672,13509,15344,16172,M3,72546,78242,5696,79943,82787,0.15
+NY15,Family Grand Journey – 14 days,signature,shoulder_nov,4 adults,182283,27103,31286,35104,M3,131698,143092,11394,139460,151978,0.15
+NY15,Family Grand Journey – 14 days,signature,shoulder_nov,6 adults,281301,44313,50845,56862,M3,203731,220822,17091,211936,234245,0.15
+NY15,Family Grand Journey – 14 days,signature,shoulder_nov,8 adults,363912,57906,66788,75793,M3,262884,285671,22787,271453,303435,0.15
+NY15,Family Grand Journey – 14 days,signature,shoulder_nov,"family 2+2 (10,14)",145961,21097,24106,26497,M3,106034,114579,8545,113638,125923,0.15
+NY15,Family Grand Journey – 14 days,signature,calving_feb,2 adults,122261,17597,20067,22143,M3,87758,95975,8217,95249,98231,0.15
+NY15,Family Grand Journey – 14 days,signature,calving_feb,4 adults,227461,35279,40733,47045,M3,162123,178557,16434,170072,182866,0.15
+NY15,Family Grand Journey – 14 days,signature,calving_feb,6 adults,349068,56578,65015,74773,M3,249367,274018,24651,257853,280576,0.15
+NY15,Family Grand Journey – 14 days,signature,calving_feb,8 adults,454268,74260,85681,99675,M3,323732,356600,32868,332676,365210,0.15
+NY15,Family Grand Journey – 14 days,signature,calving_feb,"family 2+2 (10,14)",179844,27229,31190,35452,M3,128852,141178,12326,136597,149089,0.15
+NY15,Family Grand Journey – 14 days,signature,peak_aug,2 adults,148335,22191,25196,28526,M3,105933,116443,10510,113536,116683,0.15
+NY15,Family Grand Journey – 14 days,signature,peak_aug,4 adults,277648,44129,50653,59473,M3,196934,217954,21020,205097,218207,0.15
+NY15,Family Grand Journey – 14 days,signature,peak_aug,6 adults,425329,70022,80065,93585,M3,302354,333884,31530,311166,334369,0.15
+NY15,Family Grand Journey – 14 days,signature,peak_aug,8 adults,554643,91960,105523,124533,M3,393354,435394,42040,402726,435893,0.15
+NY15,Family Grand Journey – 14 days,signature,peak_aug,"family 2+2 (10,14)",219355,34139,38904,45096,M3,156429,172194,15765,164342,177085,0.15
+NY15,Family Grand Journey – 14 days,luxury,green_may,2 adults,115258,17094,18929,21108,M3,82052,90477,8425,89509,92439,0.15
+NY15,Family Grand Journey – 14 days,luxury,green_may,4 adults,214740,34494,38678,45196,M3,151721,168571,16850,159606,172306,0.15
+NY15,Family Grand Journey – 14 days,luxury,green_may,6 adults,329344,55290,61823,71889,M3,233260,258535,25275,241647,264224,0.15
+NY15,Family Grand Journey – 14 days,luxury,green_may,8 adults,428827,72691,81573,95978,M3,302929,336629,33700,311745,344090,0.15
+NY15,Family Grand Journey – 14 days,luxury,green_may,"family 2+2 (10,14)",150298,22151,25161,28013,M3,108506,117984,9478,116125,128433,0.15
+NY15,Family Grand Journey – 14 days,luxury,shoulder_nov,2 adults,128804,20268,21955,25171,M3,90590,101111,10521,98098,101106,0.15
+NY15,Family Grand Journey – 14 days,luxury,shoulder_nov,4 adults,241832,40842,44729,53322,M3,168795,189838,21043,176785,189640,0.15
+NY15,Family Grand Journey – 14 days,luxury,shoulder_nov,6 adults,369982,64811,70899,84078,M3,258872,290436,31564,267416,290225,0.15
+NY15,Family Grand Journey – 14 days,luxury,shoulder_nov,8 adults,483010,85384,93674,112229,M3,337078,379163,42085,346103,378759,0.15
+NY15,Family Grand Journey – 14 days,luxury,shoulder_nov,"family 2+2 (10,14)",165731,25811,28598,32617,M3,118263,130099,11836,125942,138338,0.15
+NY15,Family Grand Journey – 14 days,luxury,calving_feb,2 adults,134059,21445,23132,26756,M3,93890,105236,11346,101419,104457,0.15
+NY15,Family Grand Journey – 14 days,luxury,calving_feb,4 adults,252343,43197,47084,56494,M3,175396,198089,22693,183427,196342,0.15
+NY15,Family Grand Journey – 14 days,luxury,calving_feb,6 adults,385749,68344,74432,88836,M3,268773,302813,34040,277379,300277,0.15
+NY15,Family Grand Journey – 14 days,luxury,calving_feb,8 adults,504032,90095,98384,118572,M3,350280,395665,45385,359387,392162,0.15
+NY15,Family Grand Journey – 14 days,luxury,calving_feb,"family 2+2 (10,14)",171644,27136,29923,34402,M3,121976,134740,12764,129678,142107,0.15
+NY15,Family Grand Journey – 14 days,luxury,peak_aug,2 adults,158127,25437,27759,32402,M3,110966,124129,13163,118600,121793,0.15
+NY15,Family Grand Journey – 14 days,luxury,peak_aug,4 adults,298517,50843,56000,67446,M3,208009,234336,26327,216240,229450,0.15
+NY15,Family Grand Journey – 14 days,luxury,peak_aug,6 adults,455990,79981,87974,105434,M3,318461,357952,39491,327372,350722,0.15
+NY15,Family Grand Journey – 14 days,luxury,peak_aug,8 adults,596380,105387,116215,140478,M3,415504,468158,52654,425012,458380,0.15
+NY15,Family Grand Journey – 14 days,luxury,peak_aug,"family 2+2 (10,14)",203804,32170,35909,41629,M3,145177,159986,14809,153022,165662,0.15
+NY15,Family Grand Journey – 14 days,ultra,green_may,2 adults,220312,24294,30488,36082,M3,168309,172945,4636,176296,180009,0.15
+NY15,Family Grand Journey – 14 days,ultra,green_may,4 adults,424391,48815,61717,75065,M3,323875,333147,9272,332820,347081,0.15
+NY15,Family Grand Journey – 14 days,ultra,green_may,6 adults,644050,76810,96421,116733,M3,491671,505579,13908,501648,526569,0.15
+NY15,Family Grand Journey – 14 days,ultra,green_may,8 adults,848129,101332,127650,155717,M3,647237,665781,18544,658172,693642,0.15
+NY15,Family Grand Journey – 14 days,ultra,green_may,"family 2+2 (10,14)",334396,38348,47896,57115,M3,256194,262501,6307,264722,278369,0.15
+NY15,Family Grand Journey – 14 days,ultra,shoulder_nov,2 adults,253616,27809,34913,42665,M3,193428,199089,5661,201570,205511,0.15
+NY15,Family Grand Journey – 14 days,ultra,shoulder_nov,4 adults,491000,55846,70568,88232,M3,374113,385435,11322,383367,398084,0.15
+NY15,Family Grand Journey – 14 days,ultra,shoulder_nov,6 adults,743963,87357,109697,136483,M3,567028,584011,16983,577469,603074,0.15
+NY15,Family Grand Journey – 14 days,ultra,shoulder_nov,8 adults,981346,115393,145351,182049,M3,747713,770357,22644,759266,795648,0.15
+NY15,Family Grand Journey – 14 days,ultra,shoulder_nov,"family 2+2 (10,14)",382431,43201,54115,66437,M3,292633,300208,7575,301386,315364,0.15
+NY15,Family Grand Journey – 14 days,ultra,calving_feb,2 adults,256636,28486,35590,43576,M3,195324,201460,6136,203478,207436,0.15
+NY15,Family Grand Journey – 14 days,ultra,calving_feb,4 adults,497040,57199,71922,90055,M3,377906,390176,12270,387183,401935,0.15
+NY15,Family Grand Journey – 14 days,ultra,calving_feb,6 adults,753022,89386,111727,139216,M3,572717,591123,18406,583194,608850,0.15
+NY15,Family Grand Journey – 14 days,ultra,calving_feb,8 adults,993426,118100,148058,185695,M3,755299,779839,24540,766899,803349,0.15
+NY15,Family Grand Journey – 14 days,ultra,calving_feb,"family 2+2 (10,14)",386206,44047,54961,67576,M3,295004,303172,8168,303771,317771,0.15
+NY15,Family Grand Journey – 14 days,ultra,peak_aug,2 adults,293559,31854,40228,50054,M3,224168,230444,6276,232499,236719,0.15
+NY15,Family Grand Journey – 14 days,ultra,peak_aug,4 adults,568925,63598,80859,102672,M3,434054,446606,12552,443677,458938,0.15
+NY15,Family Grand Journey – 14 days,ultra,peak_aug,6 adults,861831,99154,125303,158312,M3,657709,676537,18828,668708,695136,0.15
+NY15,Family Grand Journey – 14 days,ultra,peak_aug,8 adults,1137196,130897,165934,210929,M3,867595,892699,25104,880029,917355,0.15
+NY15,Family Grand Journey – 14 days,ultra,peak_aug,"family 2+2 (10,14)",441653,49043,61861,77259,M3,338371,346698,8327,347405,361798,0.15
