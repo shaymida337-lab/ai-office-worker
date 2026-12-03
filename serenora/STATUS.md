@@ -27,3 +27,21 @@
 | aut8 de-duplication gate | ✔ HOLD | dedupe_and_tag.py; awaiting list of 20 |
 | NYIKARA trademark (WIPO GBD) | ✔ prelim | TRADEMARK-NYIKARA-prelim.md |
 | Commercial report | ✔ | 17-Procurement/COMMERCIAL-REPORT-PHASE2.md |
+
+## Phase 3 – commercial launch & growth (2026-12-03)
+| # | Task | Status | Output |
+|---|---|---|---|
+| 1 | Vercel failures | ✔ diagnosed + repo guard; dashboard step pending | VERCEL-FIX.md, /vercel.json, 09-Website/vercel.json |
+| 2 | Gmail check of aut8 outreach | ✔ read-only | 38 unique suppliers, 1 reply, 1 bounce, 0 NET – 17-Procurement/SUPPLIER-RESPONSES-2026-12-03.md |
+| 3 | Competitors ≥30 | ✔ 33 profiles + IL ads + SERP | 02-Competitors/phase3/ |
+| 4 | Supplier system | ✔ 133 suppliers, inquiry gate; Gosheni↔Another World verified, Tanganyika↔Magma partly verified | 03-Suppliers/supplier-directory.csv |
+| 5 | ≥15 itineraries | ✔ 15 (NY01–NY15) | 04-Packages/catalog/itineraries.json |
+| 6 | Pricing engine 2/4/6/8, margins, break-even, 3 models | ✔ 19,200 scenarios + live XLSX | 05-Pricing/v3/ |
+| 7 | Keywords 200 HE + 200 EN | ✔ (volume/CPC MISSING) | 13-SEO-AEO/phase3/ |
+| 8 | Ads + CAC model by budget | ✔ model only, ₪0 spent | 12-Marketing/ads/ |
+| 9 | Website upgrade | ✔ 126 pages, no unverified NYIKARA prices | 09-Website/ |
+| 10 | SEO/AEO + 100 AI questions | ✔ (baseline not measured) | 13-SEO-AEO/phase3/ |
+| 11 | CRM + quote generator | ✔ | 10-CRM/NYIKARA-CRM-v3.xlsx, 11-Sales/quote-generator/ |
+| 12 | 100 partners + commission plan | ✔ 107 mapped, 0 contacted | 12-Marketing/partners/ |
+| 13 | Legal / ops readiness | ✔ official sources; lawyer/accountant needed | 07-Legal/phase3/LEGAL-OPS-READINESS.md |
+| 14 | QA + final report | ✔ | 15-QA/QA-REPORT.md, 16-Launch/PHASE3-FINAL-REPORT.md |

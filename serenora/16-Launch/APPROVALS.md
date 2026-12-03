@@ -15,3 +15,18 @@ Reply with the numbers you approve. Nothing below has been done.
 | A10 | Open social accounts (IG, FB, YouTube, Pinterest, TikTok, LinkedIn) + GSC, Bing, GA4 | 0 | Marketing plan |
 | A11 | Decide on a 3rd 'Signature' tier (DECISIONS D10) | 0 | Price competitiveness |
 | A12 | Mystery-shop up to 10 competitors to complete the package benchmark | 0 | B3 |
+
+## Phase 3 – consolidated approvals (2026-12-03). Nothing below has been done.
+| # | Approval | Cost | Unblocks |
+|---|---|---|---|
+| A13 | Follow-up to the 35 suppliers with no reply (one message each, from hello@aut8.co.il, after a fresh Gmail check) | 0 | NET rates |
+| A14 | One **scenario request** to Lion Crest (e.g. NY05 Signature, 2 adults, Aug 2027; and 4 pax Feb 2027) | 0 | First verified NET → first publishable price |
+| A15 | Correct address for Africa Spirit and re-send (bounced) | 0 | Supplier coverage |
+| A16 | Choose which of the 81 never-contacted suppliers to approach (recommend ≤10: lodge groups Lemala/Asilia/andBeyond direct + 2 DMCs) | 0 | M2/M3 pricing |
+| A17 | Open a Google Ads account **only** for Keyword Planner (no campaign, no spend) | 0 | Search volumes/CPC (B2) |
+| A18 | ₪3,000/month × 3 months Google Search test – **only after** live site, tracking and A19–A21 | ₪9,000 | Real CPL/CAC |
+| A19 | Accountant: VAT on margin, entity, withholding; lawyer: s.12A client-money policy, cancellation opinion, T&Cs, privacy | Professional fees | Taking money |
+| A20 | Separate Vercel (or Cloudflare Pages) project for NYIKARA + Ignored Build Step on the 2 backend projects | 0 | Green checks, shareable preview |
+| A21 | Partner outreach to 10 of the 20 priority-A partners (list in 12-Marketing/partners) after A19 terms | 0 | Lowest-CAC channel |
+| A22 | Approve partner commission structure (D19) and agreement template | 0 | Partners |
+| A23 | Domain (A2), WhatsApp business number and founder name (A4) – still open | ~US$10–15/yr | Live site, contact |

@@ -2,10 +2,10 @@
 | # | Blocker | Impact | What unblocks it | Owner |
 |---|---|---|---|---|
 | B1 | No supplier NET rates (0 verified) | Prices are rack/estimates; Ultra 73% estimated | Approve sending the 10 RFQs (needs business email + entity) | Owner |
-| B2 | Keyword volumes unavailable (Semrush 0 units, OpenSEO 0 credits) | SEO priorities by intent only | Google Keyword Planner access or tool credits | Owner |
+| B2 | Keyword volumes unavailable (Semrush 0 units, OpenSEO 4 credits) – still open in phase 3 | SEO priorities by intent only | Google Keyword Planner access or tool credits | Owner |
 | B3 | Package dataset 38/100 priced | Benchmark thinner than requested | Approve mystery-shopping enquiries, or accept gap | Owner |
 | B4 | No legal entity, bank/escrow, card processing | Cannot take money or sign contracts | Company set-up, lawyer, accountant | Owner |
-| B5 | Travel-agency licensing / client-money rules unverified | Legal risk | Lawyer review (BOOK-13) | Lawyer |
+| B5 | ~~Licensing unverified~~ Phase 3: per law text no Ministry licence; **client-money protection (s.12A) is mandatory** – fund or insurance policy | Cannot take client money until in place | Insurance policy quote + lawyer confirmation (07-Legal/phase3) | Owner/lawyer |
 | B6 | Trademark search for NYIKARA not done | Name risk | ILPO + WIPO + EUIPO search | Owner/lawyer |
 | B7 | Domain not purchased | No email, no live site | Approve nyikara.com purchase (~US$10–15/yr) | Owner |
 | B8 | No WhatsApp business number / phone / founder name | Site shows placeholders | Owner provides | Owner |
@@ -16,6 +16,11 @@
 | B13 | ~~Closed months priced without substitute~~ RESOLVED 2026-12-03: substitutes priced (Treetops, Baraza, The Retreat). Lemala Ngorongoro TC / Kuria Hills closures are assumptions | — | Confirm with Lemala | Us, after B1 |
 | B14 | 10 supplier sites unreachable from the test environment | Unverified URLs | Manual check | Us |
 | B15 | Emergency line, DMC 24/7, evacuation cover not contracted | Cannot operate trips | Contracts after B4 | Owner |
-| B16 | List of the 20 suppliers already contacted from hello@aut8.co.il not received | All inquiries on HOLD | Send the list → contacted-aut8.csv → dedupe_and_tag.py | Owner |
+| B16 | ~~List of contacted suppliers missing~~ RESOLVED phase 3: built from Gmail (38 unique, 39 sends) | — | — | — |
 | B17 | 0% NET verified; Lemala sheet valid only to 31 May 2027 | Real margin unknown; Jun–Dec 2027 +5% estimate | RFQ after B16 and approval | Owner |
 | B18 | VAT / licensing treatment of the margin not confirmed | Up to 18% of margin | Accountant opinion | Owner |
+| B19 | Vercel: two AI-Office-Worker backend projects build every branch and fail | Red checks on every commit (not caused by NYIKARA) | Ignored Build Step in the Vercel dashboard (VERCEL-FIX.md §3) | Owner |
+| B20 | 35 suppliers no reply; Africa Spirit bounced; Lion Crest sends NET only per real dates/party | No verified price → no published price | Approve follow-ups and one scenario request to Lion Crest | Owner |
+| B21 | AI-visibility baseline not measurable | AEO progress unmeasured | Live site + manual checks or tool credits | Owner |
+| B22 | Cancellation law for packages wholly abroad vs supplier non-refundable deposits | Possible loss in the 14-day window | Lawyer opinion (07-Legal/phase3 §4) | Lawyer |
+| B23 | Tanzanian rule on foreign escorts/guides unconfirmed | Hebrew escort model at risk | Confirm with DMC/TTB | Owner |

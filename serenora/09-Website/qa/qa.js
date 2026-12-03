@@ -9,7 +9,7 @@ const only = process.argv[2];
 (async () => {
   await new Promise((r) => server.listen(4173, r));
   const browser = await chromium.launch();
-  const results = []; const shots = (process.env.SHOTS || 'index,plan,journeys,best-time-to-visit,lodges,pricing-guide').split(',');
+  const results = []; const shots = (process.env.SHOTS || 'index,plan,journeys,catalog,signature-12,compare,budget-planner,guide-visa-entry,lodge-four-seasons-serengeti,pricing-guide').split(',');
   for (const lang of ['he', 'en']) for (const f of fs.readdirSync(path.join(DIST, lang))) {
     const slug = f.replace('.html', ''); if (only && slug !== only) continue;
     for (const vp of [{ n: 'desktop', width: 1440, height: 900 }, { n: 'mobile', width: 390, height: 844 }]) {
@@ -33,22 +33,36 @@ const only = process.argv[2];
         out.smallTargets = [...document.querySelectorAll('a.btn,button')].filter((b) => { const r = b.getBoundingClientRect(); return r.width && r.height < 40; }).length;
         return out;
       });
-      const broken = audit.links.filter((h) => { const t = path.normalize(path.join(DIST, lang, h.split('#')[0])); return !fs.existsSync(t); });
+      const broken = audit.links.filter((h) => { const t = path.normalize(path.join(DIST, lang, h.split(/[#?]/)[0])); return !fs.existsSync(t); });
       if (shots.includes(slug)) {
         await page.screenshot({ path: path.join(SHOTS, `${lang}-${slug}-${vp.n}.png`) });
         if (vp.n === 'desktop' && slug === 'index') { await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } window.scrollTo(0, 0); }); await page.waitForTimeout(500); } if (vp.n === 'desktop' && slug === 'index') await page.screenshot({ path: path.join(SHOTS, `${lang}-${slug}-full.png`), fullPage: true });
       }
       if (slug === 'plan' && vp.n === 'desktop') {
-        await page.selectOption('#p-month', '2'); await page.fill('#p-adults', '2'); await page.fill('#p-kids', '2'); await page.check('input[name=tier][value=ultra]', { force: true });
-        await page.waitForTimeout(200);
-        audit.estimate = await page.textContent('[data-e-range]');
-        await page.screenshot({ path: path.join(SHOTS, `${lang}-plan-estimate.png`) });
-        await page.click('[data-brochure]'); await page.waitForTimeout(400);
-        audit.brochure = (await page.textContent('[data-brochure-out]')).length;
-        await page.screenshot({ path: path.join(SHOTS, `${lang}-plan-brochure.png`) });
-        await page.click('#planner [type=submit]'); audit.emptySubmit = await page.textContent('[data-form-msg]');
-        await page.fill('#f-name', 'Test'); await page.fill('#f-email', 'test@example.com'); await page.check('#planner input[name=consent]');
-        await page.click('#planner [type=submit]'); audit.validSubmit = await page.textContent('[data-form-msg]');
+        const safe = async (fn, label) => { try { return await fn(); } catch (e) { errors.push('flow ' + label + ': ' + String(e).slice(0, 120)); } };
+        await safe(() => page.selectOption('#p-month', '8'), 'month');
+        await safe(() => page.fill('#p-adults', '2'), 'adults'); await safe(() => page.fill('#p-kids', '2'), 'kids');
+        await safe(() => page.check('input[name=occasion][value=mitzvah]', { force: true }), 'occasion');
+        await safe(() => page.check('input[name=tier][value=luxury]', { force: true }), 'tier');
+        await page.waitForTimeout(250);
+        audit.recommendation = await safe(() => page.textContent('[data-e-title]'), 'rec');
+        audit.planHasPrice = /₪\s?\d|\$\s?\d/.test(await page.textContent('[data-estimate]').catch(() => ''));
+        await page.screenshot({ path: path.join(SHOTS, `${lang}-plan-recommendation.png`) });
+        await safe(() => page.click('[data-brochure]', { force: true }), 'brochure'); await page.waitForTimeout(400);
+        audit.brochure = ((await page.textContent('[data-brochure-out]').catch(() => '')) || '').length;
+        await safe(() => page.click('#planner [type=submit]', { force: true }), 'empty submit'); audit.emptySubmit = await page.textContent('[data-form-msg]').catch(() => '');
+        await safe(() => page.fill('#f-name', 'Test'), 'name'); await safe(() => page.fill('#f-email', 'test@example.com'), 'email'); await safe(() => page.check('#planner input[name=consent]', { force: true }), 'consent');
+        await safe(() => page.click('#planner [type=submit]', { force: true }), 'valid submit'); audit.validSubmit = await page.textContent('[data-form-msg]').catch(() => '');
+      }
+      if (slug === 'catalog' && vp.n === 'mobile') {
+        const vis = () => page.$$eval('[data-cards] > *', (els) => els.filter((e) => e.offsetParent !== null).length);
+        audit.catalogAll = await vis(); await page.click('[data-f=honeymoon]'); await page.waitForTimeout(150); audit.catalogHoneymoon = await vis();
+        await page.screenshot({ path: path.join(SHOTS, `${lang}-catalog-filter-mobile.png`) });
+      }
+      if (slug === 'budget-planner' && vp.n === 'desktop') {
+        const before = await page.textContent('[data-b-out]'); const opts = await page.$$eval('#b-flights option', (o) => o.map((x) => x.value));
+        await page.selectOption('#b-flights', opts[opts.length - 1]); await page.waitForTimeout(150);
+        audit.budgetChanges = before !== await page.textContent('[data-b-out]');
       }
       delete audit.links;
       results.push({ lang, slug, vp: vp.n, errors, broken, ...audit });
@@ -60,5 +74,7 @@ const only = process.argv[2];
   const bad = results.filter((r) => r.errors.length || r.broken.length || r.overflowX || r.h1 !== 1 || r.imgsNoAlt || r.unlabelled || !r.canonical || r.hreflang < 3 || /INVALID/.test(r.ld));
   console.log(`checked ${results.length} page-views; issues on ${bad.length}`);
   for (const b of bad.slice(0, 30)) console.log(JSON.stringify({ p: `${b.lang}/${b.slug}/${b.vp}`, e: b.errors.slice(0, 3), br: b.broken, ox: b.overflowX, h1: b.h1, alt: b.imgsNoAlt, ul: b.unlabelled }));
-  const plan = results.filter((r) => r.estimate); plan.forEach((p) => console.log(p.lang, 'estimate', p.estimate, 'brochureChars', p.brochure, '| empty:', p.emptySubmit, '| valid:', p.validSubmit));
+  results.filter((r) => r.slug === 'plan' && r.vp === 'desktop').forEach((p) => console.log(p.lang, 'rec:', (p.recommendation || '').trim(), '| price shown:', p.planHasPrice, '| brochureChars', p.brochure, '| empty:', p.emptySubmit, '| valid:', p.validSubmit));
+  results.filter((r) => r.catalogAll).forEach((p) => console.log(p.lang, 'catalog all', p.catalogAll, 'honeymoon', p.catalogHoneymoon));
+  results.filter((r) => r.budgetChanges !== undefined).forEach((p) => console.log(p.lang, 'budget planner updates:', p.budgetChanges));
 })();

@@ -25,3 +25,32 @@ Real-device testing (iOS Safari, Samsung Internet); screen-reader pass (NVDA/Voi
 
 ## Screenshots
 `15-QA/screenshots/` – he/en × desktop/mobile for index, plan, journeys, best-time-to-visit, lodges, pricing-guide; plan estimate and brochure states; full-page home; brand book.
+
+---
+
+## Phase 3 QA – 2026-12-03
+
+Automated run (`09-Website/qa/qa.js`, Playwright/Chromium, served `dist/` locally): **126 pages × desktop 1440 + mobile 390 = 252 page-views**.
+
+| Check | Result |
+|---|---|
+| JS console errors | 0 |
+| Broken internal links (query/hash stripped) | 0 |
+| Horizontal overflow | 0 |
+| Exactly one `<h1>` | 252/252 |
+| Images without `alt` | 0 |
+| Touch targets < 40px (mobile) | 0 |
+| JSON-LD parses | all pages |
+
+Note: the first run flagged 60 "broken links" – false positives from `plan.html?j=NY07`-style links; the checker now strips `?`/`#` before resolving.
+
+**Functional flows (he + en):**
+- Plan quiz (Aug 2027, 2 adults + 2 kids, bar/bat-mitzvah, Classic Luxury) → recommends "Bar/Bat Mitzvah Safari – 10 days"; **no price shown** (verified-price gate holds).
+- Brochure generation: 1,250 (he) / 1,551 (en) characters.
+- Form: empty submit shows validation; valid submit states honestly that the preview build sends/stores nothing.
+- Catalog filter: 15 journeys → 2 for "honeymoon" (mobile).
+- Budget planner: changing flights updates the output.
+
+New screenshots in `09-Website/qa/screenshots/`: catalog, catalog filter, signature-12, compare, budget-planner, guide-visa-entry, lodge-four-seasons-serengeti, plan recommendation – he/en × desktop/mobile.
+
+Still not covered: real devices, screen reader, live lead function, Lighthouse on a deployed CDN (no deploy approved).

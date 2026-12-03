@@ -15,3 +15,10 @@
 | D12 | 2026-12-03 | $11–13k per couple (land) judged **not realistic** for full luxury; would need a separate Premium line | Non-lodging floor ≈ $7.5k leaves $161–252 pppn for lodging | Owner |
 | D13 | 2026-12-03 | Agent channel needs 20–25% gross margin for a workable 50/50 split; **no final commission set** | 12% policy gives agent ~6%, us ~4% | Owner |
 | D14 | 2026-12-03 | Closed lodges are priced with a named substitute (engine `closed_substitute`) | Apr–May were priced on closed lodges | — |
+| D15 | 2026-12-03 | **No NYIKARA price anywhere public** until NET is verified in writing; only market ranges with sources, official fees, and lodges' own published rates labelled as such | Brief: no unverified prices | Yes, per journey when verified |
+| D16 | 2026-12-03 | Compare procurement models at the **same market sell price**, not the same margin % | Same-margin comparison hid M3's advantage | — |
+| D17 | 2026-12-03 | Start with **M1/M2** (one DMC); move to M3 (direct NET) with 2–3 lodge groups after 10–15 bookings | M3 wins 925/960 scenarios but needs STO contracts and adds ops risk | Owner |
+| D18 | 2026-12-03 | Green-season floor in ₪, not only % (margin 15% fails ₪9k/couple on short trips in low season) | 205/228 couple scenarios pass at 15% | Yes |
+| D19 | 2026-12-03 | Proposed partner terms: referral 5% (7% from 3rd booking), B2B agents 8%, benefits clubs = client discount; paid only after full payment + travel + signed agreement | Keeps every booking profitable (NY01 at 8% still +₪5.9k net) | Owner |
+| D20 | 2026-12-03 | Quotes: price printed only when verified + owner-approved + valid (quote generator gate) | Avoids accidental binding prices | — |
+| D21 | 2026-12-03 | No cash, ever; hosted payment page only; no passports/cards in CRM | Cash law (≤10%/₪6k) + privacy amendment 13 | — |
