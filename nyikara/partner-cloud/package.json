@@ -1,0 +1,21 @@
+{
+  "name": "nyikara-partner-cloud",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NYIKARA Partner Cloud — B2B sales, training and quoting platform for travel agents (private preview).",
+  "type": "commonjs",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "seed": "node --disable-warning=ExperimentalWarning src/seed/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js",
+    "e2e": "node scripts/e2e.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
