@@ -53,7 +53,7 @@ pages.index = (lang, ctx) => {
 
 <section class="band paper2"><div class="wrap">
  <div class="head-row"><h2>${t('שתי רמות, אותו מסלול', 'Two levels, one route')}</h2><p>${t('ההבדל הוא בלודג׳ים, בפרטיות ובמחלקה בטיסה. המדריך, הרכב והקצב פרטיים בשתי הרמות.', 'The difference lies in the lodges, the privacy and the cabin you fly in. Guide, vehicle and pace are private at both levels.')}</p></div>
- ${B.tiers(lang, ctx.from)}
+ ${B.tiers(lang)}
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -94,11 +94,10 @@ pages.index = (lang, ctx) => {
 </div></section>
 
 <section class="band paper2"><div class="wrap split">
- <div><p class="kicker">${t('מחשבון תקציב', 'Budget estimator')}</p><h2>${t('כמה זה עולה לכם?', 'What would it cost you?')}</h2>
-  <p>${t('בוחרים חודש, הרכב משפחה ורמת אירוח, ומקבלים טווח אינדיקטיבי לפי מחירוני 2027 שפורסמו. המחשבון מציג גם איזה חלק מהמחיר מבוסס על מחירון מפורסם ואיזה על הערכה.', 'Choose a month, your party and a level, and get an indicative range based on published 2027 rates. The estimator also shows how much of the price rests on published rates and how much on estimates.')}</p>
-  <a class="btn" href="${href('plan')}">${t('לפתיחת המחשבון', 'Open the estimator')}</a></div>
- <div class="panel"><table class="stack"><thead><tr><th>${t('חודש', 'Month')}</th><th>Luxury</th><th>Ultra</th></tr></thead><tbody>${[2, 4, 8, 11].map((m) => { const r = ctx.monthly[m - 1]; return `<tr><td data-l="${t('חודש', 'Month')}">${S.seasonText[lang].months[m - 1]}</td><td data-l="Luxury" class="num">₪${Math.round(r.luxury / 1000)}${t(' אלף', 'k')}</td><td data-l="Ultra" class="num">₪${Math.round(r.ultra / 1000)}${t(' אלף', 'k')}</td></tr>`; }).join('')}</tbody></table>
- <p class="small muted" style="margin-top:12px">${t('לזוג, כולל טיסות מישראל. אינדיקטיבי לפי מחירון פומבי, לא הצעת מחיר.', 'Per couple, including flights from Israel. Indicative from published rack rates, not a quote.')}</p></div>
+ <div><p class="kicker">${t('מחיר שקוף', 'Transparent pricing')}</p><h2>${t('מחיר רק אחרי אימות', 'A price only once it is verified')}</h2>
+  <p>${t('אנחנו לא מפרסמים מחיר שלא אומת מול הלודג׳ים והמפעילים לתאריכים שלכם. בהצעה תראו כל רכיב, את המקור שלו ואם הוא אושר בכתב.', 'We do not publish a price that has not been verified with lodges and operators for your dates. A proposal shows every component, its source and whether it is confirmed in writing.')}</p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="${href('catalog')}">${t('קטלוג 15 המסעות', 'The 15-journey catalog')}</a><a class="btn ghost" href="${href('budget-planner')}">${t('מחשבון תקציב מול השוק', 'Budget vs the market')}</a></div></div>
+ <div class="panel">${B.ticks(t(['15 מסלולים, 7 עד 14 ימים', 'ארבע רמות לינה, לודג׳ אחר לודג׳', 'מפה, עונות, כלול ולא כלול בכל מסלול', 'הצעת מחיר רק אחרי בדיקת זמינות בכתב'], ['15 routes, 7 to 14 days', 'Four lodge levels, lodge by lodge', 'Map, seasons, inclusions and exclusions for every route', 'A quote only after written availability checks']))}</div>
 </div></section>
 
 <section class="band"><div class="wrap split" style="align-items:start">
@@ -156,11 +155,10 @@ function tierPage(lang, ctx, tier) {
     description: u ? t('רמת Ultra Luxury: לודג׳ים אייקוניים על שפת מכתש נגורונגורו ובשטחי זיכיון פרטיים בסרנגטי, אי פרטי בזנזיבר וטיסה במחלקת עסקים.', 'Ultra Luxury: iconic lodges on the Ngorongoro rim and in private Serengeti concessions, a private island in Zanzibar and business-class flights.') : t('רמת Luxury: לודג׳ים ומחנות אוהלים מהשורה הראשונה, מדריך ורכב פרטיים, כדור פורח וזנזיבר. כל מה שחשוב בספארי, בלי ויתורים.', 'Luxury: first-rate lodges and tented camps, a private guide and vehicle, a balloon and Zanzibar. Everything that matters on safari, nothing missing.'),
     scene: u ? 'lodge' : 'tarangire', hero: { short: true, kicker: t('רמת אירוח', 'Level'), title: u ? 'Ultra Luxury' : 'Luxury', lede: u ? t('שטחים פרטיים, ספארי רגלי וספארי לילה, סוויטות על שפת המכתש ואי פרטי באוקיינוס.', 'Private land, walking safaris and night drives, suites on the crater rim and a private island in the ocean.') : t('יוקרה שקטה ומדויקת: לודג׳ים עם אופי, מדריך בכיר, ושום דבר שחסר.', 'Quiet, precise luxury: lodges with character, a senior guide, and nothing missing.') },
     body: `
-<section class="band"><div class="wrap">${B.tiers(lang, ctx.from)}</div></section>
+<section class="band"><div class="wrap">${B.tiers(lang)}</div></section>
 <section class="band paper2"><div class="wrap">${B.lodgeGallery(lang, list)}</div></section>
-<section class="band"><div class="wrap"><div class="head-row"><h2>${t('מחיר אינדיקטיבי לפי חודש', 'Indicative price by month')}</h2><p>${t('לזוג, כולל טיסות מישראל, לפי מחירונים פומביים של 2027. אינו הצעת מחיר.', 'Per couple including flights from Israel, from published 2027 rates. Not a quote.')}</p></div>
- <div class="scroll"><table class="stack"><thead><tr><th>${t('חודש', 'Month')}</th><th>${t('טווח לזוג', 'Range per couple')}</th><th>${t('אזור בסרנגטי', 'Serengeti area')}</th></tr></thead><tbody>${ctx.monthly.map((r, i) => `<tr><td data-l="${t('חודש', 'Month')}">${S.seasonText[lang].months[i]}</td><td data-l="${t('טווח', 'Range')}" class="num"><bdi dir="ltr">₪${Math.round(r[tier + 'Net'] / 1000)}–${Math.round(r[tier] / 1000)}</bdi>${t(' אלף', 'k')}</td><td data-l="${t('אזור', 'Area')}">${S.seasonText[lang].zones[r.zone]}</td></tr>`).join('')}</tbody></table></div>
- <p class="small muted">${t('הטווח נע בין מחיר מבוסס חוזה ספק משוער (הנחה) לבין מחיר מחירון פומבי. ', 'The range runs from an assumed supplier-contract rate (a hypothesis) to the published rack rate. ')}${u ? t('ברמת Ultra חלק גדול מהרכיבים עדיין מבוסס על הערכות.', 'At Ultra level a large share of components is still estimated.') : ''}</p></div></section>
+<section class="band"><div class="wrap"><div class="head-row"><h2>${t('איפה תהיו בסרנגטי, לפי חודש', 'Where you will be in the Serengeti, by month')}</h2><p>${t('המחנה נבחר לפי מיקום העדרים. מחיר מוצג רק אחרי אימות.', 'The camp follows the herds. A price is shown only after verification.')}</p></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>${t('חודש', 'Month')}</th><th>${t('אזור בסרנגטי', 'Serengeti area')}</th></tr></thead><tbody>${S.seasons.map((r, i) => `<tr><td data-l="${t('חודש', 'Month')}">${S.seasonText[lang].months[i]}</td><td data-l="${t('אזור', 'Area')}">${S.seasonText[lang].zones[r.zone]}</td></tr>`).join('')}</tbody></table></div></div></section>
 ${B.cta(lang, t('נבנה את זה סביבכם', 'Let us build it around you'), t('הלודג׳ים שלמעלה הם נקודת פתיחה. כל מסע מותאם לחודש, לזמינות ולהעדפות שלכם.', 'The lodges above are a starting point. Every journey is matched to your month, availability and preferences.'))}`,
   };
 }

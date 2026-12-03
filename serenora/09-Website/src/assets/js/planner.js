@@ -1,4 +1,4 @@
-// Planner: indicative estimate from the prebuilt grid, lead forms and the personal brochure.
+// Planner: quiz → suggested journey and lodges from the catalog (no prices), lead forms and the personal brochure.
 (function () {
   'use strict';
   var root = document.querySelector('[data-lang]');
@@ -6,8 +6,6 @@
   var he = lang === 'he';
   var T = function (h, e) { return he ? h : e; };
   var preview = document.body.hasAttribute('data-preview');
-  var rng = function (a, b) { return '\u2066₪' + Number(a).toLocaleString(he ? 'he-IL' : 'en-GB') + '–' + Number(b).toLocaleString(he ? 'he-IL' : 'en-GB') + '\u2069' + T(' אלף', 'k'); };
-  var fmt = function (k) { return '₪' + Number(k).toLocaleString(he ? 'he-IL' : 'en-GB') + T(' אלף', 'k'); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); };
 
   // Lead submission shared by the planner and contact forms
@@ -42,64 +40,83 @@
   var I = JSON.parse(document.getElementById('planner-i18n').textContent);
   var box = document.querySelector('[data-estimate]');
   var data = null, last = null;
+  var TN = { smart: 'Smart Luxury', signature: 'Signature', luxury: 'Classic Luxury', ultra: 'Ultra' };
+  var AREA = { arusha: T('ארושה', 'Arusha'), tarangire: T('טרנגירה', 'Tarangire'), ngorongoro: T('נגורונגורו', 'Ngorongoro'), serengeti: T('סרנגטי', 'Serengeti'), zanzibar: T('זנזיבר', 'Zanzibar') };
+  var qsJ = (location.search.match(/[?&]j=(NY\d\d)/) || [])[1];
 
   function val() {
     var f = planner;
     var clamp = function (v, a, b) { v = parseInt(v, 10); return isNaN(v) ? a : Math.min(b, Math.max(a, v)); };
     var a = clamp(f.adults.value, 1, 8), t = clamp(f.teens.value, 0, 4), k = clamp(f.kids.value, 0, 4);
-    var over = a + t + k > 8;
-    return { month: Number(f.month.value), tier: (f.querySelector('[name=tier]:checked') || {}).value || 'luxury', a: a, t: t, k: k, over: over, occasion: (f.querySelector('[name=occasion]:checked') || {}).value };
+    var interests = new FormData(f).getAll('interests');
+    return { month: Number(f.month.value), tier: (f.querySelector('[name=tier]:checked') || {}).value || 'signature', a: a, t: t, k: k, over: a + t + k > 8, occasion: (f.querySelector('[name=occasion]:checked') || {}).value, interests: interests };
+  }
+  // Rule-based suggestion from the catalog. i0 migration, i1 predators & photo, i2 privacy, i3 beach, i4 children, i5 culture
+  function pick(v) {
+    var has = function (i) { return v.interests.indexOf('i' + i) > -1; };
+    var id = 'NY05';
+    if (qsJ) id = qsJ;
+    else if (v.tier === 'ultra') id = 'NY12';
+    else if (v.occasion === 'honeymoon') id = 'NY04';
+    else if (v.occasion === 'mitzvah') id = 'NY07';
+    else if (v.occasion === 'family') id = has(3) ? 'NY15' : 'NY06';
+    else if (v.occasion === 'group') id = 'NY11';
+    else if (has(0) && v.month >= 7 && v.month <= 10) id = 'NY08';
+    else if (has(0) && v.month >= 1 && v.month <= 3) id = 'NY09';
+    else if (has(1)) id = 'NY10';
+    else if (has(2)) id = 'NY14';
+    else if (has(3)) id = 'NY03';
+    var j = data.journeys.filter(function (x) { return x.id === id; })[0] || data.journeys[0];
+    var tier = j.tiers.indexOf(v.tier) > -1 ? v.tier : j.tiers[0];
+    return { j: j, tier: tier };
+  }
+  function lodgesFor(j, tier, month) {
+    var L = data.lodges[tier], zone = data.zones[String(month)];
+    return j.segments.map(function (s) { var x = L[s.area]; var nm = typeof x === 'string' ? x : x[s.zone || zone] || x[zone]; return { area: s.area, nights: s.nights, name: nm }; });
   }
   function render() {
     var v = val(); last = v;
-    var steps = document.querySelectorAll('.steps-nav span'); steps.forEach(function (s, i) { s.classList.toggle('on', i <= 3); });
     if (!data) return;
     var warn = box.querySelector('[data-e-warn]'); warn.hidden = true; warn.textContent = '';
-    if (v.over) { box.querySelector('[data-e-range]').textContent = T('הצעה ידנית', 'Manual quote'); box.querySelector('[data-e-pp]').textContent = T('יותר מ־8 מטיילים', 'More than 8 travellers'); return; }
-    var cell = data.grid[v.tier[0] + v.month + '-' + v.a + v.t + v.k];
-    if (!cell) return;
-    var pax = v.a + v.t + v.k;
-    box.querySelector('[data-e-range]').textContent = rng(cell[0], cell[1]);
-    box.querySelector('[data-e-pp]').textContent = T('כ־', 'about ') + rng(Math.round(cell[0] / pax), Math.round(cell[1] / pax)) + T(' לאדם · ', ' per person · ') + pax + T(' מטיילים', ' travellers');
-    box.querySelector('[data-e-zone]').textContent = I.zones[data.zones[v.month]];
-    box.querySelector('[data-e-veh]').textContent = cell[3];
-    box.querySelector('[data-e-cabin]').textContent = v.tier === 'ultra' ? T('עסקים', 'Business') : T('תיירים', 'Economy');
-    box.querySelector('[data-e-conf]').textContent = cell[2] + '%';
-    if (cell[4]) { warn.hidden = false; warn.textContent = T('אחד הלודג׳ים בתמחור סגור בחודש הזה. נציע חלופה ברמה דומה, והמחיר עשוי להשתנות.', 'One of the priced lodges is closed this month. We will propose a comparable alternative, and the price may change.'); }
-    if (v.k > 0) { warn.hidden = false; warn.textContent = (warn.textContent ? warn.textContent + ' ' : '') + T('בכדור הפורח יש בדרך כלל גיל מינימום 7. ההערכה מניחה ילדים מעל גיל זה.', 'Balloon flights usually have a minimum age of 7. The estimate assumes children above it.'); }
+    var r = pick(v), j = r.j;
+    box.querySelector('[data-e-title]').textContent = j.title[lang === 'he' ? 'he' : 'en'];
+    box.querySelector('[data-e-why]').textContent = j.pitch[lang === 'he' ? 'he' : 'en'];
+    box.querySelector('[data-e-len]').textContent = j.days + T(' ימים · ', ' days · ') + TN[r.tier];
+    box.querySelector('[data-e-zone]').textContent = I.zones[data.zones[String(v.month)]];
+    box.querySelector('[data-e-veh]').textContent = v.over ? T('הצעה ידנית', 'Manual proposal') : Math.ceil((v.a + v.t + v.k) / j.vmax);
+    box.querySelector('[data-e-lodges]').innerHTML = lodgesFor(j, r.tier, v.month).map(function (x) { return esc(AREA[x.area]) + ': <bdi>' + esc(x.name) + '</bdi>'; }).join('<br>');
+    box.querySelector('[data-e-link]').setAttribute('href', j.slug + '.html');
+    var notes = [];
+    if (j.best.indexOf(v.month) === -1) notes.push(T('החודש שבחרתם פחות מומלץ למסלול הזה. נציע התאמות.', 'Your month is less ideal for this route. We will suggest adjustments.'));
+    if (v.k > 0) notes.push(T('בכדור פורח יש לרוב גיל מינימום 7, ויש לודג׳ים עם מגבלות גיל.', 'Balloon flights usually have a minimum age of 7, and some lodges have age limits.'));
+    if (v.tier !== r.tier) notes.push(T('המסלול הזה זמין רק ברמת ', 'This route is offered only at ') + TN[r.tier] + '.');
+    if (notes.length) { warn.hidden = false; warn.textContent = notes.join(' '); }
   }
-  planner.addEventListener('input', render); planner.addEventListener('change', render);
-  fetch('../assets/data/estimator-2027.json').then(function (r) { return r.json(); }).then(function (d) { data = d; render(); })
-    .catch(function () { box.querySelector('[data-e-range]').textContent = T('המחשבון לא נטען', 'Estimator unavailable'); });
-  render();
+  planner.addEventListener('input', function () { qsJ = null; render(); }); planner.addEventListener('change', function () { qsJ = null; render(); });
+  fetch('../assets/data/catalog-2027.json').then(function (r) { return r.json(); }).then(function (d) { data = d; render(); })
+    .catch(function () { box.querySelector('[data-e-title]').textContent = T('ההמלצה לא נטענה', 'Suggestion unavailable'); });
 
-  wireForm(planner, function () { var v = val(); return { month: v.month, tier: v.tier, adults: v.a, teens: v.t, kids: v.k, occasion: v.occasion, interests: new FormData(planner).getAll('interests'), estimate: data && !v.over ? data.grid[v.tier[0] + v.month + '-' + v.a + v.t + v.k].slice(0, 2) : null }; });
+  wireForm(planner, function () { var v = val(); var r = data ? pick(v) : null; return { month: v.month, tier: v.tier, adults: v.a, teens: v.t, kids: v.k, occasion: v.occasion, interests: v.interests, suggestedJourney: r ? r.j.id : null }; });
 
-  // Personal brochure, built on the page for the visitor to read, save or print
+  // Personal brochure, built on the page for the visitor to read, save or print. No price.
   var out = document.querySelector('[data-brochure-out]');
   document.querySelector('[data-brochure]').addEventListener('click', function () {
-    var v = val(); if (!data || v.over) { render(); return; }
-    var cell = data.grid[v.tier[0] + v.month + '-' + v.a + v.t + v.k];
-    var zone = data.zones[v.month], L = data.lodges[v.tier];
-    var stay = function (area) { var x = L[area]; return '<bdi>' + esc(typeof x === 'string' ? x : x[zone]) + '</bdi>'; };
+    var v = val(); if (!data) return;
+    var r = pick(v), j = r.j, lk = lang === 'he' ? 'he' : 'en';
     var name = (planner.name.value || '').trim();
-    var tierName = v.tier === 'ultra' ? 'Ultra Luxury' : 'Luxury';
     out.querySelector('.wrap').innerHTML =
       '<article class="panel" style="max-width:900px;margin-inline:auto">' +
       '<p class="kicker">' + T('חוברת מסע אישית', 'Personal journey brochure') + '</p>' +
-      '<h2>' + (name ? esc(name) + ', ' : '') + T('המסע שלכם לטנזניה', 'your journey to Tanzania') + '</h2>' +
-      '<p class="lede">' + esc(I.months[v.month - 1]) + ' 2027 · ' + tierName + ' · ' + (v.a + v.t + v.k) + T(' מטיילים', ' travellers') + ' · ' + esc(I.zones[zone]) + '</p>' +
-      '<div class="scroll"><table><tbody>' +
-      [[T('ארושה', 'Arusha'), stay('arusha'), 1], [T('טרנגירי', 'Tarangire'), stay('tarangire'), 2], [T('נגורונגורו', 'Ngorongoro'), stay('ngorongoro'), 2], [T('סרנגטי', 'Serengeti'), stay('serengeti'), 3], [T('זנזיבר', 'Zanzibar'), stay('zanzibar'), 3]]
-        .map(function (r) { return '<tr><th scope="row">' + r[0] + '</th><td>' + r[1] + '</td><td class="num">' + r[2] + (r[2] === 1 ? T(' לילה', ' night') : T(' לילות', ' nights')) + '</td></tr>'; }).join('') +
-      '</tbody></table></div>' +
+      '<h2>' + (name ? esc(name) + ', ' : '') + esc(j.title[lk]) + '</h2>' +
+      '<p class="lede">' + esc(I.months[v.month - 1]) + ' 2027 · ' + TN[r.tier] + ' · ' + (v.a + v.t + v.k) + T(' מטיילים', ' travellers') + ' · ' + esc(I.zones[data.zones[String(v.month)]]) + '</p>' +
+      '<div class="scroll"><table><tbody>' + lodgesFor(j, r.tier, v.month).map(function (x) { return '<tr><th scope="row">' + esc(AREA[x.area]) + '</th><td><bdi>' + esc(x.name) + '</bdi></td><td class="num">' + x.nights + (x.nights === 1 ? T(' לילה', ' night') : T(' לילות', ' nights')) + '</td></tr>'; }).join('') + '</tbody></table></div>' +
       '<h3 style="margin-top:28px">' + T('יום אחר יום', 'Day by day') + '</h3><ol class="days list-clean">' +
-      I.itinerary.map(function (d) { return '<li class="day"><div class="when">' + esc(d[0].replace(/\D+/, '')) + '</div><div><h3>' + esc(d[1]) + '</h3><p>' + esc(d[2]) + '</p></div></li>'; }).join('') + '</ol>' +
-      '<h3>' + T('כלול', 'Included') + '</h3><ul class="list-clean ticks">' + I.inclusions.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
-      '<p class="statement" style="font-size:clamp(26px,3vw,38px);margin-top:24px">' + rng(cell[0], cell[1]) + '</p>' +
-      '<p class="small muted">' + T('הערכה אינדיקטיבית לכל ההרכב, כולל טיסות מישראל. אינה הצעת מחיר. הלודג׳ים הם הצעה ראשונית ותלויים בזמינות. נוצר ב־', 'Indicative estimate for the whole party, including flights from Israel. Not a quote. Lodges are a first suggestion, subject to availability. Generated on ') + new Date().toLocaleDateString(he ? 'he-IL' : 'en-GB') + '.</p>' +
-      (preview ? '' : '<button class="btn ghost no-print" type="button" onclick="window.print()">' + T('הדפסה או שמירה כ־PDF', 'Print or save as PDF') + '</button>') +
+      j.plan.map(function (d) { return '<li class="day"><div class="when">' + d.day + '</div><div><p>' + esc(d[lk]) + '</p></div></li>'; }).join('') + '</ol>' +
+      '<h3>' + T('כלול', 'Included') + '</h3><ul class="list-clean ticks">' + j.incl[lk].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
+      '<p class="callout small">' + T('מחיר יוצג רק אחרי אימות עלויות ספקים וזמינות לתאריכים שלכם. הלודג׳ים הם הצעה ראשונית ותלויים בזמינות. נוצר ב־', 'A price is shown only after supplier costs and availability are verified for your dates. Lodges are a first suggestion, subject to availability. Generated on ') + new Date().toLocaleDateString(he ? 'he-IL' : 'en-GB') + '.</p>' +
+      '<button class="btn ghost no-print" type="button" data-print>' + T('הדפסה או שמירה כ־PDF', 'Print or save as PDF') + '</button>' +
       '</article>';
+    var pb = out.querySelector('[data-print]'); if (pb) pb.addEventListener('click', function () { try { window.print(); } catch (e) {} });
     out.hidden = false; out.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 })();

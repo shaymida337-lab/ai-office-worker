@@ -12,18 +12,18 @@ const brand = {
 };
 
 const nav = {
-  he: [['journeys', 'המסעות'], ['great-migration', 'הנדידה הגדולה'], ['lodges', 'לודג׳ים'], ['best-time-to-visit', 'מתי לטוס'], ['pricing-guide', 'מחירים'], ['about', 'אודות']],
-  en: [['journeys', 'Journeys'], ['great-migration', 'The Migration'], ['lodges', 'Lodges'], ['best-time-to-visit', 'When to go'], ['pricing-guide', 'Pricing'], ['about', 'About']],
+  he: [['catalog', 'המסעות'], ['great-migration', 'הנדידה הגדולה'], ['lodges', 'לודג׳ים'], ['compare', 'השוואה'], ['best-time-to-visit', 'מתי לטוס'], ['about', 'אודות']],
+  en: [['catalog', 'Journeys'], ['great-migration', 'The Migration'], ['lodges', 'Lodges'], ['compare', 'Compare'], ['best-time-to-visit', 'When to go'], ['about', 'About']],
 };
 
 const ui = {
   he: { plan: 'תכנון מסע', skip: 'דילוג לתוכן', menu: 'תפריט', langName: 'English', langCode: 'en', home: 'בית',
-    draft: 'גרסת תצוגה מקדימה. התוכן בטיוטה, המחירים אינדיקטיביים ועדיין לא ניתן להזמין.',
+    draft: 'גרסת תצוגה מקדימה. התוכן בטיוטה, לא מוצגים מחירים עד לאימות מול ספקים, ועדיין לא ניתן להזמין.',
     wa: 'שיחה בוואטסאפ', footAbout: 'ספארי פרטי יוקרתי בטנזניה, עם סיום בזנזיבר. מתכננים כל מסע מאפס, ומלווים אתכם בעברית מהשיחה הראשונה ועד הנחיתה בבית.',
     footCols: ['מסעות', 'תכנון', 'החברה'], rights: 'כל הזכויות שמורות', more: 'לפרטים',
   },
   en: { plan: 'Plan a journey', skip: 'Skip to content', menu: 'Menu', langName: 'עברית', langCode: 'he', home: 'Home',
-    draft: 'Preview build. Content is in draft, prices are indicative and bookings are not open yet.',
+    draft: 'Preview build. Content is in draft, no prices are shown until verified with suppliers, and bookings are not open yet.',
     wa: 'Chat on WhatsApp', footAbout: 'Private luxury safaris in Tanzania, ending in Zanzibar. Every journey is planned from scratch, with Hebrew and English support from the first call until you land back home.',
     footCols: ['Journeys', 'Planning', 'Company'], rights: 'All rights reserved', more: 'Discover',
   },
@@ -31,13 +31,13 @@ const ui = {
 
 const footLinks = {
   he: [
-    [['journeys', 'מסע הדגל'], ['luxury-safari', 'ספארי Luxury'], ['ultra-luxury-safari', 'ספארי Ultra Luxury'], ['safari-zanzibar', 'ספארי וזנזיבר'], ['family-safari', 'ספארי משפחתי'], ['honeymoon-safari', 'ירח דבש']],
-    [['plan', 'תכנון מסע'], ['best-time-to-visit', 'מתי לטוס'], ['pricing-guide', 'מדריך מחירים'], ['travel-guide', 'מדריך טנזניה'], ['faq', 'שאלות ותשובות'], ['private-safari', 'ספארי פרטי']],
+    [['catalog', 'כל המסעות'], ['journeys', 'מסע הדגל'], ['luxury-safari', 'ספארי Luxury'], ['ultra-luxury-safari', 'ספארי Ultra Luxury'], ['safari-zanzibar', 'ספארי וזנזיבר'], ['family-safari', 'ספארי משפחתי'], ['honeymoon-safari', 'ירח דבש']],
+    [['plan', 'שאלון תכנון'], ['budget-planner', 'מחשבון תקציב'], ['compare', 'השוואת רמות'], ['best-time-to-visit', 'מתי לטוס'], ['pricing-guide', 'מדריך מחירים'], ['travel-guide', 'מדריך טנזניה'], ['faq', 'שאלות ותשובות'], ['private-safari', 'ספארי פרטי']],
     [['about', 'אודות'], ['contact', 'צור קשר'], ['privacy', 'פרטיות'], ['accessibility', 'הצהרת נגישות'], ['terms', 'תנאי שימוש']],
   ],
   en: [
-    [['journeys', 'The flagship journey'], ['luxury-safari', 'Luxury safari'], ['ultra-luxury-safari', 'Ultra Luxury safari'], ['safari-zanzibar', 'Safari & Zanzibar'], ['family-safari', 'Family safari'], ['honeymoon-safari', 'Honeymoon']],
-    [['plan', 'Plan a journey'], ['best-time-to-visit', 'When to go'], ['pricing-guide', 'Pricing guide'], ['travel-guide', 'Tanzania guide'], ['faq', 'FAQ'], ['private-safari', 'Private safari']],
+    [['catalog', 'All journeys'], ['journeys', 'The flagship journey'], ['luxury-safari', 'Luxury safari'], ['ultra-luxury-safari', 'Ultra Luxury safari'], ['safari-zanzibar', 'Safari & Zanzibar'], ['family-safari', 'Family safari'], ['honeymoon-safari', 'Honeymoon']],
+    [['plan', 'Journey quiz'], ['budget-planner', 'Budget planner'], ['compare', 'Compare levels'], ['best-time-to-visit', 'When to go'], ['pricing-guide', 'Pricing guide'], ['travel-guide', 'Tanzania guide'], ['faq', 'FAQ'], ['private-safari', 'Private safari']],
     [['about', 'About'], ['contact', 'Contact'], ['privacy', 'Privacy'], ['accessibility', 'Accessibility'], ['terms', 'Terms']],
   ],
 };
@@ -145,7 +145,7 @@ const stops = [
 
 const faq = {
   he: [
-    ['כמה עולה ספארי פרטי יוקרתי בטנזניה?', 'זה תלוי בעיקר בחודש, ברמת הלודג׳ים ובמספר המטיילים. לפי מחירוני 2027 הפומביים של הלודג׳ים שאנחנו בוחנים, מסע דגל של 12 יום לזוג ברמת Luxury, כולל טיסות מישראל, נע בערך בין 95 ל־135 אלף ש״ח לזוג. ברמת Ultra Luxury הטווח גבוה משמעותית. המחשבון שלנו מראה הערכה לפי הרכב וחודש. הצעת מחיר סופית תמיד מבוססת על אישור זמינות ומחיר בכתב מהספקים.'],
+    ['כמה עולה ספארי פרטי יוקרתי בטנזניה?', 'זה תלוי בעיקר בחודש, ברמת הלודג׳ים ובמספר המטיילים. בשוק הישראלי פורסמו בדצמבר 2026 מחירי "החל מ־" של כ־2,050 עד 7,490 דולר לאדם כולל טיסה, ומומחי יוקרה בינלאומיים מפרסמים כ־7,250 עד 21,600 דולר לאדם בלי טיסה. NYIKARA לא מפרסמת מחיר לפני שאומת מול הספקים לתאריכים שלכם. במדריך המחירים יש פירוט של הטווחים ושל האגרות הרשמיות.'],
     ['מתי הכי כדאי לנסוע?', 'לחציות נהר המארה: יולי עד אוקטובר. להמלטה ולטורפים: ינואר ופברואר. לשקט, לירוק ולמחיר נוח: נובמבר, מרץ ואפריל עד מאי, אם יודעים מה לצפות. במדריך העונות שלנו יש פירוט לפי חודש.'],
     ['האם יש טיסה ישירה מישראל?', 'כן. בזמן הכתיבה (דצמבר 2026) מתפרסמות טיסות ישירות מתל אביב לקילימנג׳רו ולזנזיבר של חברות ישראליות, כ־5.5 עד 6 שעות טיסה. לוחות הזמנים משתנים לפי עונה, ואנחנו בודקים אותם מחדש לכל מסע.'],
     ['צריך ויזה? ומה עם ביטוח החובה החדש?', 'בעלי דרכון ישראלי צריכים ויזה לטנזניה (דמי ויזה רגילה: 50 דולר). מאז 1 באוקטובר 2026 טנזניה גם מחייבת כל מבקר זר ברכישת ביטוח כניסה ממשלתי (44 דולר לפי הפרסומים). אנחנו מסדירים את שניהם, אבל הם לא מחליפים ביטוח נסיעות מלא.'],
@@ -155,7 +155,7 @@ const faq = {
     ['איך עובד התשלום?', 'אחרי שאתם מאשרים הצעה, משלמים מקדמה ואת היתרה במועד שנקבע לפי תנאי הספקים (בלודג׳ים מובילים התנאי המקובל הוא כ־45 יום לפני ההגעה). אנחנו לא גובים כסף ולא מוכרים מסעות לפני שתשתית הגבייה וההגנה על כספי הלקוחות מוסדרות במלואן.'],
   ],
   en: [
-    ['How much does a private luxury safari in Tanzania cost?', 'It depends mostly on the month, the lodge level and the number of travellers. Based on the published 2027 rack rates of the lodges we are evaluating, our 12-day flagship for a couple at Luxury level, including flights from Israel, comes to roughly ₪95,000–135,000 per couple. Ultra Luxury is considerably higher. Our calculator gives an estimate by party and month. A final quote always rests on written availability and rates from suppliers.'],
+    ['How much does a private luxury safari in Tanzania cost?', 'It depends mostly on the month, the lodge level and the number of travellers. In December 2026 Israeli operators published “from” prices of about US$2,050–7,490 per person including flights, and international luxury specialists about US$7,250–21,600 per person excluding flights. NYIKARA does not publish a price until it is verified with suppliers for your dates. Our pricing guide details the ranges and the official fees.'],
     ['When is the best time to go?', 'For the Mara River crossings: July to October. For calving and predator action: January and February. For quiet, green landscapes and value: November, March, and April to May if you know what to expect. Our season guide breaks it down by month.'],
     ['Is there a direct flight from Israel?', 'Yes. At the time of writing (December 2026), Israeli carriers publish direct flights from Tel Aviv to Kilimanjaro and to Zanzibar, about 5.5 to 6 hours. Schedules vary by season and we re-check them for every journey.'],
     ['Do I need a visa? What about the new mandatory insurance?', 'Israeli passport holders need a visa for Tanzania (ordinary visa fee: US$50). Since 1 October 2026 Tanzania also requires every foreign visitor to buy a government inbound insurance (US$44 as published). We handle both, but neither replaces full travel insurance.'],

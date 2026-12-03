@@ -35,7 +35,7 @@ function head(lang, page, cfg) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(page.description)}">
-${cfg.preview ? '<meta name="robots" content="noindex, nofollow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
+${cfg.preview || page.noindex ? '<meta name="robots" content="noindex, nofollow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <link rel="canonical" href="${pageUrl(lang, page.slug)}">
 <link rel="alternate" hreflang="${lang}" href="${pageUrl(lang, page.slug)}">
 <link rel="alternate" hreflang="${other}" href="${pageUrl(other, page.slug)}">

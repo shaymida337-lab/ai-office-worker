@@ -48,7 +48,7 @@ function seasonGuide(lang) {
   <div class="season-card">
    <div><p class="kicker" data-s-zone></p><h3 data-s-month></h3><p data-s-note></p></div>
    <div>${st.labels.map((l, i) => `<div class="meter"><span>${l}</span><div class="track"><div class="fill" data-s-meter="${i}"></div></div></div>`).join('')}
-   <p class="small muted">${t('מדדים איכותניים (1 עד 5), לפי ניסיון שטח מתועד ולוחות העונות של הלודג׳ים. רמת המחיר נגזרת ממחירון 2027 שלנו.', 'Qualitative scores (1 to 5) drawn from documented field patterns and lodge season calendars. The price level comes from our 2027 price book.')}</p></div>
+   <p class="small muted">${t('מדדים איכותניים (1 עד 5), לפי ניסיון שטח מתועד ולוחות העונות של הלודג׳ים. רמת המחיר היא יחסית בין החודשים, לפי לוחות העונות שהלודג׳ים פרסמו.', 'Qualitative scores (1 to 5) drawn from documented field patterns and lodge season calendars. The price level is relative between months, from the season calendars lodges publish.')}</p></div>
   </div>
   <script type="application/json" data-season-data>${JSON.stringify({ seasons: S.seasons, text: st })}</script>
  </div>`;
@@ -75,22 +75,19 @@ function cta(lang, title, text) {
  </div></section>`;
 }
 
-function tiers(lang, from) {
+function tiers(lang) {
   const t = x(lang);
-  const fmt = (n) => '₪' + Math.round(n / 1000) + t(' אלף', 'k');
   return `<div class="tiers">
   <article class="tier"><p class="kicker">Luxury</p><h3>${t('יוקרה שקטה, בלי ויתורים', 'Quiet luxury, nothing missing')}</h3>
-   <p class="from num">${t('מ־', 'from ')}${fmt(from.luxury)} <span class="small muted">${t('לזוג', 'per couple')}</span></p>
    ${ticks(t(['לודג׳ים ומחנות אוהלים מהשורה הראשונה', 'אחוזת קפה בארושה ואחוזה ברמות נגורונגורו', 'מחנה בסרנגטי שנבחר לפי מיקום העדרים באותו חודש', 'ריזורט בוטיק על החוף בזנזיבר', 'טיסה בינלאומית במחלקת תיירים'],
      ['First-rate lodges and tented camps', 'A coffee estate in Arusha and a manor in the Ngorongoro highlands', 'A Serengeti camp chosen for where the herds are that month', 'A boutique beach resort in Zanzibar', 'International flights in economy']))}
    <a class="btn ghost" href="${href('luxury-safari')}">${t('לפרטי Luxury', 'Explore Luxury')}</a></article>
   <article class="tier ultra"><p class="kicker">Ultra Luxury</p><h3>${t('פרטיות מוחלטת, שטחים פרטיים', 'Absolute privacy, private land')}</h3>
-   <p class="from num">${t('מ־', 'from ')}${fmt(from.ultra)} <span class="small muted">${t('לזוג', 'per couple')}</span></p>
    ${ticks(t(['לודג׳ים אייקוניים על שפת המכתש ובשטחי זיכיון פרטיים', 'ספארי רגלי וספארי לילה', 'אי פרטי באוקיינוס ההודי', 'ארוחת ערב פרטית בבוש', 'טיסה בינלאומית במחלקת עסקים'],
      ['Iconic lodges on the crater rim and in private concessions', 'Walking safaris and night drives', 'A private island in the Indian Ocean', 'A private bush dinner', 'International flights in business class']))}
    <a class="btn" href="${href('ultra-luxury-safari')}">${t('לפרטי Ultra Luxury', 'Explore Ultra Luxury')}</a></article>
  </div>
- <p class="small muted" style="margin-top:18px">${t('מחירים אינדיקטיביים לזוג, כולל טיסות מישראל, בחודש הזול בשנת 2027. החישוב מבוסס על מחירונים פומביים ועל הערכות, ואינו הצעת מחיר. מחיר סופי נקבע רק אחרי אישור זמינות ומחיר בכתב.', 'Indicative prices per couple, including flights from Israel, in the lowest-priced month of 2027. They are based on published rack rates and estimates and are not a quote. Final prices follow written availability and rates.')}</p>`;
+ <p class="small muted" style="margin-top:18px">${t('יש גם רמות Smart Luxury ו־Signature. ', 'There are also Smart Luxury and Signature levels. ')}<a href="${href('compare')}">${t('השוואת כל הרמות', 'Compare all levels')}</a>. ${t('מחיר מוצג רק אחרי אימות עלויות ספקים וזמינות לתאריכים שלכם.', 'A price is shown only after supplier costs and availability are verified for your dates.')}</p>`;
 }
 
 function travellerCards(lang) {

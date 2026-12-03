@@ -253,3 +253,21 @@ body[data-preview] .hero .wrap{padding-top:190px}
 body[data-preview] .estimate{top:130px}
 .estimate .big{font-size:clamp(34px,3.6vw,52px);overflow-wrap:anywhere}
 @media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgba(8,18,12,.55) 0%,rgba(8,18,12,.1) 30%,rgba(8,18,12,.35) 55%,rgba(8,18,12,.78) 100%)}}
+
+/* Phase 3: catalog, journeys, compare, lodge pages, budget planner, printable catalog */
+.chip-btn{min-height:44px;padding:10px 18px;border:1px solid var(--rule);border-radius:40px;font:inherit;font-size:15px;background:var(--surface);color:inherit;cursor:pointer}
+.chip-btn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#f6efe1}
+.chip-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.cards.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card[hidden]{display:none!important}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.facts>div{background:var(--surface);padding:18px 20px;min-width:0}
+.facts b{display:block;font-family:var(--display);font-size:22px;font-weight:500;line-height:1.2}
+.facts span{color:var(--text-2);font-size:14px}
+.spec{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:10px 20px;margin:0 0 20px}
+.spec dt{color:var(--text-2);font-size:14px}.spec dd{margin:0}
+.lodge-choice td a{text-decoration-thickness:1px}
+.estimate .btn.ghost{background:transparent}
+.print-cat .cat-item{border-top:1px solid var(--rule);padding:18px 0;break-inside:avoid}
+.print-cat h2{font-size:26px;margin:0 0 6px}
+@media print{.site-head,.site-foot,.wa,.draft-banner,.no-print{display:none!important}.print-cat .cat-item{page-break-inside:avoid}body{background:#fff}}

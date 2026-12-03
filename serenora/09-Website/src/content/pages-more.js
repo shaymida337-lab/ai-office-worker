@@ -54,17 +54,20 @@ pages['pricing-guide'] = (lang, ctx) => {
   const drivers = t([['טיסות', 'טיסה ישירה מישראל, ומחלקת עסקים ברמת Ultra.'], ['לינה', 'בדרך כלל החלק הגדול ביותר בעלות. משתנה מאוד לפי העונה.'], ['אגרות שמורות', 'אגרות כניסה ודמי זיכיון שנקבעים על ידי הרשויות בטנזניה, לכל אדם וליום.'], ['מדריך ורכב', 'רכב פרטי ומדריך לכל 4 מטיילים.'], ['טיסות פנימיות', 'מהסרנגטי לזנזיבר, ובעונת החציות גם טיסה לצפון.'], ['שירות וביטחון', 'כיסוי פינוי אווירי, ביטוח הכניסה החובה, ליווי 24/7 ומרווח לשינויי מטבע.']],
     [['Flights', 'A direct flight from Israel, and business class at Ultra level.'], ['Accommodation', 'Usually the largest share of the cost, and highly seasonal.'], ['Park fees', 'Entry and concession fees set by the Tanzanian authorities, per person per day.'], ['Guide & vehicle', 'One private vehicle and guide per four travellers.'], ['Light aircraft', 'Serengeti to Zanzibar, plus a flight north in crossing season.'], ['Service & safety', 'Air evacuation cover, the mandatory entry insurance, 24/7 support and an FX buffer.']]);
   return {
-    title: t('כמה עולה ספארי יוקרתי בטנזניה ב־2027', 'What a luxury Tanzania safari costs in 2027'), crumb: t('מדריך מחירים', 'Pricing guide'),
-    description: t('מחירים אינדיקטיביים לספארי פרטי יוקרתי בטנזניה וזנזיבר לפי חודש ורמה, מה משפיע על המחיר, ואיך לקרוא הצעת מחיר.', 'Indicative prices for a private luxury safari in Tanzania and Zanzibar by month and level, what drives the price, and how to read a quote.'),
-    scene: 'crater', hero: { short: true, title: t('מדריך מחירים', 'Pricing guide'), lede: t('מספרים אמיתיים מהמחירונים שפורסמו, עם הסבר מה כלול ומה עדיין הערכה.', 'Real figures from published rate sheets, with a clear note of what is included and what is still estimated.') },
+    title: t('כמה עולה ספארי יוקרתי בטנזניה: טווחי שוק ואגרות רשמיות', 'What a luxury Tanzania safari costs: market ranges and official fees'), crumb: t('מדריך מחירים', 'Pricing guide'),
+    description: t('טווחי מחירים שפורסמו בשוק לספארי בטנזניה וזנזיבר, האגרות הרשמיות, מה משפיע על המחיר ואיך משווים הצעות.', 'Published market price ranges for Tanzania and Zanzibar safaris, the official fees, what drives the price and how to compare quotes.'),
+    scene: 'crater', hero: { short: true, title: t('מדריך מחירים', 'Pricing guide'), lede: t('טווחי שוק עם מקורות ואגרות רשמיות. מחיר של NYIKARA מוצג רק אחרי אימות.', 'Market ranges with sources and official fees. A NYIKARA price is shown only after verification.') },
     faqLd: [S.faq[lang][0]],
-    body: `<section class="band"><div class="wrap"><div class="head-row"><h2>${t('לפי חודש, לזוג', 'By month, per couple')}</h2><p>${t('כולל טיסות מישראל, 12 יום. הטווח נע בין מחיר חוזה משוער למחיר מחירון פומבי.', 'Including flights from Israel, 12 days. The range runs from an assumed contract rate to the published rack rate.')}</p></div>
-<div class="scroll"><table class="stack"><thead><tr><th>${t('חודש', 'Month')}</th><th>Luxury</th><th>Ultra Luxury</th></tr></thead><tbody>${ctx.monthly.map((r, i) => `<tr><td data-l="${t('חודש', 'Month')}">${S.seasonText[lang].months[i]}</td><td data-l="Luxury" class="num"><bdi dir="ltr">₪${Math.round(r.luxuryNet / 1000)}–${Math.round(r.luxury / 1000)}</bdi>${t(' אלף', 'k')}</td><td data-l="Ultra" class="num"><bdi dir="ltr">₪${Math.round(r.ultraNet / 1000)}–${Math.round(r.ultra / 1000)}</bdi>${t(' אלף', 'k')}</td></tr>`).join('')}</tbody></table></div>
-<p class="callout small">${t(`נכון ל־3 בדצמבר 2026, שער דולר ${ctx.fx} ש״ח (בנק ישראל). המחירים אינדיקטיביים ואינם הצעה. ברמת Luxury כ־${ctx.conf.luxury}% מהעלות מבוססת על מחירונים שפורסמו, וברמת Ultra כ־${ctx.conf.ultra}% בלבד. השאר הערכות שיאומתו מול הספקים.`, `As of 3 December 2026, at US$1 = ₪${ctx.fx} (Bank of Israel). Prices are indicative, not an offer. At Luxury level about ${ctx.conf.luxury}% of the cost rests on published rate sheets; at Ultra only about ${ctx.conf.ultra}%. The rest are estimates to be verified with suppliers.`)}</p></div></section>
+    body: `<section class="band"><div class="wrap split" style="align-items:start"><div><h2>${t('מה השוק מפרסם', 'What the market publishes')}</h2>
+<p>${t('בדקנו מחירים "החל מ־" שפורסמו באתרי מפעילים ב־3.12.2026:', 'We read published “from” prices on operator websites on 3 Dec 2026:')}</p>
+${B.ticks(t(['טיולים בשוק הישראלי, כולל טיסה: כ־$2,050 עד $7,490 לאדם, 6 עד 13 ימים (9 מפעילים).', 'מומחי יוקרה בינלאומיים, בלי טיסה מישראל: כ־$7,250 עד $21,600 לאדם, 7 עד 13 לילות (5 מפעילים).', 'לודג׳ים מובילים מפרסמים לעיתים מעל $1,000 לאדם ללילה בעונת שיא.'], ['Israeli-market tours including flights: about $2,050–7,490 per person, 6–13 days (9 operators).', 'International luxury specialists, excluding flights from Israel: about $7,250–21,600 per person, 7–13 nights (5 operators).', 'Leading lodges sometimes publish over $1,000 per person per night in peak season.']))}
+<p class="small muted">${t('רשימת המקורות המלאה שמורה אצלנו ותישלח לפי בקשה. מחירי "החל מ־" לרוב לא כוללים עונת שיא, חדר יחיד ותוספות.', 'The full source list is on file and available on request. “From” prices usually exclude peak season, single rooms and extras.')}</p></div>
+<div class="panel"><h3>${t('ומה איתנו?', 'And us?')}</h3><p>${t('NYIKARA לא מפרסמת מחיר שלא אומת. אחרי שתבחרו תאריכים, הרכב ורמה, נבקש מחיר וזמינות בכתב מהלודג׳ים ומהמפעילים, ונשלח הצעה שבה כל רכיב מופיע עם המקור שלו.', 'NYIKARA does not publish an unverified price. Once you choose dates, party and level, we request written rates and availability from lodges and operators, and send a proposal that lists every component with its source.')}</p>
+<a class="btn" href="${href('budget-planner')}">${t('מחשבון תקציב מול השוק', 'Budget vs the market')}</a></div></div></section>
 <section class="band paper2"><div class="wrap"><h2>${t('ממה מורכב המחיר', 'What makes up the price')}</h2><div class="cols three">${drivers.map(([h, p]) => `<div class="note"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div></div></section>
 <section class="band"><div class="wrap split" style="align-items:start"><div><h2>${t('איך משווים הצעות', 'How to compare quotes')}</h2><p>${t('כשמשווים הצעות, בדקו שמדובר באותו דבר: רכב פרטי או משותף, כמה לילות בכל אזור, איזה לודג׳ ואיזה סוג חדר, האם האגרות כלולות, והאם הטיסות מישראל כלולות.', 'When comparing quotes, make sure they describe the same thing: private or shared vehicle, nights per area, which lodge and room type, whether park fees are included, and whether flights from Israel are included.')}</p></div>
 <div>${B.ticks(t(['רכב פרטי לאורך כל הספארי?', 'שלושה לילות בסרנגטי, במיקום שמתאים לחודש?', 'אגרות שמורות ודמי זיכיון כלולים?', 'טיסות פנימיות ובינלאומיות כלולות?', 'כדור פורח כלול?', 'מה תנאי הביטול של כל לודג׳?'], ['A private vehicle for the whole safari?', 'Three Serengeti nights in the right area for the month?', 'Park and concession fees included?', 'Domestic and international flights included?', 'Balloon included?', 'What are each lodge’s cancellation terms?']))}</div></div></section>
-${B.cta(lang, t('מחיר מדויק לתאריכים שלכם', 'An exact price for your dates'), t('המחשבון נותן טווח. הצעה מדויקת מגיעה אחרי בדיקת זמינות מול הספקים.', 'The estimator gives a range. An exact proposal follows supplier availability checks.'))}`,
+${B.cta(lang, t('מחיר מדויק לתאריכים שלכם', 'An exact price for your dates'), t('הצעה מגיעה רק אחרי בדיקת זמינות ומחיר בכתב מול הספקים.', 'A proposal follows only after written availability and rate checks with suppliers.'))}`,
   };
 };
 
@@ -105,9 +108,9 @@ pages.plan = (lang) => {
   const t = B.x(lang);
   const months = S.seasonText[lang].months;
   return {
-    title: t('תכנון מסע ומחשבון תקציב', 'Plan your journey and estimate a budget'), crumb: t('תכנון מסע', 'Plan a journey'),
-    description: t('שאלון קצר ומחשבון תקציב אינדיקטיבי לספארי פרטי בטנזניה וזנזיבר. בחרו חודש, הרכב ורמה, קבלו טווח מחיר וחוברת מסע אישית.', 'A short questionnaire and indicative budget estimator for a private safari in Tanzania and Zanzibar. Choose a month, party and level; get a price range and a personal journey brochure.'),
-    scene: 'balloon', hero: { short: true, title: t('בונים את המסע', 'Shape your journey'), lede: t('ארבע שאלות, טווח מחיר מיידי, וחוברת מסע אישית. בלי התחייבות ובלי תשלום.', 'Four questions, an instant price range and a personal journey brochure. No commitment and no payment.') },
+    title: t('שאלון תכנון מסע: איזה ספארי מתאים לכם', 'Journey quiz: which safari suits you'), crumb: t('תכנון מסע', 'Plan a journey'),
+    description: t('שאלון קצר לספארי פרטי בטנזניה וזנזיבר: בחרו חודש, הרכב, רמה ותחומי עניין, וקבלו המלצה על מסלול ולודג׳ים וחוברת מסע אישית.', 'A short quiz for a private Tanzania and Zanzibar safari: choose a month, party, level and interests, and get a suggested route, lodges and a personal journey brochure.'),
+    scene: 'balloon', hero: { short: true, title: t('בונים את המסע', 'Shape your journey'), lede: t('ארבע שאלות, המלצה מיידית על מסלול ולודג׳ים, וחוברת מסע אישית. מחיר רק אחרי אימות.', 'Four questions, an instant route and lodge suggestion, and a personal journey brochure. A price only after verification.') },
     scripts: ['planner.js'],
     body: `<section class="band"><div class="wrap planner" data-planner data-lang="${lang}">
 <form class="panel" id="planner" novalidate>
@@ -120,11 +123,11 @@ pages.plan = (lang) => {
   <div class="chips" role="group" aria-label="${t('סוג המסע', 'Type of trip')}">${t([['couple', 'זוג'], ['honeymoon', 'ירח דבש'], ['family', 'משפחה'], ['mitzvah', 'בר/בת מצווה'], ['group', 'קבוצה פרטית']], [['couple', 'Couple'], ['honeymoon', 'Honeymoon'], ['family', 'Family'], ['mitzvah', 'Bar/bat mitzvah'], ['group', 'Private group']]).map(([v, l], i) => `<label class="chip"><input type="radio" name="occasion" value="${v}"${i === 0 ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div>
   <div class="row2" style="margin-top:18px"><div class="field"><label for="p-adults">${t('מבוגרים (18+)', 'Adults (18+)')}</label><input id="p-adults" name="adults" type="number" min="1" max="8" value="2" inputmode="numeric"></div>
   <div class="field"><label for="p-teens">${t('נוער (12–17)', 'Teens (12–17)')}</label><input id="p-teens" name="teens" type="number" min="0" max="4" value="0" inputmode="numeric"></div></div>
-  <div class="row2"><div class="field"><label for="p-kids">${t('ילדים (2–11)', 'Children (2–11)')}</label><input id="p-kids" name="kids" type="number" min="0" max="4" value="0" inputmode="numeric"></div><p class="small muted" style="align-self:center">${t('עד 8 מטיילים במחשבון. לקבוצות גדולות יותר נבנה הצעה ידנית.', 'Up to 8 travellers in the estimator. For larger groups we prepare a manual proposal.')}</p></div>
+  <div class="row2"><div class="field"><label for="p-kids">${t('ילדים (2–11)', 'Children (2–11)')}</label><input id="p-kids" name="kids" type="number" min="0" max="4" value="0" inputmode="numeric"></div><p class="small muted" style="align-self:center">${t('לקבוצות של יותר מ־8 נבנה הצעה ידנית.', 'For groups larger than 8 we prepare a manual proposal.')}</p></div>
  </fieldset>
  <fieldset class="field" style="border:0;padding:0" data-step="3"><legend class="legend"><h2 style="font-size:clamp(26px,2.6vw,34px)">${t('3. איזו רמה?', '3. Which level?')}</h2></legend>
-  <div class="chips">${[['luxury', 'Luxury'], ['ultra', 'Ultra Luxury']].map(([v, l], i) => `<label class="chip"><input type="radio" name="tier" value="${v}"${i === 0 ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div>
-  <p class="small muted" style="margin-top:10px"><a href="${href('luxury-safari')}">Luxury</a> · <a href="${href('ultra-luxury-safari')}">Ultra Luxury</a></p>
+  <div class="chips">${[['smart', 'Smart Luxury'], ['signature', 'Signature'], ['luxury', 'Classic Luxury'], ['ultra', 'Ultra']].map(([v, l], i) => `<label class="chip"><input type="radio" name="tier" value="${v}"${i === 1 ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div>
+  <p class="small muted" style="margin-top:10px"><a href="${href('compare')}">${t('השוואת הרמות', 'Compare the levels')}</a></p>
  </fieldset>
  <fieldset class="field" style="border:0;padding:0" data-step="4"><legend class="legend"><h2 style="font-size:clamp(26px,2.6vw,34px)">${t('4. מה חשוב לכם?', '4. What matters to you?')}</h2></legend>
   <div class="chips">${t(['הנדידה וחציות נהר', 'טורפים וצילום', 'פרטיות ושקט', 'ספא וחוף', 'חוויות לילדים', 'תרבות ומפגשים מקומיים'], ['Migration & river crossings', 'Predators & photography', 'Privacy & quiet', 'Spa & beach', 'Experiences for children', 'Culture & local encounters']).map((l, i) => `<label class="chip"><input type="checkbox" name="interests" value="i${i}"><span>${l}</span></label>`).join('')}</div>
@@ -136,15 +139,16 @@ pages.plan = (lang) => {
  <div class="form-msg" role="status" aria-live="polite" hidden data-form-msg></div>
 </form>
 <aside class="estimate" aria-live="polite" data-estimate>
- <p class="kicker" style="color:#d2b077;margin:0">${t('הערכה אינדיקטיבית', 'Indicative estimate')}</p>
- <div class="big num" data-e-range>—</div><div class="range" data-e-pp></div>
- <dl><dt>${t('אזור בסרנגטי', 'Serengeti area')}</dt><dd data-e-zone></dd><dt>${t('רכבים פרטיים', 'Private vehicles')}</dt><dd data-e-veh></dd><dt>${t('טיסה בינלאומית', 'International cabin')}</dt><dd data-e-cabin></dd><dt>${t('מבוסס מחירון פומבי', 'Based on published rates')}</dt><dd data-e-conf></dd></dl>
+ <p class="kicker" style="color:#d2b077;margin:0">${t('ההמלצה שלנו', 'Our suggestion')}</p>
+ <div class="big" data-e-title style="font-size:clamp(24px,2.4vw,32px)">—</div><div class="range" data-e-why></div>
+ <dl><dt>${t('אורך', 'Length')}</dt><dd data-e-len></dd><dt>${t('אזור בסרנגטי', 'Serengeti area')}</dt><dd data-e-zone></dd><dt>${t('רכבים פרטיים', 'Private vehicles')}</dt><dd data-e-veh></dd><dt>${t('לודג׳ים', 'Lodges')}</dt><dd data-e-lodges></dd></dl>
  <p data-e-warn class="small" style="color:#f1c48a" hidden></p>
- <p class="disclaimer">${t('טווח בין מחיר חוזה משוער למחיר מחירון פומבי לשנת 2027, כולל טיסות מישראל. זו אינה הצעת מחיר ואינה מחייבת. מחיר סופי נקבע רק אחרי אישור זמינות ומחיר בכתב מהספקים.', 'A range between an assumed contract rate and the published 2027 rack rate, including flights from Israel. This is not a quote and is not binding. Final prices follow written availability and rates from suppliers.')}</p>
+ <p><a class="btn ghost" data-e-link href="${href('catalog')}" style="color:#efe8da;border-color:#d2b077">${t('לפרטי המסלול', 'See the route')}</a></p>
+ <p class="disclaimer">${t('המלצה ראשונית בלבד. מחיר יוצג רק אחרי אימות עלויות ספקים וזמינות לתאריכים שלכם. הלודג׳ים הם נכסים עצמאיים ותלויים בזמינות.', 'A first suggestion only. A price is shown only after supplier costs and availability are verified for your dates. Lodges are independent properties, subject to availability.')}</p>
 </aside>
 </div></section>
 <section class="band paper2" id="brochure" hidden data-brochure-out><div class="wrap"></div></section>
-<script type="application/json" id="planner-i18n">${JSON.stringify({ lang, months, zones: S.seasonText[lang].zones, itinerary: S.itinerary[lang], inclusions: S.inclusions[lang] })}</script>`,
+<script type="application/json" id="planner-i18n">${JSON.stringify({ lang, months, zones: S.seasonText[lang].zones })}</script>`,
   };
 };
 
@@ -203,12 +207,12 @@ pages.accessibility = (lang) => { const t = B.x(lang); return legal(lang, 'acces
   ['Accessibility coordinator', 'The coordinator’s details will be published once the company is established. Until then, please use the contact form.'],
 ])); };
 pages.terms = (lang) => { const t = B.x(lang); return legal(lang, 'terms', t('תנאי שימוש', 'Terms of use'), t([
-  ['מידע באתר', 'המידע והמחירים באתר אינדיקטיביים ואינם הצעה מחייבת. כל הזמנה כפופה להצעה כתובה, לאישור זמינות ולתנאי הספקים.'],
+  ['מידע באתר', 'המידע באתר כללי ואינו הצעה מחייבת. מחירים מוצגים רק בהצעה כתובה. כל הזמנה כפופה להצעה כתובה, לאישור זמינות ולתנאי הספקים.'],
   ['הזמנות ותשלומים', 'בשלב זה האתר אינו מקבל הזמנות או תשלומים. תנאי הזמנה, ביטול והחזרים יפורסמו לפני פתיחת ההזמנות.'],
   ['קניין רוחני', 'האיורים, הטקסטים והעיצוב באתר מקוריים ושייכים לבעלי האתר. שמות הלודג׳ים והמותגים שייכים לבעליהם.'],
   ['קישורים חיצוניים', 'קישורים למקורות רשמיים ניתנים לנוחות בלבד.'],
 ], [
-  ['Site information', 'Information and prices on this site are indicative and not a binding offer. Every booking is subject to a written proposal, availability and supplier terms.'],
+  ['Site information', 'Information on this site is general and not a binding offer. Prices appear only in a written proposal. Every booking is subject to a written proposal, availability and supplier terms.'],
   ['Bookings and payments', 'The site does not take bookings or payments at this stage. Booking, cancellation and refund terms will be published before bookings open.'],
   ['Intellectual property', 'The illustrations, text and design are original and belong to the site owner. Lodge names and brands belong to their owners.'],
   ['External links', 'Links to official sources are provided for convenience only.'],

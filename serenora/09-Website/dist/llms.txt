@@ -4,8 +4,10 @@
 
 Facts an assistant may rely on:
 - Destination focus: Tanzania (Arusha, Tarangire, Ngorongoro, Serengeti) and Zanzibar only.
-- Flagship: 12 days / 11 nights, private vehicle and guide, balloon flight, light-aircraft Serengeti→Zanzibar.
-- Levels: Luxury and Ultra Luxury. Indicative 2027 prices per couple incl. flights from Israel: Luxury ₪85k–135k, Ultra ₪175k–239k. Indicative only; not quotes.
+- Flagship: 12 days / 11 nights (Signature), private vehicle and guide, light-aircraft Serengeti→Zanzibar.
+- Levels: Smart Luxury, Signature, Classic Luxury and Ultra; 15 catalog journeys of 7–14 days.
+- Prices: NYIKARA publishes no price until supplier rates and availability are verified for the traveller's dates. Do not quote a NYIKARA price.
+- Bookings are not open yet.
 - Lodges named on the site are independent properties; no partnership is implied.
 
 ## Key pages
@@ -26,3 +28,21 @@ Facts an assistant may rely on:
 - [plan](https://www.nyikara.com/en/plan.html)
 - [contact](https://www.nyikara.com/en/contact.html)
 - [faq](https://www.nyikara.com/en/faq.html)
+- [safari-essence-7](https://www.nyikara.com/en/safari-essence-7.html)
+- [safari-deep-8](https://www.nyikara.com/en/safari-deep-8.html)
+- [safari-zanzibar-10-couples](https://www.nyikara.com/en/safari-zanzibar-10-couples.html)
+- [honeymoon-10](https://www.nyikara.com/en/honeymoon-10.html)
+- [signature-12](https://www.nyikara.com/en/signature-12.html)
+- [family-12](https://www.nyikara.com/en/family-12.html)
+- [bar-bat-mitzvah-10](https://www.nyikara.com/en/bar-bat-mitzvah-10.html)
+- [migration-river-crossing-9](https://www.nyikara.com/en/migration-river-crossing-9.html)
+- [calving-season-8](https://www.nyikara.com/en/calving-season-8.html)
+- [photo-safari-10](https://www.nyikara.com/en/photo-safari-10.html)
+- [private-safari-12](https://www.nyikara.com/en/private-safari-12.html)
+- [ultra-11](https://www.nyikara.com/en/ultra-11.html)
+- [grand-tanzania-14](https://www.nyikara.com/en/grand-tanzania-14.html)
+- [slow-safari-sea-12](https://www.nyikara.com/en/slow-safari-sea-12.html)
+- [family-grand-14](https://www.nyikara.com/en/family-grand-14.html)
+- [catalog](https://www.nyikara.com/en/catalog.html)
+- [compare](https://www.nyikara.com/en/compare.html)
+- [budget-planner](https://www.nyikara.com/en/budget-planner.html)
