@@ -2335,5 +2335,124 @@
    "use": false,
    "why_not": "Near-duplicate angle of the selected set"
   }
- ]
+ ],
+ "home_slides": [
+  [
+   "sbs-giraffe-above",
+   {
+    "en": "Giraffes at first light · Serengeti",
+    "he": "ג׳ירפות באור ראשון · סרנגטי"
+   }
+  ],
+  [
+   "sbs-zebra-wildebeest",
+   {
+    "en": "Zebra and wildebeest on the move · Serengeti",
+    "he": "זברות וגנו בתנועה · סרנגטי"
+   }
+  ],
+  [
+   "sbs-cheetah-above",
+   {
+    "en": "A cheetah in the long grass · Serengeti",
+    "he": "צ׳יטה בעשב הגבוה · סרנגטי"
+   }
+  ],
+  [
+   "sbs-elephants",
+   {
+    "en": "Elephants below a dawn balloon · Serengeti",
+    "he": "פילים מתחת לכדור פורח עם שחר · סרנגטי"
+   }
+  ],
+  [
+   "sbs-dawn-herd",
+   {
+    "en": "The herds at sunrise · Serengeti",
+    "he": "העדרים בזריחה · סרנגטי"
+   }
+  ]
+ ],
+ "page_heroes": {
+  "journeys.html": [
+   "sbs-zebra-wildebeest",
+   ""
+  ],
+  "catalog.html": [
+   "sbs-dawn-herd",
+   ""
+  ],
+  "best-time-to-visit.html": [
+   "sbs-dawn-light",
+   ""
+  ],
+  "private-safari.html": [
+   "sbs-hippo-pool",
+   ""
+  ],
+  "family-safari.html": [
+   "sbs-zebra-above",
+   ""
+  ],
+  "luxury-safari.html": [
+   "sbs-reflection",
+   ""
+  ],
+  "safari-essence-7.html": [
+   "sbs-cheetah-above",
+   ""
+  ],
+  "safari-deep-8.html": [
+   "sbs-elephants",
+   ""
+  ],
+  "safari-zanzibar-10-couples.html": [
+   "sbs-sunrise-silhouette",
+   ""
+  ],
+  "honeymoon-10.html": [
+   "sbs-reflection",
+   ""
+  ],
+  "signature-12.html": [
+   "sbs-dawn-herd",
+   ""
+  ],
+  "family-12.html": [
+   "sbs-zebra-above",
+   ""
+  ],
+  "bar-bat-mitzvah-10.html": [
+   "sbs-lion",
+   ""
+  ],
+  "migration-river-crossing-9.html": [
+   "sbs-zebra-wildebeest",
+   ""
+  ],
+  "photo-safari-10.html": [
+   "sbs-flamingos",
+   ""
+  ],
+  "private-safari-12.html": [
+   "sbs-hippo-pool",
+   ""
+  ],
+  "ultra-11.html": [
+   "sbs-dawn-light",
+   ""
+  ],
+  "grand-tanzania-14.html": [
+   "sbs-giraffe-above",
+   "58% 50%"
+  ],
+  "slow-safari-sea-12.html": [
+   "sbs-sunrise-silhouette",
+   ""
+  ],
+  "family-grand-14.html": [
+   "sbs-cheetah-above",
+   ""
+  ]
+ }
 }

@@ -38,6 +38,9 @@ T = {
     'disc_p': {'en': 'Wildlife, the migration, the places you stay and the Indian Ocean: the parts of a journey we plan for you.',
                'he': 'חיות בר, הנדידה, המקומות שבהם תלונו והאוקיינוס ההודי: החלקים של המסע שאנחנו מתכננים עבורכם.'},
     'ill': {'en': 'Illustration', 'he': 'איור'},
+    'pause': {'en': 'Pause the slideshow', 'he': 'עצירת המצגת'},
+    'play': {'en': 'Play the slideshow', 'he': 'הפעלת המצגת'},
+    'slide': {'en': 'Photo {n} of {t}', 'he': 'תמונה {n} מתוך {t}'},
 }
 # Home "discover" tiles. A tile shows a photo only if its media id is built (approved); otherwise the site's own illustration.
 DISCOVER = [
@@ -99,6 +102,25 @@ def picture(item, lang, sizes, eager=False, cls=''):
     return (f'<picture{cls}><source type="image/avif" srcset="{srcset("avif")}" sizes="{sizes}">'
             f'<source type="image/webp" srcset="{srcset("webp")}" sizes="{sizes}">'
             f'<img src="{base}{item["id"]}-{mid}.webp" alt="{alt}" width="{mid}" height="{h}" {load}{focus}></picture>')
+
+
+def deferred(pic):
+    """A <picture> whose files load only when the slideshow asks for them."""
+    return pic.replace(' srcset="', ' data-srcset="').replace('<img src="', '<img data-src="').replace(' loading="lazy"', '')
+
+
+def slideshow(slides, lang, perms):
+    figs, dots = [], []
+    for n, (it, cap) in enumerate(slides):
+        pic = picture(it, lang, '100vw', eager=(n == 0))
+        figs.append(f'<figure class="slide{" is-on" if n == 0 else ""}" data-cap="{html.escape(cap[lang], quote=True)}">'
+                    f'{pic if n == 0 else deferred(pic)}{badge(it, lang)}</figure>')
+        lab = html.escape(T['slide'][lang].format(n=n + 1, t=len(slides)), quote=True)
+        dots.append(f'<button type="button" class="dot" aria-label="{lab}"{" aria-current=\"true\"" if n == 0 else ""}></button>')
+    ctl = (f'<div class="slide-ctl"><span class="media-credit">{credit(slides[0][0], lang, perms)}</span>'
+           f'<span class="slide-cap">{html.escape(slides[0][1][lang])}</span><span class="dots">{"".join(dots)}</span>'
+           f'<button type="button" class="slide-pause" aria-pressed="false" data-l-pause="{T["pause"][lang]}" data-l-play="{T["play"][lang]}" aria-label="{T["pause"][lang]}"></button></div>')
+    return f'<div class="scene photo slides" data-slides>{"".join(figs)}</div>{ctl}'
 
 
 def credit(item, lang, perms, kind='credit'):
@@ -191,9 +213,22 @@ def build(site, statuses, review):
             p = os.path.join(site, lang, fn)
             t = orig = open(p, encoding='utf-8').read()
             used = False
-            # 1. Heroes
+            # 1. Heroes: home slideshow, role heroes, then the page -> photo map
+            slides = [(by_id[i], cap) for i, cap in man.get('home_slides', []) if i in by_id]
+            if fn == 'index.html' and len(slides) > 1:
+                t, ok = put(t, 'hero', slideshow(slides, lang, perms), r'<div class="scene"><img src="\.\./assets/scenes/[a-z]+\.svg"[^>]*></div>')
+                used |= ok
+            ph = man.get('page_heroes', {}).get(fn)
+            if ph and ph[0] in by_id:
+                it = dict(by_id[ph[0]])
+                if ph[1]:
+                    it['focus'] = ph[1]
+                new = (f'<div class="scene photo">{picture(it, lang, "100vw", eager=True)}'
+                       f'<span class="media-credit">{credit(it, lang, perms)}</span>{badge(it, lang)}</div>')
+                t, ok = put(t, 'hero', new, r'<div class="scene"><img src="\.\./assets/scenes/[a-z]+\.svg"[^>]*></div>')
+                used |= ok
             for role, page in HERO_PAGES.items():
-                if fn == page and by_role.get(role):
+                if fn == page and by_role.get(role) and not (fn == 'index.html' and len(slides) > 1):
                     it = by_role[role][0]
                     new = (f'<div class="scene photo">{picture(it, lang, "100vw", eager=True)}'
                            f'<span class="media-credit">{credit(it, lang, perms)}</span>{badge(it, lang)}</div>')

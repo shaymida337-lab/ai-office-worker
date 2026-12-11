@@ -329,3 +329,41 @@ html.lb-open{overflow:hidden}
 .e-lodge img{width:56px;height:40px;object-fit:cover;border-radius:2px;flex:none}
 .discover figure,.draft-grid figure{margin:0}
 @media(max-width:600px){.spec{grid-template-columns:minmax(0,1fr);gap:2px 0}.spec dd{margin-bottom:12px}}
+/* ===== Visual upgrade, December 2026 ===== */
+/* Tighter vertical rhythm */
+.band{padding-block:clamp(44px,6vw,96px)}
+.hero.short{min-height:min(64svh,640px)}
+/* Cinematic home slideshow */
+.hero .scene.slides .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s var(--ease)}
+.hero .scene.slides .slide.is-on{opacity:1}
+.hero .scene.slides .slide picture,.hero .scene.slides .slide img{display:block;width:100%;height:100%}
+.hero .scene.slides .slide img{object-fit:cover;object-position:center 55%;animation:none;transform:scale(1.07);transition:transform 9s linear}
+.hero .scene.slides .slide.is-on img{transform:scale(1)}
+.hero .slide-ctl{position:absolute;z-index:3;inset-inline-start:var(--gut);bottom:14px;display:flex;align-items:center;gap:14px;font-size:12px;color:#efe6d3;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.hero .slide-ctl .media-credit{position:static;opacity:.85}
+.hero .slide-cap{opacity:.95;letter-spacing:.02em}
+.hero .dots{display:inline-flex;gap:6px}
+.hero .dot{width:22px;height:22px;padding:0;border:0;background:none;cursor:pointer;display:inline-grid;place-items:center}
+.hero .dot::before{content:"";width:18px;height:2px;background:rgba(246,239,225,.45);transition:background .3s,width .3s}
+.hero .dot[aria-current]::before{background:#d2b077;width:26px}
+.hero .slide-pause{width:28px;height:28px;border-radius:50%;border:1px solid rgba(246,239,225,.6);background:rgba(8,18,12,.25);cursor:pointer;display:inline-grid;place-items:center}
+.hero .slide-pause::before{content:"";width:8px;height:10px;border-inline:3px solid #f6efe1}
+.hero .slide-pause.is-paused::before{width:0;height:0;border-inline:0;border-block:6px solid transparent;border-inline-start:9px solid #f6efe1}
+.hero .dot:focus-visible,.hero .slide-pause:focus-visible{outline:2px solid #d2b077;outline-offset:2px}
+@media(max-width:700px){.hero .slide-cap{display:none}}
+@media(prefers-reduced-motion:reduce){.hero .scene.slides .slide,.hero .scene.slides .slide img{transition:none;transform:none}}
+/* Round WhatsApp button: icon only, label kept for screen readers */
+.wa{width:52px;height:52px;min-height:0;padding:0;gap:0;justify-content:center;border-radius:50%;box-shadow:0 6px 20px rgba(8,18,12,.28)}
+.wa svg{width:24px;height:24px}
+.wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@media(max-width:700px){.wa{width:48px;height:48px;bottom:calc(14px + env(safe-area-inset-bottom,0px));inset-inline-end:calc(14px + env(safe-area-inset-right,0px))}}
+/* Swipe galleries on phones and tablets */
+@media(max-width:860px){
+ .media-grid,.media-grid.three,.discover{display:flex;grid-template-columns:none;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(var(--gut) * -1);padding-inline:var(--gut);scroll-padding-inline:var(--gut)}
+ .media-grid::-webkit-scrollbar,.discover::-webkit-scrollbar{display:none}
+ .media-grid .tile,.media-grid .tile:first-child{flex:0 0 78%;aspect-ratio:4/3;grid-column:auto;grid-row:auto;scroll-snap-align:start}
+ .discover>a{flex:0 0 72%;scroll-snap-align:start}
+ .discover .plate{aspect-ratio:4/3}
+}
+@media(max-width:520px){.discover .plate{aspect-ratio:4/3}}
+@media(max-width:700px){.hero .slide-ctl{inset-inline-end:calc(var(--gut) + 60px);gap:10px}.hero .slide-ctl .media-credit{white-space:nowrap}}

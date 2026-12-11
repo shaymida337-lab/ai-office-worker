@@ -59,3 +59,44 @@
     if (Math.abs(dx) > 40) show(idx + (dx < 0 ? fwd : -fwd));
   });
 })();
+
+// Hero slideshow: crossfade between approved photos. Only the first photo loads with the page;
+// the others load after the page has finished loading. Pause button; no autoplay with reduced motion.
+(function () {
+  var box = document.querySelector('[data-slides]');
+  if (!box) return;
+  var slides = [].slice.call(box.querySelectorAll('.slide'));
+  var ctl = box.parentNode.querySelector('.slide-ctl');
+  if (slides.length < 2 || !ctl) return;
+  var cap = ctl.querySelector('.slide-cap'), btn = ctl.querySelector('.slide-pause');
+  var dots = [].slice.call(ctl.querySelectorAll('.dot'));
+  var i = 0, timer = null, paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function hydrate(s) {
+    [].forEach.call(s.querySelectorAll('[data-srcset]'), function (e) { e.srcset = e.getAttribute('data-srcset'); e.removeAttribute('data-srcset'); });
+    [].forEach.call(s.querySelectorAll('img[data-src]'), function (e) { e.src = e.getAttribute('data-src'); e.removeAttribute('data-src'); });
+  }
+  function show(n) {
+    var k = (n + slides.length) % slides.length, s = slides[k], img = s.querySelector('img');
+    hydrate(s);
+    var go = function () {
+      i = k;
+      slides.forEach(function (x, j) { x.classList.toggle('is-on', j === k); });
+      dots.forEach(function (d, j) { if (j === k) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      cap.textContent = s.getAttribute('data-cap');
+      hydrate(slides[(k + 1) % slides.length]);
+    };
+    if (img.complete && img.naturalWidth) go(); else { img.addEventListener('load', go, { once: true }); img.addEventListener('error', go, { once: true }); }
+  }
+  function play() { clearInterval(timer); timer = setInterval(function () { if (!document.hidden) show(i + 1); }, 7000); }
+  function setPaused(p) {
+    paused = p; btn.setAttribute('aria-pressed', p ? 'true' : 'false');
+    btn.setAttribute('aria-label', btn.getAttribute(p ? 'data-l-play' : 'data-l-pause'));
+    btn.classList.toggle('is-paused', p);
+    if (p) clearInterval(timer); else play();
+  }
+  btn.addEventListener('click', function () { setPaused(!paused); });
+  dots.forEach(function (d, j) { d.addEventListener('click', function () { show(j); if (!paused) play(); }); });
+  setPaused(paused);
+  var start = function () { hydrate(slides[1]); };
+  if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+})();
