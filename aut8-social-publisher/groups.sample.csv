@@ -1,3 +1,4 @@
-brand,name,url,language,topic,rules,mode,target_id,token_env,min_days_between,allow_links
-ברכה והצלחה שיפוצים,קבוצת בעלי דירות - דוגמה,https://www.facebook.com/groups/EXAMPLE1,he,שיפוצים,ללא פרסום מסחרי ישיר בסופ"ש,manual,,,7,0
-NYIKARA,הדף של NYIKARA (Page שבבעלותך),https://www.facebook.com/YOUR_PAGE,he,מותג,,graph,YOUR_PAGE_ID,FB_PAGE_TOKEN_NYIKARA,3,1
+brand,name,url,language,country,permission,topic,rules,mode,target_id,token_env,min_days_between,allow_links
+bracha-vehatzlacha,קבוצת בעלי דירות - דוגמה,https://www.facebook.com/groups/EXAMPLE1,he,IL,member,שיפוצים,ללא פרסום מסחרי ישיר,manual,,,7,0
+bracha-vehatzlacha,קבוצה שאני מנהל - דוגמה,https://www.facebook.com/groups/EXAMPLE2,he,IL,admin,שיפוצים,,manual,,,3,1
+NYIKARA,הדף של NYIKARA (Page שבבעלותנו),https://www.facebook.com/YOUR_PAGE,he,IL,page,מותג,,graph,YOUR_PAGE_ID,FB_PAGE_TOKEN_NYIKARA,3,1
