@@ -38,6 +38,12 @@ T = {
     'disc_p': {'en': 'Wildlife, the migration, the places you stay and the Indian Ocean: the parts of a journey we plan for you.',
                'he': 'חיות בר, הנדידה, המקומות שבהם תלונו והאוקיינוס ההודי: החלקים של המסע שאנחנו מתכננים עבורכם.'},
     'ill': {'en': 'Illustration', 'he': 'איור'},
+    'jg_h': {'en': 'The Serengeti on this journey', 'he': 'הסרנגטי במסע הזה'},
+    'jg_p': {'en': 'Every route crosses the Serengeti. Wildlife photographed from the air at dawn, supplied by Serengeti Balloon Safaris. Lodge and Zanzibar photos will appear once their usage rights are confirmed.',
+             'he': 'כל מסלול עובר בסרנגטי. חיות הבר מצולמות מהאוויר עם שחר, באדיבות Serengeti Balloon Safaris. תמונות הלודג׳ים וזנזיבר יתווספו אחרי אישור זכויות השימוש.'},
+    'tg_h': {'en': 'The Serengeti, in photos', 'he': 'הסרנגטי בתמונות'},
+    'tg_p': {'en': 'Herds, predators and the plains, photographed from the air at dawn. Photos supplied by Serengeti Balloon Safaris.',
+             'he': 'עדרים, טורפים ומישורים, מצולמים מהאוויר עם שחר. התמונות באדיבות Serengeti Balloon Safaris.'},
     'pause': {'en': 'Pause the slideshow', 'he': 'עצירת המצגת'},
     'play': {'en': 'Play the slideshow', 'he': 'הפעלת המצגת'},
     'slide': {'en': 'Photo {n} of {t}', 'he': 'תמונה {n} מתוך {t}'},
@@ -248,7 +254,7 @@ def build(site, statuses, review):
                 t, ok = put(t, key, v, pat)
                 used |= ok
             if fn == 'index.html' and home_gal and '<!--/m:balloon-plate-->' in t:
-                cells = ''.join(lb_link(g, lang, perms, 'home', picture(g, lang, '(max-width:700px) 50vw, 25vw') + badge(g, lang), 'lb tile') for g in home_gal)
+                cells = ''.join(lb_link(g, lang, perms, 'home', picture(g, lang, '(max-width:860px) 78vw, ' + ('50vw' if n == 0 else '25vw')) + badge(g, lang), 'lb tile') for n, g in enumerate(home_gal))
                 sec = (f'<section class="band paper2" aria-labelledby="balloon-gal"><div class="wrap">'
                        f'<div class="head-row"><h2 id="balloon-gal">{T["home_gal_h"][lang]}</h2><p>{T["home_gal_p"][lang]}</p></div>'
                        f'<div class="media-grid">{cells}</div></div></section>')
@@ -276,6 +282,26 @@ def build(site, statuses, review):
                     i = t.index('</section>', t.index('<section class="band">', t.index('<!--/m:hero-->'))) + len('</section>')
                     t = t[:i] + f'\n<!--m:discover-->{sec}<!--/m:discover-->' + t[i:]
                 used = True
+            # 2c. Page galleries (journeys and safari topic pages)
+            pgal = man.get('page_galleries', {}).get(fn)
+            if pgal:
+                imgs = [by_id[i] for i in pgal['set'] if i in by_id]
+                if len(imgs) >= 4:
+                    k = 'jg' if pgal['kind'] == 'journey' else 'tg'
+                    cells = ''.join(lb_link(g, lang, perms, 'serengeti', picture(g, lang, '(max-width:860px) 78vw, ' + ('50vw' if n == 0 else '25vw')) + badge(g, lang), 'lb tile') for n, g in enumerate(imgs))
+                    sec = (f'<section class="band paper2" aria-labelledby="sg-h"><div class="wrap"><div class="head-row"><h2 id="sg-h">{T[k + "_h"][lang]}</h2>'
+                           f'<p>{T[k + "_p"][lang]}</p></div><div class="media-grid">{cells}</div></div></section>')
+                    if '<!--m:page-gallery-->' in t:
+                        t, _ = put(t, 'page-gallery', sec, r'$^')
+                    else:
+                        if '<li class="day">' in t:
+                            i = t.index('</section>', t.index('<li class="day">')) + len('</section>')
+                        elif '<section class="band green">' in t:
+                            i = t.rindex('<section class="band green">')
+                        else:
+                            i = t.index('</main>')
+                        t = t[:i] + f'\n<!--m:page-gallery-->{sec}<!--/m:page-gallery-->\n' + t[i:]
+                    used = True
             # 3. Itinerary balloon days: thumbnail strip opening the gallery
             if gallery and BALLOON_DAY.search(t):
                 show = 4

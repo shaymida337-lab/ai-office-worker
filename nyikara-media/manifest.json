@@ -582,7 +582,11 @@
    "bytes": 1421414,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-buffalo-herd",
+   "role": "wildlife",
+   "alt_en": "A buffalo herd grazing below a balloon, Serengeti",
+   "alt_he": "עדר תאואים רועה מתחת לכדור פורח, סרנגטי"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Cheetah.jpg",
@@ -618,7 +622,11 @@
    "bytes": 5415163,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-cheetah-mound",
+   "role": "wildlife",
+   "alt_en": "A cheetah on a termite mound, a balloon beyond",
+   "alt_he": "צ׳יטה על תל טרמיטים, וכדור פורח מאחור"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Elephant.jpg",
@@ -690,7 +698,11 @@
    "bytes": 531959,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-hippo-sunset",
+   "role": "wildlife",
+   "alt_en": "Hippos in a pool at sunrise, a balloon overhead",
+   "alt_he": "היפופוטמים בבריכה בזריחה, כדור פורח מעל"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Lion.jpg",
@@ -702,7 +714,11 @@
    "bytes": 468665,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-lioness",
+   "role": "wildlife",
+   "alt_en": "A lioness in the long grass, balloons in the distance",
+   "alt_he": "לביאה בעשב הגבוה, כדורים פורחים מרחוק"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Wild Dog.jpg",
@@ -714,7 +730,11 @@
    "bytes": 6977366,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-wild-dogs",
+   "role": "wildlife",
+   "alt_en": "African wild dogs crossing the plains, Serengeti",
+   "alt_he": "כלבי בר אפריקאיים חוצים את המישור, סרנגטי"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Wildebeest dawn.jpg",
@@ -761,7 +781,11 @@
    "bytes": 2547533,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-ndutu-herd2",
+   "role": "wildlife",
+   "alt_en": "Wildebeest herds on the green plains of Ndutu",
+   "alt_he": "עדרי גנו במישורים הירוקים של נדוטו"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Zebra and Wildebeest.jpg",
@@ -773,7 +797,11 @@
    "bytes": 1757542,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebra-wildebeest-wide",
+   "role": "wildlife",
+   "alt_en": "Zebra and wildebeest spread across the plains",
+   "alt_he": "זברות וגנו פרושים על פני המישור"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Zebra and Wildebeest2.jpg",
@@ -801,7 +829,11 @@
    "bytes": 1084779,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebra-wildebeest3",
+   "role": "wildlife",
+   "alt_en": "Zebras and wildebeest at the foot of the hills",
+   "alt_he": "זברות וגנו למרגלות הגבעות"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Zebra.jpg",
@@ -813,7 +845,11 @@
    "bytes": 440224,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebras-grass",
+   "role": "wildlife",
+   "alt_en": "Zebras in golden grass, Serengeti",
+   "alt_he": "זברות בעשב זהוב, סרנגטי"
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Zebra2.jpg",
@@ -825,7 +861,11 @@
    "bytes": 910672,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebra-dawn-rays",
+   "role": "wildlife",
+   "alt_en": "Zebras in silhouette under shafts of dawn light",
+   "alt_he": "זברות בצללית תחת קרני אור של שחר"
   },
   {
    "file": "photos/Balloons and Animals/Balloon over Hippo Pool.jpg",
@@ -925,7 +965,11 @@
    "bytes": 10668807,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-central-scenery",
+   "role": "wildlife",
+   "alt_en": "Rolling plains and kopjes of the central Serengeti",
+   "alt_he": "מישורים וגבעות סלע במרכז הסרנגטי"
   },
   {
    "file": "photos/Balloons and Scenery/Balloon over Seronera river.jpg",
@@ -966,7 +1010,11 @@
    "bytes": 5055741,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-seronera-river",
+   "role": "wildlife",
+   "alt_en": "Balloons over the Seronera River valley",
+   "alt_he": "כדורים פורחים מעל עמק נהר הסרונרה"
   },
   {
    "file": "photos/Balloons and Scenery/Central Serengeti from on high.jpg",
@@ -978,7 +1026,11 @@
    "bytes": 373195,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-central-high",
+   "role": "wildlife",
+   "alt_en": "The central Serengeti plains from the air",
+   "alt_he": "מישורי מרכז הסרנגטי מהאוויר"
   },
   {
    "file": "photos/Balloons and Scenery/North Sereneti balloon and zebra.jpg",
@@ -990,7 +1042,11 @@
    "bytes": 496493,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-north-zebra",
+   "role": "wildlife",
+   "alt_en": "Zebras in the northern Serengeti, a balloon over the plains",
+   "alt_he": "זברות בצפון הסרנגטי, כדור פורח מעל המישור"
   },
   {
    "file": "photos/Balloons and Scenery/North Serengeti balloon.jpg",
@@ -1002,7 +1058,11 @@
    "bytes": 486920,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-north",
+   "role": "wildlife",
+   "alt_en": "Escarpments of the northern Serengeti at dawn",
+   "alt_he": "מצוקי צפון הסרנגטי עם שחר"
   },
   {
    "file": "photos/Balloons and Scenery/Serengeti Dawn 3 Balloons.jpg",
@@ -2453,6 +2513,372 @@
   "family-grand-14.html": [
    "sbs-cheetah-above",
    ""
+  ],
+  "travel-guide.html": [
+   "sbs-central-high",
+   ""
+  ],
+  "guide-health-vaccines.html": [
+   "sbs-north",
+   ""
+  ],
+  "guide-visa-entry.html": [
+   "sbs-zebras-grass",
+   ""
+  ],
+  "guide-flights-from-israel.html": [
+   "sbs-seronera-river",
+   ""
+  ],
+  "guide-safety.html": [
+   "sbs-buffalo-herd",
+   ""
+  ],
+  "faq.html": [
+   "sbs-zebra-dawn-rays",
+   ""
+  ],
+  "pricing-guide.html": [
+   "sbs-central-scenery",
+   ""
+  ],
+  "budget-planner.html": [
+   "sbs-north-zebra",
+   ""
+  ],
+  "plan.html": [
+   "sbs-ndutu-herd2",
+   ""
+  ],
+  "about.html": [
+   "sbs-wild-dogs",
+   ""
+  ],
+  "compare.html": [
+   "sbs-zebra-wildebeest3",
+   ""
+  ],
+  "contact.html": [
+   "sbs-hippo-sunset",
+   ""
+  ],
+  "honeymoon-safari.html": [
+   "sbs-sunrise-silhouette",
+   ""
+  ],
+  "ultra-luxury-safari.html": [
+   "sbs-cheetah-mound",
+   "50% 40%"
   ]
+ },
+ "page_galleries": {
+  "safari-essence-7.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "journey"
+  },
+  "safari-deep-8.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "journey"
+  },
+  "safari-zanzibar-10-couples.html": {
+   "set": [
+    "sbs-cheetah-mound",
+    "sbs-zebra-wildebeest3",
+    "sbs-ndutu-herd2",
+    "sbs-wild-dogs",
+    "sbs-north",
+    "sbs-zebra-above",
+    "sbs-hippo-sunset",
+    "sbs-buffalo-herd",
+    "sbs-central-scenery"
+   ],
+   "kind": "journey"
+  },
+  "honeymoon-10.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "journey"
+  },
+  "signature-12.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "journey"
+  },
+  "family-12.html": {
+   "set": [
+    "sbs-cheetah-mound",
+    "sbs-zebra-wildebeest3",
+    "sbs-ndutu-herd2",
+    "sbs-wild-dogs",
+    "sbs-north",
+    "sbs-zebra-above",
+    "sbs-hippo-sunset",
+    "sbs-buffalo-herd",
+    "sbs-central-scenery"
+   ],
+   "kind": "journey"
+  },
+  "bar-bat-mitzvah-10.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "journey"
+  },
+  "migration-river-crossing-9.html": {
+   "set": [
+    "sbs-ndutu-herd2",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-dawn-herd",
+    "sbs-zebra-wildebeest3",
+    "sbs-north-zebra",
+    "sbs-central-high",
+    "sbs-ndutu-herd",
+    "sbs-zebra-dawn-rays",
+    "sbs-buffalo-herd"
+   ],
+   "kind": "journey"
+  },
+  "calving-season-8.html": {
+   "set": [
+    "sbs-ndutu-herd2",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-dawn-herd",
+    "sbs-zebra-wildebeest3",
+    "sbs-north-zebra",
+    "sbs-central-high",
+    "sbs-ndutu-herd",
+    "sbs-zebra-dawn-rays",
+    "sbs-buffalo-herd"
+   ],
+   "kind": "journey"
+  },
+  "photo-safari-10.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "journey"
+  },
+  "private-safari-12.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "journey"
+  },
+  "ultra-11.html": {
+   "set": [
+    "sbs-cheetah-mound",
+    "sbs-zebra-wildebeest3",
+    "sbs-ndutu-herd2",
+    "sbs-wild-dogs",
+    "sbs-north",
+    "sbs-zebra-above",
+    "sbs-hippo-sunset",
+    "sbs-buffalo-herd",
+    "sbs-central-scenery"
+   ],
+   "kind": "journey"
+  },
+  "grand-tanzania-14.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "journey"
+  },
+  "slow-safari-sea-12.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "journey"
+  },
+  "family-grand-14.html": {
+   "set": [
+    "sbs-cheetah-mound",
+    "sbs-zebra-wildebeest3",
+    "sbs-ndutu-herd2",
+    "sbs-wild-dogs",
+    "sbs-north",
+    "sbs-zebra-above",
+    "sbs-hippo-sunset",
+    "sbs-buffalo-herd",
+    "sbs-central-scenery"
+   ],
+   "kind": "journey"
+  },
+  "great-migration.html": {
+   "set": [
+    "sbs-ndutu-herd2",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-dawn-herd",
+    "sbs-zebra-wildebeest3",
+    "sbs-north-zebra",
+    "sbs-central-high",
+    "sbs-ndutu-herd",
+    "sbs-zebra-dawn-rays",
+    "sbs-buffalo-herd"
+   ],
+   "kind": "topic"
+  },
+  "private-safari.html": {
+   "set": [
+    "sbs-elephants",
+    "sbs-wild-dogs",
+    "sbs-cheetah-mound",
+    "sbs-buffalo-herd",
+    "sbs-zebras-grass",
+    "sbs-lioness",
+    "sbs-hippo-pool",
+    "sbs-giraffe-above",
+    "sbs-ndutu-herd2"
+   ],
+   "kind": "topic"
+  },
+  "family-safari.html": {
+   "set": [
+    "sbs-cheetah-mound",
+    "sbs-zebra-wildebeest3",
+    "sbs-ndutu-herd2",
+    "sbs-wild-dogs",
+    "sbs-north",
+    "sbs-zebra-above",
+    "sbs-hippo-sunset",
+    "sbs-buffalo-herd",
+    "sbs-central-scenery"
+   ],
+   "kind": "topic"
+  },
+  "luxury-safari.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "topic"
+  },
+  "best-time-to-visit.html": {
+   "set": [
+    "sbs-ndutu-herd2",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-dawn-herd",
+    "sbs-zebra-wildebeest3",
+    "sbs-north-zebra",
+    "sbs-central-high",
+    "sbs-ndutu-herd",
+    "sbs-zebra-dawn-rays",
+    "sbs-buffalo-herd"
+   ],
+   "kind": "topic"
+  },
+  "travel-guide.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "topic"
+  },
+  "safari-zanzibar.html": {
+   "set": [
+    "sbs-lioness",
+    "sbs-central-high",
+    "sbs-zebra-wildebeest-wide",
+    "sbs-north-zebra",
+    "sbs-cheetah-above",
+    "sbs-zebra-dawn-rays",
+    "sbs-seronera-river",
+    "sbs-flamingos",
+    "sbs-lion"
+   ],
+   "kind": "topic"
+  }
  }
 }
