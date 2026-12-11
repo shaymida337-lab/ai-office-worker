@@ -17,6 +17,14 @@
    "evidence": "Gmail thread 1a25eca6ebdc0b91, msg 1a264ce2ac30aaa6 (11.12.2026, Moses Aron): pack is \"for onboarding review while we confirm permissions for public use of third-party images\". README: \"Source credits and partner reuse permissions should be confirmed before publication.\"",
    "conditions": "Do not publish until the property owner (or Wildlux with documented authority) confirms public web use in writing.",
    "source": "Wildlux_NYIKARA_Organized_Photos.zip (iCloud link, expires 10.01.2027); ZIP sha256 d21914eec85735df52691589c4e3560a6e5511f5e1a60fa143c0f4cc8c343af9"
+  },
+  "toa": {
+   "status": "pending",
+   "supplier": "TOA Hotel & Spa (Paradise Group Zanzibar)",
+   "credit": "TOA Hotel & Spa",
+   "evidence": "Gmail thread 1a240af1295f7f35, msg 1a263cd336fecb6b (11.12.2026): \"you are welcome to use the pictures shared through the Google Drive link for your marketing and promotional purposes... provided they are presented professionally and are not published or used in any negative or misleading context.\" The only link TOA sent in the thread is a Dropbox folder, not Google Drive.",
+   "conditions": "Pending: ask TOA to confirm in writing that the permission covers the Dropbox folder (draft prepared, not sent). Once confirmed: present professionally, never in a negative or misleading context.",
+   "source": "https://www.dropbox.com/scl/fo/ever6pf4hkvs93ueppqz6/h?dl=0&rlkey=gldcuscbz8g3dnii3xnlsjcum (folder \"Delux Room Pictures\", 15 JPG; folder \"Garden Room & Sea View\" is empty)"
   }
  },
  "items": [
@@ -374,7 +382,8 @@
    "alt_en": "A cheetah in the grass, seen from the balloon",
    "alt_he": "ברדלס בעשב, במבט מהכדור הפורח",
    "use": true,
-   "order": 9
+   "order": 9,
+   "home_order": 0
   },
   {
    "file": "photos/Views from Balloons/Flamingos from Balloon.JPG",
@@ -386,7 +395,12 @@
    "bytes": 1041374,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-flamingos",
+   "role": "wildlife",
+   "alt_en": "Flamingos in flight over water, seen from a balloon in the Serengeti",
+   "alt_he": "פלמינגו בתעופה מעל מים, במבט מכדור פורח בסרנגטי",
+   "home_order": 2
   },
   {
    "file": "photos/Views from Balloons/Giraffe from Above.JPG",
@@ -399,11 +413,11 @@
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
    "id": "sbs-giraffe-above",
-   "role": "gallery",
+   "role": "hero:home",
    "alt_en": "Giraffes seen from the balloon basket",
    "alt_he": "ג׳ירפות כפי שהן נראות מסל הכדור הפורח",
    "use": true,
-   "order": 7
+   "focus": "58% 50%"
   },
   {
    "file": "photos/Views from Balloons/Vieiwing Hippo from Balloon.jpg",
@@ -492,7 +506,12 @@
    "bytes": 6820219,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebra-above",
+   "role": "wildlife",
+   "alt_en": "Three zebras seen from directly above, Serengeti",
+   "alt_he": "שלוש זברות במבט מלמעלה, סרנגטי",
+   "home_order": 1
   },
   {
    "file": "photos/Views from Balloons/Zebra from above single.jpg",
@@ -504,7 +523,12 @@
    "bytes": 31198603,
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
-   "use": false
+   "use": true,
+   "id": "sbs-zebra-single",
+   "role": "wildlife",
+   "alt_en": "A single zebra and its long shadow on the plains, seen from above",
+   "alt_he": "זברה בודדת וצילה הארוך על המישור, במבט מלמעלה",
+   "home_order": 5
   },
   {
    "file": "photos/Balloons and Animals/Balloon Central Serengeti.jpg",
@@ -533,7 +557,8 @@
    "alt_en": "Balloon coming in to land with a lion resting nearby",
    "alt_he": "כדור פורח לקראת נחיתה, ואריה נח בקרבת מקום",
    "use": true,
-   "order": 4
+   "order": 4,
+   "home_order": 4
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Buffalo.jpg",
@@ -622,7 +647,8 @@
    "alt_en": "Balloon drifting above elephants in the Serengeti",
    "alt_he": "כדור פורח מעל פילים בסרנגטי",
    "use": true,
-   "order": 1
+   "order": 1,
+   "home_order": 3
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Hippo.jpg",
@@ -651,7 +677,8 @@
    "alt_en": "Balloon reflected in a hippo pool",
    "alt_he": "כדור פורח משתקף בבריכת היפופוטמים",
    "use": true,
-   "order": 6
+   "order": 6,
+   "home_order": 6
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Hippo3.JPG",
@@ -700,11 +727,12 @@
    "subject": "activity:serengeti-balloon",
    "location": "Serengeti (folder \"01.Photos Serengeti\")",
    "id": "sbs-dawn-herd",
-   "role": "hero:home",
+   "role": "gallery",
    "alt_en": "Hot-air balloon at dawn over wildebeest on the Serengeti plains",
    "alt_he": "כדור פורח בזריחה מעל עדרי גנו במישורי הסרנגטי",
    "use": true,
-   "focus": "18% 60%"
+   "order": 7,
+   "home_order": 7
   },
   {
    "file": "photos/Balloons and Animals/Balloon and Wildebeest in Ndutu.jpg",
@@ -843,7 +871,8 @@
    "alt_en": "Balloon reflected in a pond among acacias",
    "alt_he": "כדור פורח משתקף בבריכה בין עצי שיטה",
    "use": true,
-   "order": 8
+   "order": 8,
+   "home_order": 8
   },
   {
    "file": "photos/Balloons and Scenery/Balloon in Central Serengeti.JPG",
@@ -1049,8 +1078,16 @@
    "sha16": "35817f9903e188ac",
    "bytes": 41672085,
    "subject": "activity:serengeti-balloon",
-   "use": false,
-   "note": "640x352 only and ends on a logo card: below site quality. Not used."
+   "use": true,
+   "note": "640x352 only and ends on a logo card: below site quality. Not used.",
+   "id": "sbs-video-teaser",
+   "role": "video:migration",
+   "clip": [
+    0,
+    15
+   ],
+   "alt_en": "Aerial footage from a balloon over the Serengeti: herds on the plains, a river and acacia woodland",
+   "alt_he": "צילום אוויר מכדור פורח מעל הסרנגטי: עדרים במישור, נהר וחורש שיטים"
   },
   {
    "file": "00_Cover/Cover Photo.webp",
@@ -1579,7 +1616,8 @@
    "role": "lodge:lemala-mpingo-ridge",
    "alt_en": "Pool and lanterns at night, Lemala Mpingo Ridge",
    "alt_he": "הבריכה והפנסים בלילה, למאלה מפינגו רידג׳",
-   "use": true
+   "use": true,
+   "lead": true
   },
   {
    "file": "02_Accommodation/03_Ngorongoro_Lodge_Melia_Collection/Ngorongoro Lodge Meliá Collection 1.jpg",
@@ -2053,6 +2091,249 @@
    "supplier_note": "Confirm vehicle configuration and permission for any people pictured before promotional use",
    "on_site_page": null,
    "use": false
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (1).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "af908e84a8b5a7cb",
+   "width": 6996,
+   "height": 4664,
+   "bytes": 2843688,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-2",
+   "role": "lodge:toa-hotel-spa",
+   "order": 1,
+   "alt_en": "Deluxe Room with glass doors opening to the garden, TOA Hotel & Spa",
+   "alt_he": "חדר Deluxe עם דלתות זכוכית הנפתחות לגן, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (10) (1).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "b6699b6227f37598",
+   "width": 6843,
+   "height": 4562,
+   "bytes": 3647010,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of \"(1)\""
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (10).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "2221d24883b0eb07",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3202519,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-1",
+   "role": "lodge:toa-hotel-spa",
+   "order": 0,
+   "alt_en": "Deluxe Room with a four-poster bed and white canopy, TOA Hotel & Spa",
+   "alt_he": "חדר Deluxe עם מיטת אפריון וכילה לבנה, TOA Hotel & Spa",
+   "use": true,
+   "lead": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (11).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "ded8e1e02bb673bb",
+   "width": 6779,
+   "height": 4519,
+   "bytes": 2951474,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-5",
+   "role": "lodge:toa-hotel-spa",
+   "order": 4,
+   "alt_en": "Bed and writing desk, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "מיטה ושולחן כתיבה, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (2).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "111001db327f13c0",
+   "width": 6536,
+   "height": 4357,
+   "bytes": 2612428,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of the selected set"
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (3) (1).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "4005bde70f8c50b9",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3454226,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of the selected set"
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (3).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "2300ccf8253a1943",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3250942,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-3",
+   "role": "lodge:toa-hotel-spa",
+   "order": 2,
+   "alt_en": "Canopy bed beside glass doors to the garden, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "מיטת אפריון ליד דלתות זכוכית לגן, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (4).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "95f3d02880818482",
+   "width": 6322,
+   "height": 4215,
+   "bytes": 1718737,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-6",
+   "role": "lodge:toa-hotel-spa",
+   "order": 5,
+   "alt_en": "Entrance, wardrobe and mirror, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "כניסה, ארון בגדים ומראה, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (5).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "6e1da2bcedd40ac1",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 1152148,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-7",
+   "role": "lodge:toa-hotel-spa",
+   "order": 6,
+   "alt_en": "Rattan armchair and television, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "כורסת ראטן וטלוויזיה, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (6).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "c0c631e8661edc00",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3519740,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-4",
+   "role": "lodge:toa-hotel-spa",
+   "order": 3,
+   "alt_en": "Carved wooden lattice beside the bed, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "סבכת עץ מגולפת ליד המיטה, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (7).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "4b7a8bcff66ab7cf",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3459420,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of the selected set"
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (8).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "532e88aed22d9571",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3024739,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of \"(7)\""
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (9) (1).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "694a96193ae372f3",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 2758279,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of \"(10)\""
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15 (9).jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "78501a041fa0c225",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 2185104,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "id": "toa-deluxe-8",
+   "role": "lodge:toa-hotel-spa",
+   "order": 7,
+   "alt_en": "Writing desk and the canopy bed, Deluxe Room, TOA Hotel & Spa",
+   "alt_he": "שולחן כתיבה ומיטת האפריון, חדר Deluxe, TOA Hotel & Spa",
+   "use": true
+  },
+  {
+   "file": "Delux Room Pictures/Photo 17-10-2026, 10 15 15.jpg",
+   "type": "image",
+   "perm": "toa",
+   "sha16": "094c17536765929a",
+   "width": 7008,
+   "height": 4672,
+   "bytes": 3050946,
+   "subject": "lodge:toa-hotel-spa",
+   "supplier_note": "TOA folder \"Delux Room Pictures\": Deluxe Room (category from the supplier folder name)",
+   "on_site_page": "lodge-toa-hotel-spa.html",
+   "use": false,
+   "why_not": "Near-duplicate angle of the selected set"
   }
  ]
 }

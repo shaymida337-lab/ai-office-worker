@@ -313,3 +313,19 @@ html.lb-open{overflow:hidden}
 .hero:has(.scene.photo)::after{background:linear-gradient(180deg,rgba(8,18,12,.55) 0%,rgba(8,18,12,.12) 34%,rgba(8,18,12,.1) 56%,rgba(8,18,12,.62) 100%)}
 .hero:has(.scene.photo) h1,.hero:has(.scene.photo) .lede{text-shadow:0 2px 24px rgba(0,0,0,.45)}
 .lb-count{white-space:nowrap}
+/* Draft properties (lodges.html) and the home "discover" strip */
+.draft-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(20px,2.4vw,36px)}
+.draft-grid .plate{aspect-ratio:3/2}
+.spec dd ul{margin:0;padding:0}
+.spec dd li+li{margin-top:4px}
+.discover{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.discover a{display:block;color:inherit;text-decoration:none}
+.discover .plate{aspect-ratio:3/2}
+.discover h3{margin-top:12px}
+.discover a:hover h3,.discover a:focus-visible h3{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.discover{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.discover{grid-template-columns:minmax(0,1fr)}.discover .plate{aspect-ratio:16/9}}
+.e-lodge{display:flex;align-items:center;gap:10px}
+.e-lodge img{width:56px;height:40px;object-fit:cover;border-radius:2px;flex:none}
+.discover figure,.draft-grid figure{margin:0}
+@media(max-width:600px){.spec{grid-template-columns:minmax(0,1fr);gap:2px 0}.spec dd{margin-bottom:12px}}

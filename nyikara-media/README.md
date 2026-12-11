@@ -11,14 +11,14 @@ Statuses:
 - `approved`: built into the site.
 - `pending`: never built into the site.
 
-## Permission register (as of 11.12.2026)
+## Permission register (as of 12.12.2026)
 
 | Supplier | What we have | Permission | Evidence | On the site |
 |---|---|---|---|---|
-| Serengeti Balloon Safaris | 77 Serengeti photos downloaded (86 in their folder, 9 Wayo/Manyara excluded), 2 of 9 videos | **Approved, credit required** ("please just credit Serengeti Balloon Safaris") | Gmail thread `1a23b2fcecec2cfc`, message `1a260f825acf68ee`, 10.12.2026 | 17 photos + 1 video |
+| Serengeti Balloon Safaris | 77 Serengeti photos downloaded (86 in their folder, 9 Wayo/Manyara excluded), 2 of 9 videos | **Approved, credit required** ("please just credit Serengeti Balloon Safaris") | Gmail thread `1a23b2fcecec2cfc`, message `1a260f825acf68ee`, 10.12.2026 | 20 photos + 2 videos (home hero, discover strip, home gallery, balloon days, migration and calving heroes, migration-page video) |
 | Wildlux Expeditions (pack of third-party lodge and wildlife photos) | 71 photos (69 unique), no video | **Pending.** Wildlux: "while we confirm permissions for public use of third-party images" | Gmail thread `1a25eca6ebdc0b91`, message `1a264ce2ac30aaa6`, 11.12.2026 | None |
-| TOA Hotel & Spa, Zanzibar | Dropbox photo folder (not downloaded) | Approved in writing, 11.12.2026. They wrote "Google Drive link", but the only link they sent is Dropbox: confirm | Gmail thread `1a240af1295f7f35` | None. TOA is not offered on the site |
-| Amani Collection | Pixieset gallery (not downloaded) | Approved for marketing of Amani properties, 11.12.2026 | Gmail thread `1a25b148a8c1432d` | None. No Amani property is offered on the site |
+| TOA Hotel & Spa, Zanzibar | Dropbox folder downloaded: 15 Deluxe Room photos ("Garden Room & Sea View" folder is empty). 8 selected in the manifest, 7 near-duplicates kept out | **Pending confirmation.** They wrote "pictures shared through the Google Drive link", but the only link they sent is Dropbox. Confirmation request saved as a Gmail draft (not sent), 12.12.2026 | Gmail thread `1a240af1295f7f35`, message `1a263cd336fecb6b`; fact sheet message `1a25eff73d004a55` | Draft page `lodge-toa-hotel-spa.html` with illustration; photos switch on when `permissions.toa.status` becomes `approved` (set `TOA_DIR`) |
+| Amani Collection | Pixieset gallery: **not downloadable** (the site answers automated requests with a Cloudflare challenge; not bypassed). Request for a direct ZIP/Drive link saved as a Gmail draft (not sent), 12.12.2026 | **Approved** for marketing of Amani properties ("images in the gallery link shared in my previous email"), 11.12.2026 | Gmail thread `1a25b148a8c1432d`, message `1a26496fd1d4967e`; rate sheet message `1a25f175deea66bd` | 8 draft property pages (facts from the rate sheet, no prices), illustrations until the files arrive |
 
 ## Wildlux pack: what is in it and where it would go once approved
 - **Lodges on the site:**

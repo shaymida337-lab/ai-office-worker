@@ -74,6 +74,10 @@
     var L = data.lodges[tier], zone = data.zones[String(month)];
     return j.segments.map(function (s) { var x = L[s.area]; var nm = typeof x === 'string' ? x : x[s.zone || zone] || x[zone]; return { area: s.area, nights: s.nights, name: nm }; });
   }
+  // Lodge photos: only those whose usage rights are documented (assets/data/lodge-media.json is written by the media build).
+  var media = {};
+  function thumb(name) { var m = media[name]; return m ? '<img src="../assets/media/' + esc(m.src) + '" alt="' + esc(m[lang === 'he' ? 'alt_he' : 'alt_en']) + '" width="56" height="40" loading="lazy">' : ''; }
+  fetch('../assets/data/lodge-media.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (m) { media = m || {}; render(); }).catch(function () {});
   function render() {
     var v = val(); last = v;
     if (!data) return;
@@ -84,7 +88,7 @@
     box.querySelector('[data-e-len]').textContent = j.days + T(' ימים · ', ' days · ') + TN[r.tier];
     box.querySelector('[data-e-zone]').textContent = I.zones[data.zones[String(v.month)]];
     box.querySelector('[data-e-veh]').textContent = v.over ? T('הצעה ידנית', 'Manual proposal') : Math.ceil((v.a + v.t + v.k) / j.vmax);
-    box.querySelector('[data-e-lodges]').innerHTML = lodgesFor(j, r.tier, v.month).map(function (x) { return esc(AREA[x.area]) + ': <bdi>' + esc(x.name) + '</bdi>'; }).join('<br>');
+    box.querySelector('[data-e-lodges]').innerHTML = lodgesFor(j, r.tier, v.month).map(function (x) { var t = esc(AREA[x.area]) + ': <bdi>' + esc(x.name) + '</bdi>'; return thumb(x.name) ? '<span class="e-lodge">' + thumb(x.name) + '<span>' + t + '</span></span>' : t; }).join('<br>');
     box.querySelector('[data-e-link]').setAttribute('href', j.slug + '.html');
     var notes = [];
     if (j.best.indexOf(v.month) === -1) notes.push(T('החודש שבחרתם פחות מומלץ למסלול הזה. נציע התאמות.', 'Your month is less ideal for this route. We will suggest adjustments.'));
