@@ -15,7 +15,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 DB_PATH = os.environ.get("AUT8_SOCIAL_DB", os.path.join(os.path.dirname(os.path.abspath(__file__)), "social.db"))
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
-OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.1")
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "")  # empty = auto-detect first installed model
+ENGINE_DIR = os.environ.get("AUT8_ENGINE_DIR", r"C:\Users\shaym\AUT8-SEO-ENGINE")
 GRAPH_BASE = os.environ.get("FB_GRAPH_BASE", "https://graph.facebook.com/v19.0")
 SIMILARITY_BLOCK = float(os.environ.get("AUT8_SIMILARITY", "0.7"))
 
@@ -97,7 +98,17 @@ def build_prompt(b, g, variation):
             f"{link}\nAngle #{variation}: give real value first; no spam, no ALL CAPS, no fake claims, max 90 words. "
             f"Output only the post text.")
 
-def ollama_generate(prompt, timeout=120):
+def ollama_model():
+    global OLLAMA_MODEL
+    if not OLLAMA_MODEL:
+        with urllib.request.urlopen(OLLAMA_URL + "/api/tags", timeout=10) as r:
+            ms = json.loads(r.read()).get("models", [])
+        if not ms: raise RuntimeError("no Ollama models installed (ollama pull <model>)")
+        OLLAMA_MODEL = ms[0]["name"]
+    return OLLAMA_MODEL
+
+def ollama_generate(prompt, timeout=300):
+    ollama_model()
     req = urllib.request.Request(OLLAMA_URL + "/api/generate", method="POST", headers={"Content-Type": "application/json"},
                                  data=json.dumps({"model": OLLAMA_MODEL, "prompt": prompt, "stream": False}).encode())
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -189,12 +200,50 @@ class H(BaseHTTPRequestHandler):
 def serve(port=8765):
     print(f"UI: http://127.0.0.1:{port}"); ThreadingHTTPServer(("127.0.0.1", port), H).serve_forever()
 
+# ---------- real-world assist + feasibility (runs on the user's own PC / browser / account) ----------
+def to_clipboard(text):
+    if sys.platform == "win32":
+        import subprocess, tempfile
+        fd, p = tempfile.mkstemp(suffix=".txt"); os.write(fd, text.encode("utf-8")); os.close(fd)
+        subprocess.run(["powershell", "-NoProfile", "-Command", f"Get-Content -Raw -Encoding UTF8 '{p}' | Set-Clipboard"], check=True)
+        os.remove(p); return True
+    try:
+        import tkinter; r = tkinter.Tk(); r.withdraw(); r.clipboard_clear(); r.clipboard_append(text); r.update(); return True
+    except Exception: return False
+
+def assist(c, limit=None, ask=input):
+    """For each pending manual post: put text on clipboard, open the group in the user's own logged-in browser.
+    The HUMAN presses Post (Facebook offers no authorized automated route for groups). Result is recorded."""
+    import webbrowser
+    rows = c.execute("SELECT p.id,p.content,g.name,g.url FROM posts p JOIN groups g ON g.id=p.group_id WHERE p.status='pending' AND g.mode='manual' ORDER BY p.id").fetchall()
+    for r in rows[:limit]:
+        print(f"\n=== {r['name']} ===\n{r['content']}\n")
+        ok = to_clipboard(r["content"]); print("text copied to clipboard - paste with Ctrl+V" if ok else "clipboard unavailable: copy text above manually")
+        webbrowser.open(r["url"])
+        a = ask("After you pressed Post in the browser:  [y]=posted  [n]=skip  [q]=quit > ").strip().lower()
+        if a == "y": mark_posted(c, r["id"])
+        elif a == "n": skip_post(c, r["id"])
+        elif a == "q": break
+
+def probe(c):
+    """Feasibility report: what actually exists on THIS machine. Nothing is posted."""
+    res = {}
+    res["engine_dir_exists"] = os.path.isdir(ENGINE_DIR)
+    if res["engine_dir_exists"]: res["engine_dir_top"] = sorted(os.listdir(ENGINE_DIR))[:40]
+    try: res["ollama_model"] = ollama_model()
+    except Exception as e: res["ollama_error"] = str(e)
+    res["platform"] = sys.platform
+    res["graph_groups_with_token"] = [g["name"] for g in c.execute("SELECT * FROM groups WHERE mode='graph'") if os.environ.get(g["token_env"] or "")]
+    res["groups_total"] = c.execute("SELECT COUNT(*) FROM groups").fetchone()[0]
+    res["note"] = "Facebook Groups have no posting API: groups = assisted manual posting. Auto only via Graph API for Pages you administer."
+    print(json.dumps(res, ensure_ascii=False, indent=2)); return res
+
 # ---------- CLI ----------
 def main(argv=None):
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("init"); i = sp.add_parser("import"); i.add_argument("csv")
     sp.add_parser("run"); s = sp.add_parser("serve"); s.add_argument("--port", type=int, default=8765)
-    sp.add_parser("report")
+    sp.add_parser("report"); sp.add_parser("probe"); sp.add_parser("assist")
     a = ap.parse_args(argv); c = db()
     if a.cmd == "init":
         add_brand(c, "NYIKARA", "NYIKARA brand - see website for details", "", "warm, professional")
@@ -204,6 +253,8 @@ def main(argv=None):
     elif a.cmd == "run":
         for row in run_tick(c): print(*row, sep=" | ")
     elif a.cmd == "serve": serve(a.port)
+    elif a.cmd == "probe": probe(c)
+    elif a.cmd == "assist": assist(c)
     elif a.cmd == "report":
         for r in c.execute("SELECT g.name,p.status,COUNT(*) n FROM posts p JOIN groups g ON g.id=p.group_id GROUP BY 1,2"): print(tuple(r))
 if __name__ == "__main__": main()

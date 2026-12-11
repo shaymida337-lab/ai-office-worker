@@ -4,6 +4,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 state = {"graph": [], "n": 0, "fixed": None}
 class Mock(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
+    def do_GET(self):
+        self.send_response(200); self.end_headers(); self.wfile.write(json.dumps({'models':[{'name':'mock'}]}).encode())
     def do_POST(self):
         body = self.rfile.read(int(self.headers["Content-Length"])).decode()
         if self.path == "/api/generate":
