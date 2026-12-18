@@ -113,3 +113,13 @@
 @media (min-width: 960px) { .hp-tiles-sec { display: none; } .hp-tilesonly { display: none; } }
 .hp-more summary { cursor: pointer; font-size: .86rem; color: var(--accent); padding: 6px 0; list-style: none; } .hp-more summary::-webkit-details-marker { display: none; }
 .hp-more summary::after { content: ' ▾'; } .hp-more[open] summary::after { content: ' ▴'; }
+
+/* v2.2: shorter phone scroll */
+.hp-fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; } .hp-fold > summary::-webkit-details-marker { display: none; }
+.hp-fold > summary h2 { margin: 0; } .hp-fold > summary::after { content: '▾'; color: var(--accent); font-size: 1.1rem; } .hp-fold[open] > summary::after { content: '▴'; }
+.hp-fold[open] > summary { margin-bottom: 14px; }
+@media (max-width: 599px) {
+  .hp-tiles { gap: 8px; margin-bottom: 12px; } .hp-tiles li { padding: 8px 10px; column-gap: 8px; } .hp-tiles li .ic { width: 20px; height: 20px; } .hp-tiles li strong { font-size: .86rem; line-height: 1.2; } .hp-tiles li span { font-size: .74rem; line-height: 1.25; }
+  .hp-sec { padding-block: 18px; } .hp-room { padding: 14px; }
+}
+@media (max-width: 599px) { .hp-room p { font-size: .92rem; line-height: 1.45; margin: 6px 0 8px; } .hp-room .btn { padding-block: 11px; } .hp-room-head h3 { font-size: 1.15rem; } }
