@@ -15,6 +15,7 @@
     '<label>' + T('צ׳ק-אאוט', 'Check-out') + ' <input type="date" name="to" min="' + today + '" required></label>' +
     '<label>' + T('מבוגרים', 'Adults') + ' <input type="number" name="adults" min="1" max="20" value="2" required></label>' +
     '<label>' + T('ילדים', 'Children') + ' <input type="number" name="children" min="0" max="20" value="0"></label>' +
+    '<div data-ages class="ages" style="grid-column:1/-1;display:none;gap:8px"></div>' +
     '<label>' + T('שם', 'Name') + ' <input name="name" autocomplete="name" maxlength="120" required></label>' +
     '<label>Email <input type="email" name="email" autocomplete="email" maxlength="254" required></label>' +
     '<label>' + T('טלפון (לא חובה)', 'Phone (optional)') + ' <input name="phone" autocomplete="tel" maxlength="40"></label>' +
@@ -24,6 +25,19 @@
     '<button class="btn" type="submit">' + T('שלחו בקשת זמינות', 'Send availability request') + '</button>' +
     '<p role="status" aria-live="polite" data-avail-msg class="small"></p></form>';
   var form = box.querySelector('form'), msg = box.querySelector('[data-avail-msg]');
+  var agesBox = box.querySelector('[data-ages]');
+  var syncAges = function () {
+    var n = Math.min(parseInt(form.elements.children.value, 10) || 0, 6);
+    while (agesBox.children.length > n) agesBox.lastChild.remove();
+    while (agesBox.children.length < n) {
+      var l = document.createElement('label'), sel = document.createElement('select'), k = agesBox.children.length + 1;
+      l.textContent = T('גיל ילד ', 'Age of child ') + k + ' '; sel.name = 'age' + k;
+      for (var a = 0; a <= 17; a++) sel.add(new Option(a === 0 ? T('מתחת לשנה', 'Under 1') : String(a), String(a)));
+      sel.value = '6'; l.appendChild(sel); agesBox.appendChild(l);
+    }
+    agesBox.style.display = n ? 'grid' : 'none';
+  };
+  form.elements.children.addEventListener('input', syncAges);
   // On manifest-backed hotel pages, let visitors select a specific room without
   // changing the existing request API or implying inventory availability.
   var roomLinks = Array.prototype.slice.call(document.querySelectorAll('[data-room-request]'));
@@ -64,19 +78,19 @@
     var lang = he ? 'he' : (document.documentElement.lang === 'de' ? 'de' : (document.documentElement.lang === 'nl' ? 'nl' : 'en'));
     var b = form.querySelector('[type=submit]'); b.disabled = true;
     var body = { propertyId: pid, from: g('from'), to: g('to'), adults: adults, children: children, name: g('name'), email: g('email'),
-      phone: g('phone'), message: (roomSelect && roomSelect.value ? 'Preferred room: ' + roomSelect.value + '\n' : '') + g('message'), lang: lang, consent: true, website: g('website') };
+      phone: g('phone'), message: (roomSelect && roomSelect.value ? 'Preferred room: ' + roomSelect.value + '\n' : '') + (children > 0 ? 'Children ages: ' + Array.prototype.map.call(agesBox.querySelectorAll('select'), function (x) { return x.value; }).join(', ') + '\n' : '') + g('message'), lang: lang, consent: true, website: g('website') };
     if (body.message.length > 1500) { b.disabled = false; say(T('נא לקצר את ההערות.', 'Please shorten your notes.'), false); return; }
     fetch('/api/catalog/public/availability-request', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (res) {
         if (res && /^[A-Za-z0-9_-]{43}$/.test(res.statusToken || '')) { statusLink = '/' + (he ? 'he' : 'en') + '/reservation?token=' + res.statusToken; try { localStorage.setItem('nyikara_last_request', statusLink); } catch (e) {} }
-        // Team notification through the existing lead form (email hooks). Best effort: the engine record is the source of truth.
-        var qs = new URLSearchParams(); qs.set('form-name', 'nyikara-leads'); qs.set('bot-field', '');
-        qs.set('name', body.name); qs.set('email', body.email); qs.set('phone', body.phone); qs.set('consent', 'yes'); qs.set('page', document.body.dataset.page || 'availability');
-        qs.set('message', 'AVAILABILITY REQUEST ' + (res && res.requestId || '') + ' | ' + pname + ' | ' + body.from + ' to ' + body.to + ' | adults ' + adults + ', children ' + children + ' | ' + body.message);
-        return fetch('/', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: qs.toString() }).catch(function () {});
+        // Team notification: the engine stores the enquiry in the CRM queue (replaces the former Netlify form). Best effort; the availability request itself is the source of truth.
+        var lead = { name: body.name, email: body.email, phone: body.phone, consent: true, lang: lang === 'he' ? 'he' : 'en', page: 'availability',
+          message: 'AVAILABILITY REQUEST ' + (res && res.requestId || '') + ' | ' + pname + ' | ' + body.from + ' to ' + body.to + ' | adults ' + adults + ', children ' + children + ' | ' + body.message,
+          quote: { propertyId: pid, from: body.from, to: body.to, adults: adults, children: children }, website: '' };
+        return fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(lead) }).catch(function () {});
       })
-      .then(function () { form.reset(); say(T('תודה! הבקשה התקבלה. זו לא הזמנה ולא חויבתם. נחזור אליכם לאחר אישור המקום.', 'Thank you. Your request was received. It is not a booking and you were not charged. We will reply after the property confirms.'), true); })
+      .then(function () { form.reset(); syncAges(); say(T('תודה! הבקשה התקבלה. זו לא הזמנה ולא חויבתם. נחזור אליכם לאחר אישור המקום.', 'Thank you. Your request was received. It is not a booking and you were not charged. We will reply after the property confirms.'), true); })
       .catch(function () { say(T('השליחה לא הצליחה. נסו שוב בעוד רגע.', 'Sending failed. Please try again in a moment.'), false); })
       .then(function () { b.disabled = false; });
   });
