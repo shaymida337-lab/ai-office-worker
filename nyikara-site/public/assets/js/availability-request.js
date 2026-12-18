@@ -87,7 +87,7 @@
         // Team notification: the engine stores the enquiry in the CRM queue (replaces the former Netlify form). Best effort; the availability request itself is the source of truth.
         var lead = { name: body.name, email: body.email, phone: body.phone, consent: true, lang: lang === 'he' ? 'he' : 'en', page: 'availability',
           message: 'AVAILABILITY REQUEST ' + (res && res.requestId || '') + ' | ' + pname + ' | ' + body.from + ' to ' + body.to + ' | adults ' + adults + ', children ' + children + ' | ' + body.message,
-          quote: { propertyId: pid, from: body.from, to: body.to, adults: adults, children: children }, website: '' };
+          website: '' };
         return fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(lead) }).catch(function () {});
       })
       .then(function () { form.reset(); syncAges(); say(T('תודה! הבקשה התקבלה. זו לא הזמנה ולא חויבתם. נחזור אליכם לאחר אישור המקום.', 'Thank you. Your request was received. It is not a booking and you were not charged. We will reply after the property confirms.'), true); })
