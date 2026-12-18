@@ -105,3 +105,11 @@
   .hp-steps, .hp-trust { grid-template-columns: 1fr; gap: 8px; }
   body .wa { width: 44px; height: 44px; bottom: calc(78px + env(safe-area-inset-bottom, 0px)); opacity: .92; }
 }
+
+/* v2.1: hero glance card on desktop, collapsible room details on mobile */
+.hp-top-grid { display: grid; gap: 18px; } .hp-glance .hp-tiles { grid-template-columns: 1fr 1fr; margin: 0; }
+@media (min-width: 960px) { .hp-top-grid { grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr); align-items: center; gap: 40px; } .hp-top-grid .hp-glance { padding-top: 26px; } }
+@media (max-width: 959px) { .hp-glance { display: none; } }
+@media (min-width: 960px) { .hp-tiles-sec { display: none; } .hp-tilesonly { display: none; } }
+.hp-more summary { cursor: pointer; font-size: .86rem; color: var(--accent); padding: 6px 0; list-style: none; } .hp-more summary::-webkit-details-marker { display: none; }
+.hp-more summary::after { content: ' ▾'; } .hp-more[open] summary::after { content: ' ▴'; }

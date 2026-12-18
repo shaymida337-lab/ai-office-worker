@@ -27,7 +27,7 @@
   var form = box.querySelector('form'), msg = box.querySelector('[data-avail-msg]');
   var agesBox = box.querySelector('[data-ages]');
   var syncAges = function () {
-    var n = Math.min(parseInt(form.elements.children.value, 10) || 0, 6);
+    var n = Math.min(parseInt(form.elements.children.value, 10) || 0, 20);
     while (agesBox.children.length > n) agesBox.lastChild.remove();
     while (agesBox.children.length < n) {
       var l = document.createElement('label'), sel = document.createElement('select'), k = agesBox.children.length + 1;
@@ -79,6 +79,9 @@
     var b = form.querySelector('[type=submit]'); b.disabled = true;
     var body = { propertyId: pid, from: g('from'), to: g('to'), adults: adults, children: children, name: g('name'), email: g('email'),
       phone: g('phone'), message: (roomSelect && roomSelect.value ? 'Preferred room: ' + roomSelect.value + '\n' : '') + (children > 0 ? 'Children ages: ' + Array.prototype.map.call(agesBox.querySelectorAll('select'), function (x) { return x.value; }).join(', ') + '\n' : '') + g('message'), lang: lang, consent: true, website: g('website') };
+    var ageVals = children > 0 ? Array.prototype.map.call(agesBox.querySelectorAll('select'), function (x) { return parseInt(x.value, 10); }) : [];
+    if (children > 0) body.childrenAges = ageVals;
+    if (roomSelect && roomSelect.value) { body.roomCode = roomSelect.value.toLowerCase().replace(/&amp;/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'room'; body.roomLabel = roomSelect.options[roomSelect.selectedIndex].text; }
     if (body.message.length > 1500) { b.disabled = false; say(T('נא לקצר את ההערות.', 'Please shorten your notes.'), false); return; }
     fetch('/api/catalog/public/availability-request', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
@@ -87,7 +90,10 @@
         // Team notification: the engine stores the enquiry in the CRM queue (replaces the former Netlify form). Best effort; the availability request itself is the source of truth.
         var lead = { name: body.name, email: body.email, phone: body.phone, consent: true, lang: lang === 'he' ? 'he' : 'en', page: 'availability',
           message: 'AVAILABILITY REQUEST ' + (res && res.requestId || '') + ' | ' + pname + ' | ' + body.from + ' to ' + body.to + ' | adults ' + adults + ', children ' + children + ' | ' + body.message,
-          website: '' };
+          quote: { propertyId: pid, from: body.from, to: body.to, adults: adults, children: children }, website: '' };
+        if (children > 0) lead.quote.childrenAges = body.childrenAges;
+        if (body.roomCode) { lead.quote.roomCode = body.roomCode; lead.quote.roomLabel = body.roomLabel; }
+        if (res && res.requestId) lead.quote.requestId = res.requestId;
         return fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(lead) }).catch(function () {});
       })
       .then(function () { form.reset(); syncAges(); say(T('תודה! הבקשה התקבלה. זו לא הזמנה ולא חויבתם. נחזור אליכם לאחר אישור המקום.', 'Thank you. Your request was received. It is not a booking and you were not charged. We will reply after the property confirms.'), true); })

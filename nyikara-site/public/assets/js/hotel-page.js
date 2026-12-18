@@ -8,4 +8,5 @@
       box.appendChild(f); b.hidden = true;
     });
   });
+  if (window.matchMedia && window.matchMedia('(min-width: 768px)').matches) Array.prototype.forEach.call(document.querySelectorAll('details.hp-more'), function (d) { d.open = true; });
 })();

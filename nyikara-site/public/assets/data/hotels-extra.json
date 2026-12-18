@@ -62,7 +62,33 @@
    "tier": 1
   },
   "lodge-conserve-safari-camps": {
-   "tier": 2
+   "photos": [
+    {
+     "src": "/assets/media/conserve/serengeti-10-640.webp",
+     "alt": "Conserve Safari camp"
+    },
+    {
+     "src": "/assets/media/conserve/serengeti-03-640.webp",
+     "alt": "Conserve Safari camp"
+    },
+    {
+     "src": "/assets/media/conserve/serengeti-04-640.webp",
+     "alt": "Conserve Safari camp"
+    },
+    {
+     "src": "/assets/media/conserve/serengeti-05-640.webp",
+     "alt": "Conserve Safari camp"
+    },
+    {
+     "src": "/assets/media/conserve/serengeti-06-640.webp",
+     "alt": "Conserve Safari camp"
+    },
+    {
+     "src": "/assets/media/conserve/serengeti-07-640.webp",
+     "alt": "Conserve Safari camp"
+    }
+   ],
+   "tier": 0
   },
   "lodge-fruit-and-spice-wellness-resort": {
    "tier": 2
