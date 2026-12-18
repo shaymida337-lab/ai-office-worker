@@ -62,7 +62,6 @@
       if (x.rooms) ul.appendChild(el('li', '', x.rooms + ' ' + T('סוגי חדרים', 'room types')));
       b.appendChild(ul);
     }
-    if (!has) b.appendChild(el('p', 'hotel-meta', T('תמונות רשמיות בהמתנה לאישור הספק', 'Official photos pending from the hotel')));
     var meta = el('p', 'hotel-meta');
     if (h.rating) meta.appendChild(el('span', '', T('דירוג ', 'Rating ') + h.rating + ' · '));
     meta.appendChild(el('span', h.priceFromUsd ? 'hotel-price' : '', h.priceFromUsd ? T('החל מ-', 'From ') + '$' + h.priceFromUsd + T(' ללילה', ' / night') : T('מחיר לפי בקשה', 'Price on request')));
