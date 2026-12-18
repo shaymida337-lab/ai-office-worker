@@ -1,0 +1,259 @@
+{
+ "labels": {
+  "halfboard": {
+   "en": "Half board",
+   "he": "חצי פנסיון"
+  },
+  "pool": {
+   "en": "Pool",
+   "he": "בריכה"
+  },
+  "beach": {
+   "en": "Beach",
+   "he": "חוף"
+  },
+  "dining": {
+   "en": "Restaurant",
+   "he": "מסעדה"
+  },
+  "spa": {
+   "en": "Spa",
+   "he": "ספא"
+  }
+ },
+ "hotels": {
+  "lodge-ahg-dreams-bay": {
+   "amenities": [
+    "pool",
+    "beach",
+    "dining",
+    "spa"
+   ],
+   "rooms": 3,
+   "tier": 1
+  },
+  "lodge-ahg-hisia-nungwi": {
+   "amenities": [
+    "pool",
+    "dining",
+    "spa"
+   ],
+   "rooms": 4,
+   "tier": 1
+  },
+  "lodge-ahg-sun-bay-mlilile": {
+   "amenities": [
+    "pool",
+    "beach",
+    "dining",
+    "spa"
+   ],
+   "rooms": 5,
+   "tier": 1
+  },
+  "lodge-ahg-waridi-beach-resort": {
+   "amenities": [
+    "pool",
+    "beach",
+    "dining",
+    "spa"
+   ],
+   "rooms": 6,
+   "tier": 1
+  },
+  "lodge-conserve-safari-camps": {
+   "tier": 2
+  },
+  "lodge-fruit-and-spice-wellness-resort": {
+   "tier": 2
+  },
+  "lodge-gibbs-farm": {
+   "tier": 2
+  },
+  "lodge-green-hills-lodge": {
+   "tier": 2
+  },
+  "lodge-kibo-palace-hotel-arusha": {
+   "amenities": [
+    "pool",
+    "dining",
+    "spa"
+   ],
+   "rooms": 8,
+   "tier": 1
+  },
+  "lodge-mount-meru-game-lodge": {
+   "tier": 2
+  },
+  "lodge-mount-meru-hotel-arusha": {
+   "tier": 2
+  },
+  "lodge-pongwe-bay-resort": {
+   "tier": 2
+  },
+  "lodge-safirablu-luxury-resort-villas": {
+   "tier": 2
+  },
+  "lodge-sensations-eco-chic-hotel": {
+   "tier": 2
+  },
+  "lodge-toa-hotel-spa": {
+   "photos": [
+    {
+     "src": "/assets/media/toa/deluxe-room-01.jpg",
+     "alt": "TOA Hotel & Spa, Deluxe Room"
+    },
+    {
+     "src": "/assets/media/toa/deluxe-room-02.jpg",
+     "alt": "TOA Hotel & Spa, Deluxe Room"
+    },
+    {
+     "src": "/assets/media/toa/deluxe-room-03.jpg",
+     "alt": "TOA Hotel & Spa, Deluxe Room"
+    },
+    {
+     "src": "/assets/media/toa/deluxe-room-04.jpg",
+     "alt": "TOA Hotel & Spa, Deluxe Room"
+    },
+    {
+     "src": "/assets/media/toa/deluxe-room-05.jpg",
+     "alt": "TOA Hotel & Spa, Deluxe Room"
+    }
+   ],
+   "amenities": [
+    "pool",
+    "beach",
+    "dining",
+    "spa"
+   ],
+   "rooms": 0,
+   "tier": 0
+  },
+  "lodge-zanzibar-white-sand": {
+   "photos": [
+    {
+     "src": "/assets/media/white-sand/resort-123-640.webp",
+     "alt": "Beach - Resort View With Kitesurfer"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-124-640.webp",
+     "alt": "Resort View - Main Pool Surrounded by Lush Gardens"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-125-640.webp",
+     "alt": "Dining - Beach Restaurant"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-126-640.webp",
+     "alt": "Dining - Lounge Bar Experience"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-127-640.webp",
+     "alt": "Dining - Private Beach Dinner under Flower Arch"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-128-640.webp",
+     "alt": "The Senses Spa - Treatment Room Exterior"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-129-640.webp",
+     "alt": "Experiences - Hobie Cat sailing"
+    },
+    {
+     "src": "/assets/media/white-sand/resort-130-640.webp",
+     "alt": "The Senses Spa - Fitness"
+    }
+   ],
+   "amenities": [
+    "halfboard",
+    "beach"
+   ],
+   "rooms": 0,
+   "tier": 0
+  },
+  "lodge-andbeyond-kleins-camp": {
+   "tier": 3
+  },
+  "lodge-andbeyond-mnemba": {
+   "tier": 3
+  },
+  "lodge-andbeyond-crater-lodge": {
+   "tier": 3
+  },
+  "lodge-amani-farmhouse": {
+   "tier": 3
+  },
+  "lodge-amani-safari-lodge": {
+   "tier": 3
+  },
+  "lodge-arusha-coffee-lodge-room": {
+   "tier": 3
+  },
+  "lodge-baraza-zanzibar": {
+   "tier": 3
+  },
+  "lodge-chem-chem-lodge": {
+   "tier": 3
+  },
+  "lodge-amani-eserian-ngorongoro": {
+   "tier": 3
+  },
+  "lodge-four-seasons-serengeti": {
+   "tier": 3
+  },
+  "lodge-hamerkop-house": {
+   "tier": 3
+  },
+  "lodge-kendwa-blu-beach-resort": {
+   "tier": 3
+  },
+  "lodge-amani-lamai": {
+   "tier": 3
+  },
+  "lodge-lemala-ewanjan": {
+   "tier": 3
+  },
+  "lodge-lemala-mara": {
+   "tier": 3
+  },
+  "lodge-lemala-mpingo-ridge": {
+   "tier": 3
+  },
+  "lodge-lemala-ndutu": {
+   "tier": 3
+  },
+  "lodge-lemala-ngorongoro-tc": {
+   "tier": 3
+  },
+  "lodge-amani-lobo-camp": {
+   "tier": 3
+  },
+  "lodge-amani-lobo-lodge": {
+   "tier": 3
+  },
+  "lodge-serengeti-migration-camp-fb": {
+   "tier": 3
+  },
+  "lodge-serengeti-pioneer-camp-fb": {
+   "tier": 3
+  },
+  "lodge-amani-silale-camp": {
+   "tier": 3
+  },
+  "lodge-amani-silale-lodge": {
+   "tier": 3
+  },
+  "lodge-tarangire-treetops-gp": {
+   "tier": 3
+  },
+  "lodge-manor-ngorongoro-gp": {
+   "tier": 3
+  },
+  "lodge-retreat-ngorongoro": {
+   "tier": 3
+  },
+  "lodge-zuri-zanzibar": {
+   "tier": 3
+  }
+ }
+}

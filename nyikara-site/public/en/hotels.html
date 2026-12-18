@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hotels and lodges in Tanzania & Zanzibar · NYIKARA</title>
-<meta name="description" content="Browse approved hotels and lodges in Tanzania and Zanzibar. Request availability at no charge; nothing is charged before the hotel confirms.">
+<meta name="description" content="Browse hotels and lodges in Tanzania and Zanzibar. Request availability at no charge; nothing is charged before the hotel confirms.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://nyikara.com/en/hotels">
 <link rel="alternate" hreflang="en" href="https://nyikara.com/en/hotels">
@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="/assets/css/journey.css"></head>
 <body data-page="index" data-preview="1">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head on-scene" data-head>
+<header class="site-head solid" data-head>
  <div class="bar">
   <a aria-label='NYIKARA, Home' class='brand' href='/en/'><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="25.5" stroke-width=".8" opacity=".6"/><path d="M9 40h46" /><path d="M14 44.5h36" stroke-width=".8" opacity=".7"/><path d="M22 40a10 10 0 0 1 20 0" stroke-width="1.2" opacity=".8"/><path d="M36 40c0-6-1-10-4-13M32 27c-3-3-8-4-12-4M32 27c3-3 8-5 13-5" stroke-width="1.3"/><path d="M17 22.5c5-3 25-4 31-.5" stroke-width="2.4" stroke-linecap="round"/></svg><span>NYIKARA</span></a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -32,24 +32,21 @@
  </div>
 </header>
 <main id="main">
-<section class="hero explore-hero compact hotels-hero">
-<div class="scene"><img src="/assets/photos/coast-1280.webp" srcset="/assets/photos/coast-480.webp 480w, /assets/photos/coast-960.webp 960w, /assets/photos/coast-1280.webp 1280w" sizes="100vw" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></div>
-<div class="wrap"><p class="kicker">Tanzania · Zanzibar</p>
-<h1>Hotels and lodges</h1><p class="lede">All approved hotels, no search needed. Request availability at no charge. Nothing is charged before the hotel confirms.</p></div>
-</section><section class="band tight"><div class="wrap" data-hotels><form class="hotels-form" action="/en/hotels" method="get" role="search">
-<label class="wide">Hotel or destination<input name="q" type="search" maxlength="100" placeholder="e.g. Zanzibar"></label>
-<label class="wide">Region<select name="region"><option value="">All regions</option><option value="arusha">Arusha</option><option value="tarangire">Tarangire & Manyara</option><option value="ngorongoro">Ngorongoro & Karatu</option><option value="serengeti">Serengeti</option><option value="zanzibar">Zanzibar</option></select></label>
-<details class="hotels-more" data-more-filters><summary>Dates, guests and budget</summary><div class="hotels-more-grid"><label>Check-in<input name="from" type="date"></label><label>Check-out<input name="to" type="date"></label>
-<label>Guests<input name="guests" type="number" min="1" max="20" inputmode="numeric" placeholder="2"></label>
-<label>Budget per night (USD)<input name="budget" type="number" min="1" inputmode="numeric" placeholder="USD"></label>
-</div></details>
-<button class="btn" type="submit">Search</button></form>
-<p class="hotels-note" data-budget-note hidden>Dates and guests are passed to your no-charge availability request. Prices are shown only when verified; hotels without a verified price stay listed as "on request" and the budget filter applies to verified prices only.</p>
-<div data-results-top></div><p class="explore-count" data-status role="status" aria-live="polite"></p>
-<h2 class="hotels-sec" data-approved-head hidden></h2><div class="hotel-grid" data-approved></div>
-<h2 class="hotels-sec" data-more-head hidden></h2><div class="hotel-grid" data-more></div>
-<noscript><p><a href="/en/lodges">Hotels and lodges</a></p></noscript>
-<p><a href="/en/search">Search all services (safaris, experiences, transfers)</a> · <a href="/en/reservation">Track a request</a> · <a class="explore-credit" href="/en/photo-credits">Photo credits</a></p></div></section><script src="/assets/js/hotels.js" defer></script>
+<section class="hub-top"><div class="wrap" data-hotels>
+<div class="hub-title"><h1>Hotels & lodges</h1><p>No-charge availability request. Nothing is charged before the hotel confirms.</p></div>
+<form class="hotels-form hub-form" action="/en/hotels" method="get" role="search">
+<label class="f-dest">Destination<select name="region"><option value="">All destinations</option><option value="arusha">Arusha</option><option value="tarangire">Tarangire & Manyara</option><option value="ngorongoro">Ngorongoro & Karatu</option><option value="serengeti">Serengeti</option><option value="zanzibar">Zanzibar</option></select></label>
+<label class="f-q">Hotel name<input name="q" type="search" maxlength="100" placeholder="Search by name"></label>
+<label class="f-in">Check-in<input name="from" type="date"></label><label class="f-out">Check-out<input name="to" type="date"></label>
+<label class="f-g">Guests<input name="guests" type="number" min="1" max="20" inputmode="numeric" placeholder="2"></label>
+<button class="btn f-go" type="submit">Search</button></form>
+<div class="hub-bar"><p class="explore-count" data-status role="status" aria-live="polite"></p>
+<label class="hub-chk"><input type="checkbox" name="photos"> With photos only</label>
+<label class="hub-sort">Sort <select name="sort"><option value="rec">Recommended</option><option value="name">Name A–Z</option></select></label></div>
+<p class="hotels-note" data-budget-note hidden>Dates and guests are passed to the no-charge availability request.</p>
+<div class="hotel-grid" data-approved></div><div class="hotel-grid" data-more hidden></div>
+<noscript><p><a href="/en/lodges">Hotels & lodges</a></p></noscript>
+<p class="hub-links"><a href="/en/search">Search all services (safaris, experiences, transfers)</a> · <a href="/en/reservation">Track an availability request</a> · <a class="explore-credit" href="/en/photo-credits">Photo credits</a></p></div></section><script src="/assets/js/hotels.js" defer></script>
 </main>
 <footer class="site-foot">
  <div class="wrap">
