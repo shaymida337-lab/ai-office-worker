@@ -1,0 +1,297 @@
+@font-face {
+  font-family: "Heebo";
+  src: url('/assets/fonts/heebo.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url('/assets/fonts/cgi.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url('/assets/fonts/cg.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Assistant;
+  src: url('/assets/fonts/assistant.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+html[lang=he], html[lang=he] body, html[lang=he] body :lang(he) {
+  --display: Assistant, Heebo, sans-serif;
+  --text-face: Assistant, Heebo, sans-serif;
+}
+.journey .hero { min-height:100svh; color:white; isolation:isolate }
+.scroll-scene::after { content:""; display:block; height:79vh; height:79svh }
+.scroll-scene .hero { position:sticky; top:0 }
+.journey .hero .scene img { position:absolute; inset:0; animation:none; object-position:60% 48% }
+.journey .hero .scene .ocean {
+  transform:scale(var(--zoom,1));
+  filter:saturate(1.14) brightness(1.07);
+}
+.journey .hero .scene .savanna {
+  object-position:51% 42%;
+  opacity:var(--progress,0);
+  transform:scale(var(--arrival,1));
+  filter:brightness(1.13);
+}
+.journey .hero::after {
+  background:linear-gradient(180deg,#001a2060,transparent 28%,#02172080 45%,#021714b8 76%,#001913ad);
+}
+.journey .hero .wrap { padding-block:clamp(170px,32svh,420px) clamp(46px,6vh,80px); text-align:center }
+.journey .hero h1 {
+  margin:.22em auto .18em; max-width:none;
+  font-size:clamp(48px,6.2vw,110px); line-height:.99;
+  font-weight:400; letter-spacing:-.035em; text-shadow:0 2px 20px #00100c88;
+}
+.journey .hero :is(h1,.route,.lede) { transform:translateY(var(--lift,0px)) }
+.journey .hero .lede { color:white; margin:auto; text-wrap:balance; max-width:56ch; line-height:1.45 }
+.journey .hero .route {
+  display:flex; align-items:center; justify-content:center; gap:16px; margin-inline:auto;
+  font:600 12px/1.4 var(--text-face); text-transform:uppercase;
+  letter-spacing:.17em; color:white; text-shadow:0 1px 6px #001714;
+}
+.journey .route i { width:86px; height:1px; background:#ffffff73; display:flex }
+.journey .route i::before { content:""; width:calc(12% + 88% * var(--progress,0)); background:#fff0c4 }
+:lang(he) .journey .hero .route { font-size:16px; letter-spacing:.035em }
+:lang(he) .journey .hero h1 { font-weight:400; line-height:1; letter-spacing:-.025em }
+.journey .explore-search {
+  max-width:805px; margin:32px auto 0; padding:12px 14px 12px 22px;
+  border-radius:16px; background:#fffef9f5; color:#112e28; text-align:start;
+  box-shadow:0 12px 40px #00151033; color-scheme:light;
+}
+.journey .explore-search label { gap:0; font-size:14px; font-weight:600 }
+.journey .explore-search :is(input,select) {
+  min-width:0; min-height:42px; background:transparent; border:0;
+  color:#263b33; padding:0; font:400 16px var(--text-face);
+}
+.journey .explore-search label:nth-child(2) { border-inline-start:1px solid #24373038; padding-inline-start:22px }
+.journey .explore-search button {
+  background:#123b32; color:white; border:none; border-radius:10px; min-width:124px; align-self:center;
+}
+.journey .explore-featured { padding-block:clamp(60px,8vw,125px) 40px }
+.journey .explore-title { text-align:center; text-wrap:balance; margin-bottom:36px }
+.journey .explore-card { border-radius:12px }
+.journey .explore-card img { filter:brightness(1.08) saturate(1.06) }
+.journey .explore-featured .explore-card {
+  min-height:clamp(415px,41vw,620px); border:none; border-radius:8px;
+}
+.journey .explore-featured .explore-card::before {
+  background:linear-gradient(#04191036,transparent 28%,#06191126 46%,#031710ed);
+}
+.journey [data-edition]::after {
+  content:attr(data-edition); position:absolute; top:25px; inset-inline-start:26px;
+  font:400 20px Georgia,serif; letter-spacing:.09em; border-bottom:1px solid #fffc;
+  padding-bottom:7px; pointer-events:none; text-shadow:0 1px 5px #0009;
+}
+.journey .explore-featured .explore-card-body { padding:clamp(26px,2.4vw,42px) }
+.journey .explore-featured h3 { font-size:clamp(32px,3vw,50px); font-weight:400 }
+.journey .explore-featured .explore-link { display:flex; gap:18px; align-items:center; margin-top:18px }
+.journey .explore-featured .explore-link span { font-size:22px }
+.journey .explore-card:focus-within { outline:3px solid var(--accent); outline-offset:4px }
+@media (prefers-reduced-motion:no-preference) {
+  .journey .explore-card img { transition:scale 1s ease }
+  .journey .explore-card:is(:hover,:focus-within) img { scale:1.055 }
+  @supports (animation-timeline:view()) {
+    .journey .explore-featured img {
+      animation:depth linear both; animation-timeline:view();
+      animation-range:entry 0% exit 100%;
+    }
+  }
+}
+@keyframes depth {
+  from { transform:scale(1.14) translateY(-4%) }
+  to { transform:scale(1.12) translateY(4%) }
+}
+@media (max-width:700px) {
+  .site-head .bar { min-height:56px; gap:10px }
+  .site-head .brand { font-size:18px; gap:6px; letter-spacing:.24em }
+  .site-head .brand svg { width:24px; height:24px }
+  .site-head .menu-btn { min-height:38px; padding:4px 12px; font-size:14px }
+  .site-head .nav.open { top:56px }
+  .wa.no-print {
+    width:44px; height:44px; min-height:44px; padding:0; font-size:0; gap:0;
+    justify-content:center; bottom:calc(12px + env(safe-area-inset-bottom,0px));
+    inset-inline-end:12px;
+  }
+  .wa.no-print svg { width:23px; height:23px; flex:none }
+  .journey .hero .wrap { padding-block:150px calc(66px + env(safe-area-inset-bottom,0px)) }
+  .journey .hero .scene .ocean { object-position:67% center }
+  .journey .hero h1 { font-size:clamp(32px,8.9vw,58px); line-height:1.06 }
+  :lang(he) .journey .hero h1 { font-size:clamp(42px,12.8vw,76px) }
+  .journey .hero .lede { font-size:16px; line-height:1.38 }
+  .journey .hero .route { gap:10px; font-size:10px; letter-spacing:.08em }
+  .journey .route i { width:46px }
+  .journey .explore-search { margin-top:21px; padding:10px 16px 13px; gap:7px; grid-template-columns:1fr auto }
+  .journey .explore-search label:first-child { border-bottom:1px solid #14312830 }
+  .journey .explore-search label:nth-child(2) { border:none; padding:0 }
+  .journey .explore-search :is(input,select) { min-height:36px }
+  .journey .explore-search button { min-width:90px; min-height:46px; padding:8px 16px }
+}
+html[lang=he] body { font-family:var(--text-face) }
+@supports (mask-image:linear-gradient(black,transparent)) {
+  .scroll-scene .hero .scene .savanna {
+    mask-image:linear-gradient(174deg,black 35%,transparent 65%);
+    mask-size:100% 310%;
+    mask-position:50% calc(100% - 100% * var(--progress,0));
+    opacity:clamp(0,calc(4 * var(--progress,0)),1);
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .journey .hero .scene .savanna { opacity:0; transform:none }
+  .journey .hero .scene .ocean { transform:none }
+}
+@media (max-width:360px) {
+  .journey .explore-search { padding-inline:10px; grid-template-columns:minmax(0,1fr) auto }
+  .journey .explore-search button { padding-inline:10px; min-width:74px }
+  .journey .hero .route { gap:6px }
+}
+
+/* Shared travel pages */
+.trip-action {
+  display:inline-flex; align-items:center; justify-content:center; gap:18px;
+  min-height:46px; padding:9px 24px; border-radius:30px;
+  background:#163e33; color:#fff; font-weight:500; text-decoration:none;
+}
+.trip-action span { font:22px/1 system-ui }
+.trip-action:hover { background:#245849 }
+.journey .hero .trip-action {
+  margin-top:12px; background:#06261dd9; border:1px solid #ffffff91;
+}
+.journey .hero .trip-action:hover { background:#133b30 }
+.journey .hero .wrap { padding-block:clamp(140px,22svh,320px) 32px }
+.photo-name {
+  position:absolute; inset-block-start:28px; inset-inline-end:20px;
+  font:500 12px/1.4 var(--text-face); background:#102b24bd;
+  padding:4px 10px; border-radius:24px; pointer-events:none;
+}
+main:not(.journey) .hero { min-height:clamp(410px,63svh,740px); color:#fff }
+main:not(.journey) .hero .scene img { animation:none; object-position:center 45% }
+main:not(.journey) .hero::after {
+  background:linear-gradient(#041b1f77,transparent 25%,#031c1ac9 90%);
+}
+main:not(.journey) .hero .wrap { padding-block:132px 58px }
+main:not(.journey) .hero h1 {
+  max-width:22ch; font-size:clamp(44px,5.5vw,88px);
+  font-weight:400; line-height:1.06; text-wrap:balance; overflow-wrap:anywhere;
+}
+main:not(.journey) .hero :is(.kicker,.lede,.crumbs,.crumbs a) { color:#fff }
+main:not(.journey) .hero .lede { font-size:clamp(17px,1.5vw,22px); line-height:1.5 }
+.camp-credit { display:inline-block; margin-top:20px; color:white; font:14px var(--text-face) }
+.camp-showcase { text-align:center }
+.camp-showcase h2 { text-wrap:balance }
+.camp-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; margin:36px auto 24px }
+.camp-pair img { width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:14px }
+.camp-pair h3 { margin:22px 0 10px; font-weight:400; font-size:clamp(26px,3vw,39px) }
+.camp-pair p { text-wrap:balance; margin:auto; max-width:40ch; color:var(--text-2) }
+main :is(.card,.tier,.panel,.explore-card,.plate) { border-radius:14px; overflow:hidden }
+main .card .plate { border-radius:0 }
+main :is(.card,.explore-card) { box-shadow:0 6px 28px #10261d08 }
+main .plate img { object-position:center 45% }
+main .scene img[src*="/flight-"], main .plate img[src*="/flight-"] { object-position:42% 34% }
+main .scene img[src*="/pingwe-"] { object-position:66% center }
+main .scene img[src*="/conserve-camp"] { object-position:78% center }
+@media (max-width:700px) {
+  .camp-pair { grid-template-columns:1fr }
+  main:not(.journey) .hero { min-height:0 }
+  main:not(.journey) .hero .wrap { padding-block:118px 36px }
+  main:not(.journey) .hero h1 { font-size:clamp(33px,9vw,48px) }
+  main:not(.journey) .hero .actions { gap:10px; margin-top:16px }
+  main:not(.journey) .hero .btn { min-height:44px; padding:9px 16px }
+  main .plate,main .card .plate,main .plate.wide { aspect-ratio:1.55; height:auto }
+  main .explore-card:not([data-edition]) img { aspect-ratio:1.6; object-position:center 44% }
+  .journey .hero .wrap { padding-block:122px 22px }
+  .journey .hero .trip-action { padding:8px 18px; gap:12px; font-size:16px; margin-top:10px }
+  .journey .hero .explore-search { margin-top:15px }
+  .journey .hero .scene .ocean { object-position:64% center }
+  .journey .explore-featured .explore-card {
+    min-height:clamp(265px,77vw,352px); border-radius:14px;
+  }
+  .journey .explore-featured .explore-card img { object-position:center 42% }
+  .journey .explore-featured .explore-card::before { background:linear-gradient(#02100e44,transparent 18%,#02150edb 93%) }
+  .journey .explore-featured .explore-card-body { padding:19px 22px }
+  .journey .explore-featured h3 { font-size:30px }
+  .journey .explore-featured .explore-link { margin-top:6px }
+  .journey .explore-featured .explore-card p { margin-bottom:4px; line-height:1.35 }
+  .journey [data-edition]::after { top:18px; inset-inline-start:22px }
+  .photo-name { inset-block-start:18px; inset-inline-end:18px }
+  .journey .explore-title { margin-bottom:24px }
+  .journey .explore-featured { padding-block:44px 22px }
+  .camp-pair img { aspect-ratio:1.5 }
+}
+@media (max-width:360px) {
+  .journey .hero .trip-action { font-size:15px; gap:8px; padding-inline:12px }
+}
+/* bdi on the credit has its own writing direction. */
+html[dir=rtl] .photo-name { right:auto; left:18px }
+main .explore-card img[src*="/experience-"] { object-position:50% 66% }
+main .explore-featured .explore-card img[src*="/flight-"] { object-position:50% 30% }
+@media (max-width:700px) {
+  main .hero.explore-hero.compact .scene img[src*="/flight-"] { object-position:24% 22% }
+  .journey .hero .trip-action { max-width:calc(100% - 68px) }
+}
+.spec dd, .spec dt, .crumbs li { min-width:0; overflow-wrap:anywhere }
+@media (max-width:480px) {
+  .spec { grid-template-columns:minmax(0,36%) minmax(0,1fr); column-gap:12px }
+}
+#brochure { scroll-margin-top:90px }
+body[data-page="index"] main { overflow-x:clip }
+
+/* Mobile home: compact hero so the whole search form (and its button) fits the first screen above the bottom bar.
+   Uses small-viewport units (browser bars shown) and safe-area insets. Desktop untouched. Very short screens just scroll. */
+@media (max-width:700px) {
+  .journey .hero { min-height:calc(100vh - 64px - env(safe-area-inset-bottom,0px)); min-height:calc(100svh - 64px - env(safe-area-inset-bottom,0px)); align-items:start }
+  .journey .hero .wrap { padding-block:76px 12px }
+  .journey .hero .route { margin-bottom:0 }
+  .journey .hero h1 { margin:.1em auto .1em; font-size:clamp(30px,8.4vw,40px); line-height:1.05 }
+  :lang(he) .journey .hero h1 { font-size:clamp(34px,9.6vw,46px) }
+  .journey .hero h1 br { display:none }
+  .journey .hero .lede { font-size:14px; line-height:1.3; margin-bottom:0 }
+  .journey .hero .explore-search {
+    margin-top:12px; padding:8px 12px 10px; gap:4px 10px; border-radius:14px;
+    grid-template-columns:repeat(6,minmax(0,1fr)); align-items:end;
+  }
+  .journey .hero .explore-search label { font-size:11.5px; line-height:1.2; font-weight:600; grid-column:span 3; min-width:0; border:0; padding:0 }
+  .journey .hero .explore-search label:first-child { grid-column:span 3; border:0 }
+  .journey .hero .explore-search label:nth-child(2) { padding:0; border:0 }
+  .journey .hero .explore-search .trip-fields { display:contents }
+  .journey .hero .explore-search .trip-fields label { grid-column:span 3 }
+  .journey .hero .explore-search .trip-fields label[data-for=guests], .journey .hero .explore-search .trip-fields label[data-for=rooms] { grid-column:span 2 }
+  .journey .hero .explore-search :is(input,select) { min-height:34px; font-size:16px; border-bottom:1px solid #24373030; border-radius:0 }
+  .journey .hero .explore-search button {
+    grid-column:span 2; min-height:44px; min-width:0; padding:6px 10px; font-weight:700; font-size:17px;
+    background:#d2b077; color:#10261f; box-shadow:0 4px 14px #0003;
+  }
+  .journey .hero .trip-action { margin-top:8px; padding:6px 16px; font-size:15px; min-height:40px }
+}
+@media (max-width:700px) and (max-height:600px) { .journey .hero { min-height:0 } .journey .hero .wrap { padding-block:68px 18px } }
+@media (max-width:700px) and (orientation:landscape) { .journey .hero { min-height:0 } }
+
+/* Desktop/tablet home hero: nav, full headline, search form and both buttons fit one screen at any window height
+   (1366x768 laptops included). Heights come from svh units; the 108px minimum top padding keeps the headline clear of the
+   fixed header even while crossing.js lifts the text (-18px). Search button spans the whole form. Mobile rules above are untouched. */
+@media (min-width:701px) {
+  .journey .hero { min-height:100vh; min-height:100svh; display:flex; align-items:center }
+  .journey .hero .wrap { width:100%; padding-block:clamp(108px,15svh,210px) clamp(20px,4svh,56px) }
+  .journey .hero h1 { font-size:clamp(40px,min(6.2vw,9.2svh),110px); margin:.16em auto .12em }
+  .journey .hero .lede { font-size:clamp(16px,2.4svh,21px); line-height:1.4 }
+  .journey .hero .explore-search {
+    margin-top:clamp(14px,3svh,32px); padding:12px 22px 14px; gap:8px 0; grid-template-columns:2fr 1fr; align-items:end;
+  }
+  .journey .hero .explore-search label:nth-child(2) { padding-inline-start:22px }
+  .journey .hero .explore-search label:first-child { padding-inline-end:22px }
+  .journey .hero .explore-search :is(input,select) { min-height:36px }
+  .journey .hero .explore-search .trip-fields { grid-column:1/-1; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 }
+  .journey .hero .explore-search .trip-fields label { padding-inline:0 14px; min-width:0 }
+  .journey .hero .explore-search .trip-fields label + label { border-inline-start:1px solid #24373022; padding-inline-start:16px }
+  .journey .hero .explore-search button { grid-column:1/-1; width:100%; min-height:46px; margin-top:6px }
+  .journey .hero .trip-action { margin-top:clamp(8px,1.6svh,16px); min-height:42px; padding-block:6px }
+}

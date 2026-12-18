@@ -1,0 +1,1953 @@
+[
+ {
+  "id": "stone-town",
+  "kind": "experience",
+  "image": "experience",
+  "title": {
+   "he": "סטון טאון",
+   "en": "Stone Town"
+  },
+  "description": {
+   "he": "סמטאות, דלתות מגולפות והעיר העתיקה של זנזיבר.",
+   "en": "Lanes, carved doors and Zanzibar’s historic old town."
+  },
+  "paths": null,
+  "body": {
+   "he": "סטון טאון היא ליבה ההיסטורי של העיר זנזיבר. כדאי לפנות זמן להליכה בסמטאות ולהמשיך אל קו המים ואל גני פורודהאני.",
+   "en": "Stone Town is the historic core of Zanzibar City. Allow time to explore its lanes before continuing to the waterfront and Forodhani Gardens."
+  },
+  "alt": {
+   "he": "סמטה בסטון טאון, זנזיבר",
+   "en": "A lane in Stone Town, Zanzibar"
+  },
+  "places": [
+   "Stone Town",
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "forodhani",
+  "kind": "experience",
+  "image": "food",
+  "title": {
+   "he": "שוק האוכל בפורודהאני",
+   "en": "Forodhani food market"
+  },
+  "description": {
+   "he": "דוכני אוכל על קו המים של סטון טאון.",
+   "en": "Street-food stalls on the Stone Town waterfront."
+  },
+  "paths": null,
+  "body": {
+   "he": "גני פורודהאני פונים לנמל סטון טאון. בשעות הערב דוכני האוכל הם חלק מחיי המקום. כדאי לברר מראש על מרכיבים אם יש אלרגיות או מגבלות תזונתיות.",
+   "en": "Forodhani Gardens overlook Stone Town harbour. Food stalls are part of the evening scene. Ask about ingredients in advance if you have allergies or dietary restrictions."
+  },
+  "alt": {
+   "he": "אוכל בשוק הלילה של זנזיבר",
+   "en": "Food at the Zanzibar night market"
+  },
+  "places": [
+   "Stone Town"
+  ]
+ },
+ {
+  "id": "spice-farms",
+  "kind": "experience",
+  "image": "spice",
+  "title": {
+   "he": "חוות תבלינים בזנזיבר",
+   "en": "Zanzibar spice farms"
+  },
+  "description": {
+   "he": "היכרות עם גידול תבלינים ופירות טרופיים באי.",
+   "en": "An introduction to spices and tropical fruit grown on the island."
+  },
+  "paths": null,
+  "body": {
+   "he": "ביקור בחוות תבלינים מאפשר לראות כיצד מגדלים צמחים המשמשים במטבח המקומי. פירוט הסיור, שפת ההדרכה וההתאמה למשפחות משתנים לפי החווה.",
+   "en": "A farm visit offers a closer look at plants used in the local kitchen. The itinerary, guiding language and suitability for families depend on the farm."
+  },
+  "alt": {
+   "he": "חוות תבלינים בזנזיבר",
+   "en": "A spice farm in Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "ngorongoro",
+  "kind": "experience",
+  "image": "crater",
+  "title": {
+   "he": "מכתש נגורונגורו",
+   "en": "Ngorongoro Crater"
+  },
+  "description": {
+   "he": "נוף געשי ותצפיות חיות בר בצפון טנזניה.",
+   "en": "Volcanic landscapes and wildlife viewing in northern Tanzania."
+  },
+  "paths": null,
+  "body": {
+   "he": "המכתש הוא חלק מאזור השימור נגורונגורו. אפשר לשלב ביקור כחלק ממסלול ספארי בצפון טנזניה. תצפיות בחיות בר משתנות לפי התנאים ביום הביקור.",
+   "en": "The crater is part of the Ngorongoro Conservation Area. It can be explored on a northern Tanzania safari. Wildlife sightings vary with conditions on the day."
+  },
+  "alt": {
+   "he": "נוף פנורמי של מכתש נגורונגורו",
+   "en": "A panorama of Ngorongoro Crater"
+  },
+  "places": [
+   "Ngorongoro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "getting-around",
+  "kind": "transfer",
+  "image": "transfer",
+  "title": {
+   "he": "תחבורה בטנזניה ובזנזיבר",
+   "en": "Getting around Tanzania and Zanzibar"
+  },
+  "description": {
+   "he": "שדות תעופה, נסיעות יבשתיות ומעברים בין יעדים.",
+   "en": "Airports, road journeys and transfers between destinations."
+  },
+  "paths": null,
+  "body": {
+   "he": "תכננו את המעברים לפי נקודת הנחיתה, אזורי הלינה והזמן בכל יעד. בטיול המשלב ספארי וחוף, כדאי לבדוק מראש את התיאום בין זמני הטיסות לנסיעות היבשתיות.",
+   "en": "Plan connections around your arrival airport, where you stay and the time available at each destination. For a safari and beach itinerary, check how flight times fit with road transfers."
+  },
+  "alt": {
+   "he": "רכב ספארי במכתש נגורונגורו",
+   "en": "Safari vehicle in Ngorongoro Crater"
+  },
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "travel-guide",
+  "kind": "guide",
+  "image": "guide",
+  "title": {
+   "he": "מדריך מעשי",
+   "en": "Practical guide"
+  },
+  "description": {
+   "he": "ויזה, ביטוח כניסה חובה, בריאות, חיסונים, כסף, תקשורת וציוד לספארי בטנזניה, עם קישורים למקורות רשמיים.",
+   "en": "Visa, mandatory entry insurance, health and vaccines, money, connectivity and packing for a Tanzania safari, with links to official sources."
+  },
+  "paths": {
+   "he": "/he/travel-guide",
+   "en": "/en/travel-guide"
+  },
+  "body": null,
+  "alt": {
+   "he": "מראה של סטון טאון בזנזיבר",
+   "en": "A view of Stone Town in Zanzibar"
+  },
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "safari-zanzibar",
+  "kind": "journey",
+  "image": "coast",
+  "title": {
+   "he": "ספארי וזנזיבר",
+   "en": "Safari & Zanzibar"
+  },
+  "description": {
+   "he": "איך משלבים ספארי בטנזניה עם חופשה בזנזיבר: טיסה ישירה מהסרנגטי, כמה לילות לתכנן, איפה לישון, ומה לעשות באי.",
+   "en": "How to pair a Tanzania safari with Zanzibar: a direct flight from the Serengeti, how many nights to plan, where to stay and what to do on the island."
+  },
+  "paths": {
+   "he": "/he/safari-zanzibar",
+   "en": "/en/safari-zanzibar"
+  },
+  "body": null,
+  "alt": {
+   "he": "חוף נונגווי והאוקיינוס ההודי בזנזיבר",
+   "en": "Nungwi beach and the Indian Ocean in Zanzibar"
+  },
+  "places": [
+   "Serengeti",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "great-migration",
+  "kind": "journey",
+  "image": "wildlife",
+  "title": {
+   "he": "הנדידה הגדולה",
+   "en": "The Great Migration"
+  },
+  "description": {
+   "he": "איפה נמצאים עדרי הגנו בכל חודש, מתי חוצים את נהר המארה, ומתי עונת ההמלטה. מדריך מעשי לתכנון ספארי בזמן הנדידה הגדולה.",
+   "en": "Where the wildebeest herds are each month, when they cross the Mara River and when they calve. A practical guide to planning a Great Migration safari."
+  },
+  "paths": {
+   "he": "/he/great-migration",
+   "en": "/en/great-migration"
+  },
+  "body": null,
+  "alt": {
+   "he": "אריה בפארק הלאומי סרנגטי",
+   "en": "A lion in Serengeti National Park"
+  },
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "family-safari",
+  "kind": "journey",
+  "image": "transfer",
+  "title": {
+   "he": "ספארי משפחתי",
+   "en": "Family safari"
+  },
+  "description": {
+   "he": "ספארי פרטי למשפחות בטנזניה: קצב מותאם לילדים, חדרים משפחתיים, גילאים מתאימים, ומסע לחגיגת בר או בת מצווה.",
+   "en": "A private family safari in Tanzania: a child-friendly pace, family suites, age guidance, and a journey to celebrate a bar or bat mitzvah."
+  },
+  "paths": {
+   "he": "/he/family-safari",
+   "en": "/en/family-safari"
+  },
+  "body": null,
+  "alt": {
+   "he": "רכב ספארי במכתש נגורונגורו",
+   "en": "Safari vehicle in Ngorongoro Crater"
+  },
+  "places": [
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "honeymoon-safari",
+  "kind": "journey",
+  "image": "couples",
+  "title": {
+   "he": "ירח דבש",
+   "en": "Honeymoon"
+  },
+  "description": {
+   "he": "ירח דבש של ספארי פרטי וזנזיבר: כדור פורח בזריחה, ארוחות פרטיות בבוש, לודג׳ים אינטימיים וחוף לבן בסוף.",
+   "en": "A honeymoon of private safari and Zanzibar: a sunrise balloon, private bush dinners, intimate lodges and a white beach to finish."
+  },
+  "paths": {
+   "he": "/he/honeymoon-safari",
+   "en": "/en/honeymoon-safari"
+  },
+  "body": null,
+  "alt": {
+   "he": "חוף קנדווה בזנזיבר",
+   "en": "Kendwa Beach in Zanzibar"
+  },
+  "places": [
+   "Serengeti",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "private-safari",
+  "kind": "journey",
+  "image": "wildlife",
+  "title": {
+   "he": "ספארי פרטי",
+   "en": "Private safari"
+  },
+  "description": {
+   "he": "מה ההבדל בין ספארי פרטי לטיול מאורגן, למי זה מתאים, ואיך בונים ספארי פרטי לקבוצה קטנה של חברים או משפחה מורחבת.",
+   "en": "How a private safari differs from a group tour, who it suits, and how we build one for a small group of friends or extended family."
+  },
+  "paths": {
+   "he": "/he/private-safari",
+   "en": "/en/private-safari"
+  },
+  "body": null,
+  "alt": {
+   "he": "אריה בפארק הלאומי סרנגטי",
+   "en": "A lion in Serengeti National Park"
+  },
+  "places": [
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-andbeyond-crater-lodge",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "&Beyond Ngorongoro Crater Lodge",
+   "en": "&Beyond Ngorongoro Crater Lodge"
+  },
+  "description": {
+   "he": "Ngorongoro Crater rim",
+   "en": "Ngorongoro Crater rim"
+  },
+  "paths": {
+   "he": "/he/lodge-andbeyond-crater-lodge",
+   "en": "/en/lodge-andbeyond-crater-lodge"
+  },
+  "body": null,
+  "places": [
+   "Ngorongoro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-andbeyond-kleins-camp",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "&Beyond Klein's Camp",
+   "en": "&Beyond Klein's Camp"
+  },
+  "description": {
+   "he": "North-east Serengeti (private concession)",
+   "en": "North-east Serengeti (private concession)"
+  },
+  "paths": {
+   "he": "/he/lodge-andbeyond-kleins-camp",
+   "en": "/en/lodge-andbeyond-kleins-camp"
+  },
+  "body": null,
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-andbeyond-mnemba",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "&Beyond Mnemba Island",
+   "en": "&Beyond Mnemba Island"
+  },
+  "description": {
+   "he": "Mnemba private island",
+   "en": "Mnemba private island"
+  },
+  "paths": {
+   "he": "/he/lodge-andbeyond-mnemba",
+   "en": "/en/lodge-andbeyond-mnemba"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-arusha-coffee-lodge-room",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Arusha Coffee Lodge",
+   "en": "Arusha Coffee Lodge"
+  },
+  "description": {
+   "he": "Arusha",
+   "en": "Arusha"
+  },
+  "paths": {
+   "he": "/he/lodge-arusha-coffee-lodge-room",
+   "en": "/en/lodge-arusha-coffee-lodge-room"
+  },
+  "body": null,
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-arusha-coffee-lodge-suite",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Arusha Coffee Lodge",
+   "en": "Arusha Coffee Lodge"
+  },
+  "description": {
+   "he": "Arusha",
+   "en": "Arusha"
+  },
+  "paths": {
+   "he": "/he/lodge-arusha-coffee-lodge-suite",
+   "en": "/en/lodge-arusha-coffee-lodge-suite"
+  },
+  "body": null,
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-baraza-zanzibar",
+  "kind": "stay",
+  "image": "stay",
+  "title": {
+   "he": "Baraza Resort & Spa",
+   "en": "Baraza Resort & Spa"
+  },
+  "description": {
+   "he": "Bwejuu, Zanzibar",
+   "en": "Bwejuu, Zanzibar"
+  },
+  "paths": {
+   "he": "/he/lodge-baraza-zanzibar",
+   "en": "/en/lodge-baraza-zanzibar"
+  },
+  "body": null,
+  "alt": {
+   "he": "שטח הריזורט ברזה בזנזיבר",
+   "en": "The grounds of Baraza Resort in Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-chem-chem-lodge",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Chem Chem Lodge",
+   "en": "Chem Chem Lodge"
+  },
+  "description": {
+   "he": "Tarangire–Manyara corridor (private concession)",
+   "en": "Tarangire–Manyara corridor (private concession)"
+  },
+  "paths": {
+   "he": "/he/lodge-chem-chem-lodge",
+   "en": "/en/lodge-chem-chem-lodge"
+  },
+  "body": null,
+  "places": [
+   "Tarangire",
+   "Lake Manyara"
+  ]
+ },
+ {
+  "id": "lodge-four-seasons-serengeti",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Four Seasons Safari Lodge Serengeti",
+   "en": "Four Seasons Safari Lodge Serengeti"
+  },
+  "description": {
+   "he": "Central Serengeti",
+   "en": "Central Serengeti"
+  },
+  "paths": {
+   "he": "/he/lodge-four-seasons-serengeti",
+   "en": "/en/lodge-four-seasons-serengeti"
+  },
+  "body": null,
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-hamerkop-house",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Hamerkop House by Lemala",
+   "en": "Hamerkop House by Lemala"
+  },
+  "description": {
+   "he": "Usa River, Arusha",
+   "en": "Usa River, Arusha"
+  },
+  "paths": {
+   "he": "/he/lodge-hamerkop-house",
+   "en": "/en/lodge-hamerkop-house"
+  },
+  "body": null,
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-lemala-ewanjan",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Lemala Ewanjan Tented Camp",
+   "en": "Lemala Ewanjan Tented Camp"
+  },
+  "description": {
+   "he": "Seronera",
+   "en": "Seronera"
+  },
+  "paths": {
+   "he": "/he/lodge-lemala-ewanjan",
+   "en": "/en/lodge-lemala-ewanjan"
+  },
+  "body": null,
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-lemala-mara",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Lemala Mara Tented Camp",
+   "en": "Lemala Mara Tented Camp"
+  },
+  "description": {
+   "he": "Kogatende",
+   "en": "Kogatende"
+  },
+  "paths": {
+   "he": "/he/lodge-lemala-mara",
+   "en": "/en/lodge-lemala-mara"
+  },
+  "body": null,
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-lemala-mpingo-ridge",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Lemala Mpingo Ridge",
+   "en": "Lemala Mpingo Ridge"
+  },
+  "description": {
+   "he": "Tarangire",
+   "en": "Tarangire"
+  },
+  "paths": {
+   "he": "/he/lodge-lemala-mpingo-ridge",
+   "en": "/en/lodge-lemala-mpingo-ridge"
+  },
+  "body": null,
+  "places": [
+   "Tarangire"
+  ]
+ },
+ {
+  "id": "lodge-lemala-ndutu",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Lemala Ndutu Tented Camp",
+   "en": "Lemala Ndutu Tented Camp"
+  },
+  "description": {
+   "he": "Ndutu (inside NCA)",
+   "en": "Ndutu (inside NCA)"
+  },
+  "paths": {
+   "he": "/he/lodge-lemala-ndutu",
+   "en": "/en/lodge-lemala-ndutu"
+  },
+  "body": null,
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-lemala-ngorongoro-tc",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Lemala Ngorongoro Tented Camp",
+   "en": "Lemala Ngorongoro Tented Camp"
+  },
+  "description": {
+   "he": "Ngorongoro (inside NCA)",
+   "en": "Ngorongoro (inside NCA)"
+  },
+  "paths": {
+   "he": "/he/lodge-lemala-ngorongoro-tc",
+   "en": "/en/lodge-lemala-ngorongoro-tc"
+  },
+  "body": null,
+  "places": [
+   "Ngorongoro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-manor-ngorongoro-gp",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "The Manor at Ngorongoro",
+   "en": "The Manor at Ngorongoro"
+  },
+  "description": {
+   "he": "Ngorongoro highlands (Karatu)",
+   "en": "Ngorongoro highlands (Karatu)"
+  },
+  "paths": {
+   "he": "/he/lodge-manor-ngorongoro-gp",
+   "en": "/en/lodge-manor-ngorongoro-gp"
+  },
+  "body": null,
+  "places": [
+   "Ngorongoro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-retreat-ngorongoro",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "The Retreat at Ngorongoro",
+   "en": "The Retreat at Ngorongoro"
+  },
+  "description": {
+   "he": "Karatu (outside NCA)",
+   "en": "Karatu (outside NCA)"
+  },
+  "paths": {
+   "he": "/he/lodge-retreat-ngorongoro",
+   "en": "/en/lodge-retreat-ngorongoro"
+  },
+  "body": null,
+  "places": [
+   "Ngorongoro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-serengeti-migration-camp-fb",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Serengeti Migration Camp",
+   "en": "Serengeti Migration Camp"
+  },
+  "description": {
+   "he": "Northern Serengeti (Lobo)",
+   "en": "Northern Serengeti (Lobo)"
+  },
+  "paths": {
+   "he": "/he/lodge-serengeti-migration-camp-fb",
+   "en": "/en/lodge-serengeti-migration-camp-fb"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-serengeti-pioneer-camp-fb",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Serengeti Pioneer Camp",
+   "en": "Serengeti Pioneer Camp"
+  },
+  "description": {
+   "he": "Southern/Central Serengeti (Moru)",
+   "en": "Southern/Central Serengeti (Moru)"
+  },
+  "paths": {
+   "he": "/he/lodge-serengeti-pioneer-camp-fb",
+   "en": "/en/lodge-serengeti-pioneer-camp-fb"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-tarangire-treetops-gp",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Tarangire Treetops",
+   "en": "Tarangire Treetops"
+  },
+  "description": {
+   "he": "Tarangire",
+   "en": "Tarangire"
+  },
+  "paths": {
+   "he": "/he/lodge-tarangire-treetops-gp",
+   "en": "/en/lodge-tarangire-treetops-gp"
+  },
+  "body": null,
+  "places": [
+   "Tarangire",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-zuri-zanzibar",
+  "kind": "stay",
+  "image": null,
+  "title": {
+   "he": "Zuri Zanzibar",
+   "en": "Zuri Zanzibar"
+  },
+  "description": {
+   "he": "Kendwa, Zanzibar",
+   "en": "Kendwa, Zanzibar"
+  },
+  "paths": {
+   "he": "/he/lodge-zuri-zanzibar",
+   "en": "/en/lodge-zuri-zanzibar"
+  },
+  "body": null,
+  "places": [
+   "Kendwa",
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "safari-essence-7",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "מהות הספארי – 7 ימים",
+   "en": "Safari Essence – 7 days"
+  },
+  "description": {
+   "he": "הקלאסיקה של הצפון בשבוע אחד, בלי לוותר על המכתש והסרנגטי. 7 ימים, 6 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "The northern classics in one week, without skipping the crater or the Serengeti. 7 days, 6 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/safari-essence-7",
+   "en": "/en/safari-essence-7"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Kilimanjaro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "safari-deep-8",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ספארי לעומק – 8 ימים",
+   "en": "Deep Safari – 8 days"
+  },
+  "description": {
+   "he": "שלושה לילות בסרנגטי – הזמן שבו הספארי באמת נפתח. 8 ימים, 7 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Three Serengeti nights – the point where a safari really opens up. 8 days, 7 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/safari-deep-8",
+   "en": "/en/safari-deep-8"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Ngorongoro",
+   "Tarangire",
+   "Kilimanjaro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "safari-zanzibar-10-couples",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ספארי וזנזיבר לזוגות – 10 ימים",
+   "en": "Safari & Zanzibar for Couples – 10 days"
+  },
+  "description": {
+   "he": "שישה לילות ספארי ושלושה של חוף – האיזון שרוב הזוגות מחפשים. 10 ימים, 9 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Six safari nights and three on the beach – the balance most couples want. 10 days, 9 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/safari-zanzibar-10-couples",
+   "en": "/en/safari-zanzibar-10-couples"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "honeymoon-10",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ירח דבש: ספארי וים – 10 ימים",
+   "en": "Honeymoon: Safari & Sea – 10 days"
+  },
+  "description": {
+   "he": "פחות נסיעות, יותר רגעים: ארוחת בוש פרטית וארבעה לילות על החוף. 10 ימים, 9 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Fewer transfers, more moments: a private bush dinner and four nights by the sea. 10 days, 9 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/honeymoon-10",
+   "en": "/en/honeymoon-10"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "signature-12",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "Signature – טנזניה וזנזיבר, 12 ימים",
+   "en": "Signature – Tanzania & Zanzibar, 12 days"
+  },
+  "description": {
+   "he": "מסלול הדגל: שני לילות בכל אזור מרכזי, וזנזיבר כסיום. 12 ימים, 11 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "The flagship: two nights in each key area, with Zanzibar to finish. 12 days, 11 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/signature-12",
+   "en": "/en/signature-12"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "family-12",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "משפחה בספארי – 12 ימים",
+   "en": "Family Safari – 12 days"
+  },
+  "description": {
+   "he": "קצב מותאם לילדים, ימי נסיעה קצרים ולודג׳ים עם מדיניות משפחות. 12 ימים, 11 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Child-friendly pace, short drive days and lodges with family policies. 12 days, 11 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/family-12",
+   "en": "/en/family-12"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "bar-bat-mitzvah-10",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "בר/בת מצווה בספארי – 10 ימים",
+   "en": "Bar/Bat Mitzvah Safari – 10 days"
+  },
+  "description": {
+   "he": "מסע התבגרות משפחתי: מפגש עם קהילה מסאית, ספארי וטקס אישי בטבע (לבקשה). 10 ימים, 9 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "A family coming-of-age journey: a Maasai community visit, safari and a personal ceremony in nature (on request). 10 days, 9 nights."
+  },
+  "paths": {
+   "he": "/he/bar-bat-mitzvah-10",
+   "en": "/en/bar-bat-mitzvah-10"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "migration-river-crossing-9",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "הנדידה הגדולה: חציית נהר המארה – 9 ימים",
+   "en": "Great Migration: Mara River Crossings – 9 days"
+  },
+  "description": {
+   "he": "ארבעה לילות בצפון הסרנגטי בשיא עונת החציות. 9 ימים, 8 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Four nights in the northern Serengeti at the peak of crossing season. 9 days, 8 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/migration-river-crossing-9",
+   "en": "/en/migration-river-crossing-9"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Kilimanjaro"
+  ]
+ },
+ {
+  "id": "calving-season-8",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "עונת ההמלטות בנדוטו – 8 ימים",
+   "en": "Calving Season at Ndutu – 8 days"
+  },
+  "description": {
+   "he": "עשרות אלפי גורים ביום, והטורפים בעקבותיהם. 8 ימים, 7 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Tens of thousands of calves a day, with the predators close behind. 8 days, 7 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/calving-season-8",
+   "en": "/en/calving-season-8"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Kilimanjaro"
+  ]
+ },
+ {
+  "id": "photo-safari-10",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ספארי צילום – 10 ימים",
+   "en": "Photo Safari – 10 days"
+  },
+  "description": {
+   "he": "רכב לכל שני צלמים, יציאות לפני הזריחה וזמן בלי לחץ בתצפיות. 10 ימים, 9 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "One vehicle per two photographers, pre-dawn starts and unhurried sightings. 10 days, 9 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/photo-safari-10",
+   "en": "/en/photo-safari-10"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "private-safari-12",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ספארי פרטי מלא – 12 ימים",
+   "en": "Complete Private Safari – 12 days"
+  },
+  "description": {
+   "he": "שתי תחנות בסרנגטי – מרכז ואזור העדרים – בלי חוף. 12 ימים, 11 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Two Serengeti bases – central and wherever the herds are – no beach. 12 days, 11 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/private-safari-12",
+   "en": "/en/private-safari-12"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Kilimanjaro",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "ultra-11",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "Ultra – אחוזות ואיים, 11 ימים",
+   "en": "Ultra – Estates & Islands, 11 days"
+  },
+  "description": {
+   "he": "הלודג׳ים האייקוניים של טנזניה וסיום באי פרטי. 11 ימים, 10 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Tanzania's iconic lodges, ending on a private island. 11 days, 10 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/ultra-11",
+   "en": "/en/ultra-11"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "grand-tanzania-14",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "טנזניה הגדולה – 14 ימים",
+   "en": "Grand Tanzania – 14 days"
+  },
+  "description": {
+   "he": "המסלול המלא: שני אזורי סרנגטי וארבעה לילות חוף. 14 ימים, 13 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "The full journey: two Serengeti regions and four beach nights. 14 days, 13 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/grand-tanzania-14",
+   "en": "/en/grand-tanzania-14"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "slow-safari-sea-12",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "ספארי איטי וים – 12 ימים",
+   "en": "Slow Safari & Sea – 12 days"
+  },
+  "description": {
+   "he": "מעט מעברים, הרבה זמן במקום – למי שרוצה לנשום. 12 ימים, 11 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "Few moves, long stays – for travellers who want to slow down. 12 days, 11 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/slow-safari-sea-12",
+   "en": "/en/slow-safari-sea-12"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "family-grand-14",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "משפחה – הגרסה הגדולה, 14 ימים",
+   "en": "Family Grand Journey – 14 days"
+  },
+  "description": {
+   "he": "ספארי מלא ושבוע כמעט שלם של חוף, בקצב של ילדים. 14 ימים, 13 לילות. מסלול יום אחר יום, בחירת רמת לינה, מפה ועונות מומלצות.",
+   "en": "A full safari and almost a week of beach, at a child's pace. 14 days, 13 nights. Day by day, lodge levels, map and best months."
+  },
+  "paths": {
+   "he": "/he/family-grand-14",
+   "en": "/en/family-grand-14"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "journeys",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "מסע הדגל",
+   "en": "The flagship journey"
+  },
+  "description": {
+   "he": "מסע ספארי פרטי של 12 יום ו־11 לילות: ארושה, טרנגירי, נגורונגורו, סרנגטי וזנזיבר. מסלול יום אחר יום, מה כלול, ואיך המסלול משתנה לפי העונה.",
+   "en": "A private 12-day, 11-night safari: Arusha, Tarangire, Ngorongoro, Serengeti and Zanzibar. Day-by-day route, inclusions, and how the route shifts with the season."
+  },
+  "paths": {
+   "he": "/he/journeys",
+   "en": "/en/journeys"
+  },
+  "body": null,
+  "places": [
+   "Arusha",
+   "Serengeti",
+   "Ngorongoro",
+   "Tarangire",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "luxury-safari",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "Luxury",
+   "en": "Luxury"
+  },
+  "description": {
+   "he": "רמת Luxury: לודג׳ים ומחנות אוהלים מהשורה הראשונה, מדריך ורכב פרטיים, כדור פורח וזנזיבר. כל מה שחשוב בספארי, בלי ויתורים.",
+   "en": "Luxury: first-rate lodges and tented camps, a private guide and vehicle, a balloon and Zanzibar. Everything that matters on safari, nothing missing."
+  },
+  "paths": {
+   "he": "/he/luxury-safari",
+   "en": "/en/luxury-safari"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "ultra-luxury-safari",
+  "kind": "journey",
+  "image": null,
+  "title": {
+   "he": "Ultra Luxury",
+   "en": "Ultra Luxury"
+  },
+  "description": {
+   "he": "רמת Ultra Luxury: לודג׳ים אייקוניים על שפת מכתש נגורונגורו ובשטחי זיכיון פרטיים בסרנגטי, אי פרטי בזנזיבר וטיסה במחלקת עסקים.",
+   "en": "Ultra Luxury: iconic lodges on the Ngorongoro rim and in private Serengeti concessions, a private island in Zanzibar and business-class flights."
+  },
+  "paths": {
+   "he": "/he/ultra-luxury-safari",
+   "en": "/en/ultra-luxury-safari"
+  },
+  "body": null,
+  "places": [
+   "Serengeti",
+   "Ngorongoro",
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "best-time-to-visit",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "מתי לטוס",
+   "en": "When to go"
+  },
+  "description": {
+   "he": "מדריך אינטראקטיבי לפי חודשים: מזג אוויר, מיקום העדרים, עומס ורמת מחיר בספארי בטנזניה ובזנזיבר.",
+   "en": "An interactive month-by-month guide: weather, herd location, crowds and price level for safari in Tanzania and Zanzibar."
+  },
+  "paths": {
+   "he": "/he/best-time-to-visit",
+   "en": "/en/best-time-to-visit"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "pricing-guide",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "מדריך מחירים",
+   "en": "Pricing guide"
+  },
+  "description": {
+   "he": "טווחי מחירים שפורסמו בשוק לספארי בטנזניה וזנזיבר, האגרות הרשמיות, מה משפיע על המחיר ואיך משווים הצעות.",
+   "en": "Published market price ranges for Tanzania and Zanzibar safaris, the official fees, what drives the price and how to compare quotes."
+  },
+  "paths": {
+   "he": "/he/pricing-guide",
+   "en": "/en/pricing-guide"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "faq",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "שאלות ותשובות",
+   "en": "Questions & answers"
+  },
+  "description": {
+   "he": "תשובות ישירות לשאלות על ספארי פרטי בטנזניה: מחיר, עונה, טיסות, ויזה, ביטוח חובה, חיסונים, ילדים ותשלומים.",
+   "en": "Straight answers on a private Tanzania safari: price, season, flights, visa, mandatory insurance, vaccines, children and payments."
+  },
+  "paths": {
+   "he": "/he/faq",
+   "en": "/en/faq"
+  },
+  "body": null,
+  "places": [
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "guide-flights-from-israel",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "טיסות מישראל",
+   "en": "Flights from Israel"
+  },
+  "description": {
+   "he": "איך טסים מישראל לקילימנג׳רו ולזנזיבר, כמה זמן הטיסה, ומתי כדאי כרטיס הלוך לקילימנג׳רו וחזור מזנזיבר.",
+   "en": "How to fly from Israel to Kilimanjaro and Zanzibar, flight times, and when an open-jaw ticket (in to Kilimanjaro, out of Zanzibar) makes sense."
+  },
+  "paths": {
+   "he": "/he/guide-flights-from-israel",
+   "en": "/en/guide-flights-from-israel"
+  },
+  "body": null,
+  "places": [
+   "Kilimanjaro",
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "guide-health-vaccines",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "בריאות וחיסונים",
+   "en": "Health & vaccines"
+  },
+  "description": {
+   "he": "חיסונים, קדחת צהובה ומלריה לפני ספארי בטנזניה: למי פונים, מתי, ואיפה נמצא המידע הרשמי.",
+   "en": "Vaccines, yellow fever and malaria before a Tanzania safari: who to ask, when, and where the official information is."
+  },
+  "paths": {
+   "he": "/he/guide-health-vaccines",
+   "en": "/en/guide-health-vaccines"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "guide-safety",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "בטיחות",
+   "en": "Safety"
+  },
+  "description": {
+   "he": "איפה בודקים אזהרות מסע, מה עושים בשטח, ואיך נראה ליווי 24/7 בספארי פרטי.",
+   "en": "Where to check travel warnings, what to do on the ground, and what 24/7 support looks like on a private safari."
+  },
+  "paths": {
+   "he": "/he/guide-safety",
+   "en": "/en/guide-safety"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "guide-visa-entry",
+  "kind": "guide",
+  "image": null,
+  "title": {
+   "he": "ויזה וכניסה לטנזניה",
+   "en": "Tanzania visa & entry"
+  },
+  "description": {
+   "he": "האם ישראלים צריכים ויזה לטנזניה, כמה היא עולה, איפה מגישים, ומה זה ביטוח הכניסה הממשלתי שנדרש מאוקטובר 2026.",
+   "en": "Do Israelis need a Tanzania visa, what it costs, where to apply, and the government entry insurance required since October 2026."
+  },
+  "paths": {
+   "he": "/he/guide-visa-entry",
+   "en": "/en/guide-visa-entry"
+  },
+  "body": null,
+  "places": [
+   "Zanzibar",
+   "Tanzania"
+  ]
+ },
+ {
+  "id": "lodge-toa-hotel-spa",
+  "kind": "stay",
+  "title": {
+   "he": "TOA Hotel & Spa",
+   "en": "TOA Hotel & Spa"
+  },
+  "description": {
+   "he": "הכפר פונגווה, החוף המזרחי של זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Pongwe village, east coast of Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-toa-hotel-spa",
+   "en": "/en/lodge-toa-hotel-spa"
+  },
+  "body": {
+   "he": "הכפר פונגווה, החוף המזרחי של זנזיבר",
+   "en": "Pongwe village, east coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-amani-safari-lodge",
+  "kind": "stay",
+  "title": {
+   "he": "Amani Safari Lodge",
+   "en": "Amani Safari Lodge"
+  },
+  "description": {
+   "he": "חוות הקפה מרינגה, מערבית לארושה · בבדיקה, ללא מחירים",
+   "en": "Mringa Coffee Farm, west of Arusha · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-safari-lodge",
+   "en": "/en/lodge-amani-safari-lodge"
+  },
+  "body": {
+   "he": "חוות הקפה מרינגה, מערבית לארושה",
+   "en": "Mringa Coffee Farm, west of Arusha"
+  },
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-amani-farmhouse",
+  "kind": "stay",
+  "title": {
+   "he": "Amani Collection Farmhouse",
+   "en": "Amani Collection Farmhouse"
+  },
+  "description": {
+   "he": "Kilimanjaro Golf, מזרחית לארושה · בבדיקה, ללא מחירים",
+   "en": "Kilimanjaro Golf, east of Arusha · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-farmhouse",
+   "en": "/en/lodge-amani-farmhouse"
+  },
+  "body": {
+   "he": "Kilimanjaro Golf, מזרחית לארושה",
+   "en": "Kilimanjaro Golf, east of Arusha"
+  },
+  "places": [
+   "Arusha",
+   "Kilimanjaro"
+  ]
+ },
+ {
+  "id": "lodge-amani-eserian-ngorongoro",
+  "kind": "stay",
+  "title": {
+   "he": "Eserian Lodge Ngorongoro",
+   "en": "Eserian Lodge Ngorongoro"
+  },
+  "description": {
+   "he": "נגורונגורו · בבדיקה, ללא מחירים",
+   "en": "Ngorongoro · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-eserian-ngorongoro",
+   "en": "/en/lodge-amani-eserian-ngorongoro"
+  },
+  "body": {
+   "he": "נגורונגורו",
+   "en": "Ngorongoro"
+  },
+  "places": [
+   "Ngorongoro"
+  ]
+ },
+ {
+  "id": "lodge-amani-lamai",
+  "kind": "stay",
+  "title": {
+   "he": "Lamai Luxury Camp",
+   "en": "Lamai Luxury Camp"
+  },
+  "description": {
+   "he": "מעבר לנהר המארה, צפון־מזרח הסרנגטי · בבדיקה, ללא מחירים",
+   "en": "Across the Mara River, north-east Serengeti · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-lamai",
+   "en": "/en/lodge-amani-lamai"
+  },
+  "body": {
+   "he": "מעבר לנהר המארה, צפון־מזרח הסרנגטי",
+   "en": "Across the Mara River, north-east Serengeti"
+  },
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-amani-lobo-lodge",
+  "kind": "stay",
+  "title": {
+   "he": "Lobo Luxury Lodge",
+   "en": "Lobo Luxury Lodge"
+  },
+  "description": {
+   "he": "אזור לובו, מזרח הסרנגטי · בבדיקה, ללא מחירים",
+   "en": "Lobo area, east Serengeti · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-lobo-lodge",
+   "en": "/en/lodge-amani-lobo-lodge"
+  },
+  "body": {
+   "he": "אזור לובו, מזרח הסרנגטי",
+   "en": "Lobo area, east Serengeti"
+  },
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-amani-lobo-camp",
+  "kind": "stay",
+  "title": {
+   "he": "Lobo Luxury Camp",
+   "en": "Lobo Luxury Camp"
+  },
+  "description": {
+   "he": "אזור לובו, מזרח הסרנגטי · בבדיקה, ללא מחירים",
+   "en": "Lobo area, east Serengeti · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-lobo-camp",
+   "en": "/en/lodge-amani-lobo-camp"
+  },
+  "body": {
+   "he": "אזור לובו, מזרח הסרנגטי",
+   "en": "Lobo area, east Serengeti"
+  },
+  "places": [
+   "Serengeti"
+  ]
+ },
+ {
+  "id": "lodge-amani-silale-lodge",
+  "kind": "stay",
+  "title": {
+   "he": "Tarangire Silale Luxury Lodge",
+   "en": "Tarangire Silale Luxury Lodge"
+  },
+  "description": {
+   "he": "טרנגירה · בבדיקה, ללא מחירים",
+   "en": "Tarangire · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-silale-lodge",
+   "en": "/en/lodge-amani-silale-lodge"
+  },
+  "body": {
+   "he": "טרנגירה",
+   "en": "Tarangire"
+  },
+  "places": [
+   "Tarangire"
+  ]
+ },
+ {
+  "id": "lodge-amani-silale-camp",
+  "kind": "stay",
+  "title": {
+   "he": "Tarangire Silale Luxury Camp",
+   "en": "Tarangire Silale Luxury Camp"
+  },
+  "description": {
+   "he": "סביב ביצת סילאלה, דרום טרנגירה · בבדיקה, ללא מחירים",
+   "en": "Around the Silale Swamp, south Tarangire · under review, no prices"
+  },
+  "paths": {
+   "he": "/he/lodge-amani-silale-camp",
+   "en": "/en/lodge-amani-silale-camp"
+  },
+  "body": {
+   "he": "סביב ביצת סילאלה, דרום טרנגירה",
+   "en": "Around the Silale Swamp, south Tarangire"
+  },
+  "places": [
+   "Tarangire"
+  ]
+ },
+ {
+  "id": "zanzibar-beaches",
+  "kind": "guide",
+  "image": "coast",
+  "title": {
+   "he": "חופי זנזיבר: השוואה",
+   "en": "Zanzibar beaches compared"
+  },
+  "description": {
+   "he": "נונגווי, קנדווה, פאג׳ה, ג׳מביאני, מטמווה וסטון טאון: גאות ושפל, שחייה ואווירה.",
+   "en": "Nungwi, Kendwa, Paje, Jambiani, Matemwe and Stone Town: tides, swimming and atmosphere."
+  },
+  "paths": {
+   "he": "/he/zanzibar-beaches",
+   "en": "/en/zanzibar-beaches"
+  },
+  "body": null,
+  "alt": {
+   "he": "חופי זנזיבר: השוואה",
+   "en": "Zanzibar beaches compared"
+  },
+  "places": [
+   "Zanzibar",
+   "Nungwi",
+   "Kendwa",
+   "Paje",
+   "Jambiani",
+   "Matemwe",
+   "Stone Town"
+  ]
+ },
+ {
+  "id": "tanzania-safari-parks",
+  "kind": "guide",
+  "image": "wildlife",
+  "title": {
+   "he": "פארקי הספארי בטנזניה: השוואה",
+   "en": "Tanzania safari parks compared"
+  },
+  "description": {
+   "he": "סרנגטי, נגורונגורו, טרנגירי ואגם מניארה: במה מפורס כל פארק וכמה לילות להקדיש.",
+   "en": "Serengeti, Ngorongoro, Tarangire and Lake Manyara: what each is known for and how many nights to allow."
+  },
+  "paths": {
+   "he": "/he/tanzania-safari-parks",
+   "en": "/en/tanzania-safari-parks"
+  },
+  "body": null,
+  "alt": {
+   "he": "פארקי הספארי בטנזניה: השוואה",
+   "en": "Tanzania safari parks compared"
+  },
+  "places": [
+   "Tanzania",
+   "Serengeti",
+   "Ngorongoro",
+   "Tarangire",
+   "Lake Manyara"
+  ]
+ },
+ {
+  "id": "safari-packing-list",
+  "kind": "guide",
+  "image": "acacia",
+  "title": {
+   "he": "רשימת אריזה לספארי ולזנזיבר",
+   "en": "Safari and Zanzibar packing list"
+  },
+  "description": {
+   "he": "מה להביא לספארי בטנזניה עם סיום בחוף בזנזיבר.",
+   "en": "What to bring for a Tanzania safari with a Zanzibar beach finish."
+  },
+  "paths": {
+   "he": "/he/safari-packing-list",
+   "en": "/en/safari-packing-list"
+  },
+  "body": null,
+  "alt": {
+   "he": "רשימת אריזה לספארי ולזנזיבר",
+   "en": "Safari and Zanzibar packing list"
+  },
+  "places": [
+   "Tanzania",
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-green-hills-lodge",
+  "kind": "stay",
+  "title": {
+   "he": "גרין הילס לודג׳",
+   "en": "Green Hills Lodge"
+  },
+  "description": {
+   "he": "אוּשָה ריבר, ארושה · בקשת זמינות ללא חיוב",
+   "en": "Usa River, Arusha · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-green-hills-lodge",
+   "en": "/en/lodge-green-hills-lodge"
+  },
+  "body": {
+   "he": "אוּשָה ריבר, ארושה",
+   "en": "Usa River, Arusha"
+  },
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-mount-meru-game-lodge",
+  "kind": "stay",
+  "title": {
+   "he": "Mount Meru Game Lodge",
+   "en": "Mount Meru Game Lodge"
+  },
+  "description": {
+   "he": "אוּשָה ריבר, ארושה · בקשת זמינות ללא חיוב",
+   "en": "Usa River, Arusha · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-mount-meru-game-lodge",
+   "en": "/en/lodge-mount-meru-game-lodge"
+  },
+  "body": {
+   "he": "אוּשָה ריבר, ארושה",
+   "en": "Usa River, Arusha"
+  },
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-zanzibar-white-sand",
+  "kind": "stay",
+  "title": {
+   "he": "Zanzibar White Sand Luxury Villas & Spa",
+   "en": "Zanzibar White Sand Luxury Villas & Spa"
+  },
+  "description": {
+   "he": "חוף פאג׳ה, זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Paje Beach, Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-zanzibar-white-sand",
+   "en": "/en/lodge-zanzibar-white-sand"
+  },
+  "body": {
+   "he": "חוף פאג׳ה, דרום-מזרח זנזיבר",
+   "en": "Paje Beach, southeast coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-gibbs-farm",
+  "kind": "stay",
+  "title": {
+   "he": "גיבס פארם",
+   "en": "Gibb's Farm"
+  },
+  "description": {
+   "he": "קראטו, נגורונגורו · בקשת זמינות ללא חיוב",
+   "en": "Karatu, Ngorongoro · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-gibbs-farm",
+   "en": "/en/lodge-gibbs-farm"
+  },
+  "body": {
+   "he": "קראטו, נגורונגורו",
+   "en": "Karatu, Ngorongoro"
+  },
+  "places": [
+   "Ngorongoro",
+   "Karatu"
+  ]
+ },
+ {
+  "id": "lodge-ahg-hisia-nungwi",
+  "kind": "stay",
+  "title": {
+   "he": "AHG Hisia Nungwi Experience Hotel",
+   "en": "AHG Hisia Nungwi Experience Hotel"
+  },
+  "description": {
+   "he": "נונגווי, צפון זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Nungwi, northern Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-ahg-hisia-nungwi",
+   "en": "/en/lodge-ahg-hisia-nungwi"
+  },
+  "body": {
+   "he": "נונגווי, צפון זנזיבר",
+   "en": "Nungwi, northern Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-ahg-waridi-beach-resort",
+  "kind": "stay",
+  "title": {
+   "he": "AHG וורידי ביץ׳ ריזורט וספא",
+   "en": "AHG Waridi Beach Resort & Spa"
+  },
+  "description": {
+   "he": "צפון־מזרח זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "North-east coast of Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-ahg-waridi-beach-resort",
+   "en": "/en/lodge-ahg-waridi-beach-resort"
+  },
+  "body": {
+   "he": "צפון־מזרח זנזיבר",
+   "en": "North-east coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-pongwe-bay-resort",
+  "kind": "stay",
+  "title": {
+   "he": "פונגווה ביי ריזורט",
+   "en": "Pongwe Bay Resort"
+  },
+  "description": {
+   "he": "פונגווה, החוף המזרחי של זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Pongwe, east coast of Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-pongwe-bay-resort",
+   "en": "/en/lodge-pongwe-bay-resort"
+  },
+  "body": {
+   "he": "פונגווה, החוף המזרחי של זנזיבר",
+   "en": "Pongwe, east coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-ahg-sun-bay-mlilile",
+  "kind": "stay",
+  "title": {
+   "he": "AHG סאן ביי מלילילה ביץ׳ הוטל",
+   "en": "AHG Sun Bay Mlilile Beach Hotel"
+  },
+  "description": {
+   "he": "צפון־מזרח זנזיבר, מול מנמבה · בקשת זמינות ללא חיוב",
+   "en": "North-east coast of Zanzibar, facing Mnemba · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-ahg-sun-bay-mlilile",
+   "en": "/en/lodge-ahg-sun-bay-mlilile"
+  },
+  "body": {
+   "he": "צפון־מזרח זנזיבר, מול מנמבה",
+   "en": "North-east coast of Zanzibar, facing Mnemba"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-ahg-dreams-bay",
+  "kind": "stay",
+  "title": {
+   "he": "AHG דרימס ביי ביץ׳ הוטל",
+   "en": "AHG Dream's Bay Beach Hotel"
+  },
+  "description": {
+   "he": "מטמווה, זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Matemwe, Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-ahg-dreams-bay",
+   "en": "/en/lodge-ahg-dreams-bay"
+  },
+  "body": {
+   "he": "מטמווה, זנזיבר",
+   "en": "Matemwe, Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-safirablu-luxury-resort-villas",
+  "kind": "stay",
+  "title": {
+   "he": "ספירה בלו – ריזורט ווילות יוקרה",
+   "en": "SafiraBlu Luxury Resort & Villas"
+  },
+  "description": {
+   "he": "מזרח נונגווי, צפון־מזרח זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "East Nungwi, north-east coast of Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-safirablu-luxury-resort-villas",
+   "en": "/en/lodge-safirablu-luxury-resort-villas"
+  },
+  "body": {
+   "he": "מזרח נונגווי, צפון־מזרח זנזיבר",
+   "en": "East Nungwi, north-east coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-fruit-and-spice-wellness-resort",
+  "kind": "stay",
+  "title": {
+   "he": "פרוט אנד ספייס – ריזורט וולנס",
+   "en": "Fruit & Spice Wellness Resort"
+  },
+  "description": {
+   "he": "קיזימקאזי, חוף מצ׳נגמלה, דרום זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Kizimkazi, Mchangamle Beach, southern Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-fruit-and-spice-wellness-resort",
+   "en": "/en/lodge-fruit-and-spice-wellness-resort"
+  },
+  "body": {
+   "he": "קיזימקאזי, חוף מצ׳נגמלה, דרום זנזיבר",
+   "en": "Kizimkazi, Mchangamle Beach, southern Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-sensations-eco-chic-hotel",
+  "kind": "stay",
+  "title": {
+   "he": "סנסיישנס אקו-שיק – מלון למבוגרים בלבד",
+   "en": "Sensations Eco-Chic Hotel"
+  },
+  "description": {
+   "he": "פוואני מצ׳נגני, צפון־מזרח זנזיבר · בקשת זמינות ללא חיוב",
+   "en": "Pwani Mchangani, north-east coast of Zanzibar · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-sensations-eco-chic-hotel",
+   "en": "/en/lodge-sensations-eco-chic-hotel"
+  },
+  "body": {
+   "he": "פוואני מצ׳נגני, צפון־מזרח זנזיבר",
+   "en": "Pwani Mchangani, north-east coast of Zanzibar"
+  },
+  "places": [
+   "Zanzibar"
+  ]
+ },
+ {
+  "id": "lodge-kibo-palace-hotel-arusha",
+  "kind": "stay",
+  "title": {
+   "he": "קיבו פאלאס הוטל ארושה",
+   "en": "Kibo Palace Hotel Arusha"
+  },
+  "description": {
+   "he": "דרך ניירריי, מרכז ארושה · בקשת זמינות ללא חיוב",
+   "en": "Nyerere Road, central Arusha · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-kibo-palace-hotel-arusha",
+   "en": "/en/lodge-kibo-palace-hotel-arusha"
+  },
+  "body": {
+   "he": "דרך ניירריי, מרכז ארושה",
+   "en": "Nyerere Road, central Arusha"
+  },
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-mount-meru-hotel-arusha",
+  "kind": "stay",
+  "title": {
+   "he": "מאונט מרו הוטל ארושה",
+   "en": "Mount Meru Hotel Arusha"
+  },
+  "description": {
+   "he": "סקאי, ארושה · בקשת זמינות ללא חיוב",
+   "en": "Sekei, Arusha · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-mount-meru-hotel-arusha",
+   "en": "/en/lodge-mount-meru-hotel-arusha"
+  },
+  "body": {
+   "he": "סקאי, ארושה",
+   "en": "Sekei, Arusha"
+  },
+  "places": [
+   "Arusha"
+  ]
+ },
+ {
+  "id": "lodge-conserve-safari-camps",
+  "kind": "stay",
+  "title": {
+   "he": "קונסרב ספארי — מחנות ולודג׳ים",
+   "en": "Conserve Safari Camps and Lodges"
+  },
+  "description": {
+   "he": "סרנגטי וטרנגירה, טנזניה · בקשת זמינות ללא חיוב",
+   "en": "Serengeti and Tarangire, Tanzania · availability on request, no charge"
+  },
+  "paths": {
+   "he": "/he/lodge-conserve-safari-camps",
+   "en": "/en/lodge-conserve-safari-camps"
+  },
+  "body": {
+   "he": "סרנגטי וטרנגירה, טנזניה",
+   "en": "Serengeti and Tarangire, Tanzania"
+  },
+  "places": [
+   "Serengeti",
+   "Tarangire"
+  ]
+ },
+ {
+  "id": "lodge-kendwa-blu-beach-resort",
+  "kind": "stay",
+  "title": {
+   "he": "קנדווה בלו ביץ׳ ריזורט",
+   "en": "Kendwa Blu Beach Resort"
+  },
+  "description": {
+   "he": "מרכז חוף קנדווה · מידע בלבד, ללא בקשת זמינות",
+   "en": "Centre of Kendwa Beach · information only, no availability requests"
+  },
+  "paths": {
+   "he": "/he/lodge-kendwa-blu-beach-resort",
+   "en": "/en/lodge-kendwa-blu-beach-resort"
+  },
+  "body": {
+   "he": "מרכז חוף קנדווה, צפון-מערב זנזיבר",
+   "en": "Centre of Kendwa Beach, north-west Zanzibar"
+  },
+  "places": [
+   "Zanzibar",
+   "Kendwa"
+  ]
+ }
+]

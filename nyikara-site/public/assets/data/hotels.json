@@ -1,0 +1,621 @@
+{
+ "generated": "build_hotels_data.py",
+ "hotels": [
+  {
+   "id": "lodge-ahg-dreams-bay",
+   "name": "AHG Dream's Bay Beach Hotel",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "298179d1-ec64-4991-8a25-be2f87662095",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-ahg-dreams-bay",
+    "he": "/he/lodge-ahg-dreams-bay"
+   }
+  },
+  {
+   "id": "lodge-ahg-hisia-nungwi",
+   "name": "AHG Hisia Nungwi Experience Hotel",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "9134875c-76b2-4f5e-87fe-8fe61203d64c",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-ahg-hisia-nungwi",
+    "he": "/he/lodge-ahg-hisia-nungwi"
+   }
+  },
+  {
+   "id": "lodge-ahg-sun-bay-mlilile",
+   "name": "AHG Sun Bay Mlilile Beach Hotel",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "91a085fc-fbe1-4a91-9594-d2157f18f14f",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-ahg-sun-bay-mlilile",
+    "he": "/he/lodge-ahg-sun-bay-mlilile"
+   }
+  },
+  {
+   "id": "lodge-ahg-waridi-beach-resort",
+   "name": "AHG Waridi Beach Resort & Spa",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "b94b316d-c226-4eda-8d8b-a250c62448a6",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-ahg-waridi-beach-resort",
+    "he": "/he/lodge-ahg-waridi-beach-resort"
+   }
+  },
+  {
+   "id": "lodge-conserve-safari-camps",
+   "name": "Conserve Safari Camps and Lodges",
+   "region": "serengeti",
+   "approved": true,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-conserve-safari-camps",
+    "he": "/he/lodge-conserve-safari-camps"
+   }
+  },
+  {
+   "id": "lodge-fruit-and-spice-wellness-resort",
+   "name": "Fruit & Spice Wellness Resort",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "b4f67749-ae66-4536-98b2-5e8bdb14cc2d",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-fruit-and-spice-wellness-resort",
+    "he": "/he/lodge-fruit-and-spice-wellness-resort"
+   }
+  },
+  {
+   "id": "lodge-gibbs-farm",
+   "name": "Gibb's Farm",
+   "region": "ngorongoro",
+   "approved": true,
+   "propertyId": "deb60e2b-fa94-486e-a4e6-ded6b9d22220",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-gibbs-farm",
+    "he": "/he/lodge-gibbs-farm"
+   }
+  },
+  {
+   "id": "lodge-green-hills-lodge",
+   "name": "Green Hills Lodge",
+   "region": "arusha",
+   "approved": true,
+   "propertyId": "358fd76e-9d08-4bf5-8c7e-070b7b4639b4",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-green-hills-lodge",
+    "he": "/he/lodge-green-hills-lodge"
+   }
+  },
+  {
+   "id": "lodge-kibo-palace-hotel-arusha",
+   "name": "Kibo Palace Hotel Arusha",
+   "region": "arusha",
+   "approved": true,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-kibo-palace-hotel-arusha",
+    "he": "/he/lodge-kibo-palace-hotel-arusha"
+   }
+  },
+  {
+   "id": "lodge-mount-meru-game-lodge",
+   "name": "Mount Meru Game Lodge",
+   "region": "arusha",
+   "approved": true,
+   "propertyId": "0c7927af-0741-485f-9957-68ddc2a969bd",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-mount-meru-game-lodge",
+    "he": "/he/lodge-mount-meru-game-lodge"
+   }
+  },
+  {
+   "id": "lodge-mount-meru-hotel-arusha",
+   "name": "Mount Meru Hotel Arusha",
+   "region": "arusha",
+   "approved": true,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-mount-meru-hotel-arusha",
+    "he": "/he/lodge-mount-meru-hotel-arusha"
+   }
+  },
+  {
+   "id": "lodge-pongwe-bay-resort",
+   "name": "Pongwe Bay Resort",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "8617b1a4-778d-4dcf-adb2-cda3f58dd4d6",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-pongwe-bay-resort",
+    "he": "/he/lodge-pongwe-bay-resort"
+   }
+  },
+  {
+   "id": "lodge-safirablu-luxury-resort-villas",
+   "name": "SafiraBlu Luxury Resort & Villas",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "3af7866c-8f61-4ec3-a40d-7d52b2077b90",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-safirablu-luxury-resort-villas",
+    "he": "/he/lodge-safirablu-luxury-resort-villas"
+   }
+  },
+  {
+   "id": "lodge-sensations-eco-chic-hotel",
+   "name": "Sensations Eco-Chic Hotel",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "c7d46143-ab71-4c9e-b25a-0f4a1a5bedbd",
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-sensations-eco-chic-hotel",
+    "he": "/he/lodge-sensations-eco-chic-hotel"
+   }
+  },
+  {
+   "id": "lodge-toa-hotel-spa",
+   "name": "TOA Hotel & Spa",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "9e10ca12-722a-4472-a92c-d579f4eb9446",
+   "photo": "/assets/media/toa/deluxe-room-01.jpg",
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-toa-hotel-spa",
+    "he": "/he/lodge-toa-hotel-spa"
+   }
+  },
+  {
+   "id": "lodge-zanzibar-white-sand",
+   "name": "Zanzibar White Sand Luxury Villas & Spa",
+   "region": "zanzibar",
+   "approved": true,
+   "propertyId": "0daa57a6-554f-45aa-b833-591da5a953e3",
+   "photo": "/assets/media/white-sand/resort-123-640.webp",
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-zanzibar-white-sand",
+    "he": "/he/lodge-zanzibar-white-sand"
+   }
+  },
+  {
+   "id": "lodge-andbeyond-kleins-camp",
+   "name": "&Beyond Klein's Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-andbeyond-kleins-camp",
+    "he": "/he/lodge-andbeyond-kleins-camp"
+   }
+  },
+  {
+   "id": "lodge-andbeyond-mnemba",
+   "name": "&Beyond Mnemba Island",
+   "region": "zanzibar",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-andbeyond-mnemba",
+    "he": "/he/lodge-andbeyond-mnemba"
+   }
+  },
+  {
+   "id": "lodge-andbeyond-crater-lodge",
+   "name": "&Beyond Ngorongoro Crater Lodge",
+   "region": "ngorongoro",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-andbeyond-crater-lodge",
+    "he": "/he/lodge-andbeyond-crater-lodge"
+   }
+  },
+  {
+   "id": "lodge-amani-farmhouse",
+   "name": "Amani Collection Farmhouse",
+   "region": "arusha",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-farmhouse",
+    "he": "/he/lodge-amani-farmhouse"
+   }
+  },
+  {
+   "id": "lodge-amani-safari-lodge",
+   "name": "Amani Safari Lodge",
+   "region": "arusha",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-safari-lodge",
+    "he": "/he/lodge-amani-safari-lodge"
+   }
+  },
+  {
+   "id": "lodge-arusha-coffee-lodge-room",
+   "name": "Arusha Coffee Lodge",
+   "region": "arusha",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-arusha-coffee-lodge-room",
+    "he": "/he/lodge-arusha-coffee-lodge-room"
+   }
+  },
+  {
+   "id": "lodge-baraza-zanzibar",
+   "name": "Baraza Resort & Spa",
+   "region": "zanzibar",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-baraza-zanzibar",
+    "he": "/he/lodge-baraza-zanzibar"
+   }
+  },
+  {
+   "id": "lodge-chem-chem-lodge",
+   "name": "Chem Chem Lodge",
+   "region": "tarangire",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-chem-chem-lodge",
+    "he": "/he/lodge-chem-chem-lodge"
+   }
+  },
+  {
+   "id": "lodge-amani-eserian-ngorongoro",
+   "name": "Eserian Lodge Ngorongoro",
+   "region": "ngorongoro",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-eserian-ngorongoro",
+    "he": "/he/lodge-amani-eserian-ngorongoro"
+   }
+  },
+  {
+   "id": "lodge-four-seasons-serengeti",
+   "name": "Four Seasons Safari Lodge Serengeti",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-four-seasons-serengeti",
+    "he": "/he/lodge-four-seasons-serengeti"
+   }
+  },
+  {
+   "id": "lodge-hamerkop-house",
+   "name": "Hamerkop House by Lemala",
+   "region": "arusha",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-hamerkop-house",
+    "he": "/he/lodge-hamerkop-house"
+   }
+  },
+  {
+   "id": "lodge-kendwa-blu-beach-resort",
+   "name": "Kendwa Blu Beach Resort",
+   "region": "zanzibar",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-kendwa-blu-beach-resort",
+    "he": "/he/lodge-kendwa-blu-beach-resort"
+   }
+  },
+  {
+   "id": "lodge-amani-lamai",
+   "name": "Lamai Luxury Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-lamai",
+    "he": "/he/lodge-amani-lamai"
+   }
+  },
+  {
+   "id": "lodge-lemala-ewanjan",
+   "name": "Lemala Ewanjan Tented Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-lemala-ewanjan",
+    "he": "/he/lodge-lemala-ewanjan"
+   }
+  },
+  {
+   "id": "lodge-lemala-mara",
+   "name": "Lemala Mara Tented Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-lemala-mara",
+    "he": "/he/lodge-lemala-mara"
+   }
+  },
+  {
+   "id": "lodge-lemala-mpingo-ridge",
+   "name": "Lemala Mpingo Ridge",
+   "region": "tarangire",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-lemala-mpingo-ridge",
+    "he": "/he/lodge-lemala-mpingo-ridge"
+   }
+  },
+  {
+   "id": "lodge-lemala-ndutu",
+   "name": "Lemala Ndutu Tented Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-lemala-ndutu",
+    "he": "/he/lodge-lemala-ndutu"
+   }
+  },
+  {
+   "id": "lodge-lemala-ngorongoro-tc",
+   "name": "Lemala Ngorongoro Tented Camp",
+   "region": "ngorongoro",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-lemala-ngorongoro-tc",
+    "he": "/he/lodge-lemala-ngorongoro-tc"
+   }
+  },
+  {
+   "id": "lodge-amani-lobo-camp",
+   "name": "Lobo Luxury Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-lobo-camp",
+    "he": "/he/lodge-amani-lobo-camp"
+   }
+  },
+  {
+   "id": "lodge-amani-lobo-lodge",
+   "name": "Lobo Luxury Lodge",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-lobo-lodge",
+    "he": "/he/lodge-amani-lobo-lodge"
+   }
+  },
+  {
+   "id": "lodge-serengeti-migration-camp-fb",
+   "name": "Serengeti Migration Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-serengeti-migration-camp-fb",
+    "he": "/he/lodge-serengeti-migration-camp-fb"
+   }
+  },
+  {
+   "id": "lodge-serengeti-pioneer-camp-fb",
+   "name": "Serengeti Pioneer Camp",
+   "region": "serengeti",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-serengeti-pioneer-camp-fb",
+    "he": "/he/lodge-serengeti-pioneer-camp-fb"
+   }
+  },
+  {
+   "id": "lodge-amani-silale-camp",
+   "name": "Tarangire Silale Luxury Camp",
+   "region": "tarangire",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-silale-camp",
+    "he": "/he/lodge-amani-silale-camp"
+   }
+  },
+  {
+   "id": "lodge-amani-silale-lodge",
+   "name": "Tarangire Silale Luxury Lodge",
+   "region": "tarangire",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-amani-silale-lodge",
+    "he": "/he/lodge-amani-silale-lodge"
+   }
+  },
+  {
+   "id": "lodge-tarangire-treetops-gp",
+   "name": "Tarangire Treetops",
+   "region": "tarangire",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-tarangire-treetops-gp",
+    "he": "/he/lodge-tarangire-treetops-gp"
+   }
+  },
+  {
+   "id": "lodge-manor-ngorongoro-gp",
+   "name": "The Manor at Ngorongoro",
+   "region": "ngorongoro",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-manor-ngorongoro-gp",
+    "he": "/he/lodge-manor-ngorongoro-gp"
+   }
+  },
+  {
+   "id": "lodge-retreat-ngorongoro",
+   "name": "The Retreat at Ngorongoro",
+   "region": "ngorongoro",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-retreat-ngorongoro",
+    "he": "/he/lodge-retreat-ngorongoro"
+   }
+  },
+  {
+   "id": "lodge-zuri-zanzibar",
+   "name": "Zuri Zanzibar",
+   "region": "zanzibar",
+   "approved": false,
+   "propertyId": null,
+   "photo": null,
+   "rating": null,
+   "priceFromUsd": null,
+   "path": {
+    "en": "/en/lodge-zuri-zanzibar",
+    "he": "/he/lodge-zuri-zanzibar"
+   }
+  }
+ ]
+}

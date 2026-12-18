@@ -1,0 +1,202 @@
+{
+  "coast": {
+    "480": {
+      "file": "coast-480.webp",
+      "width": 480,
+      "height": 270,
+      "bytes": 13252
+    },
+    "960": {
+      "file": "coast-960.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 56762
+    },
+    "1280": {
+      "file": "coast-1280.webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 108896
+    }
+  },
+  "couples": {
+    "480": {
+      "file": "couples-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 27676
+    },
+    "960": {
+      "file": "couples-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 113810
+    },
+    "1280": {
+      "file": "couples-1280.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 212846
+    }
+  },
+  "crater": {
+    "480": {
+      "file": "crater-480.webp",
+      "width": 480,
+      "height": 176,
+      "bytes": 16554
+    },
+    "960": {
+      "file": "crater-960.webp",
+      "width": 960,
+      "height": 351,
+      "bytes": 68226
+    },
+    "1280": {
+      "file": "crater-1280.webp",
+      "width": 1280,
+      "height": 468,
+      "bytes": 126366
+    }
+  },
+  "experience": {
+    "360": {
+      "file": "experience-480.webp",
+      "width": 360,
+      "height": 480,
+      "bytes": 38008
+    },
+    "720": {
+      "file": "experience-960.webp",
+      "width": 720,
+      "height": 960,
+      "bytes": 117148
+    },
+    "768": {
+      "file": "experience-1280.webp",
+      "width": 768,
+      "height": 1024,
+      "bytes": 131432
+    }
+  },
+  "food": {
+    "480": {
+      "file": "food-480.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 22140
+    },
+    "960": {
+      "file": "food-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 61980
+    },
+    "1280": {
+      "file": "food-1280.webp",
+      "width": 1280,
+      "height": 853,
+      "bytes": 92238
+    }
+  },
+  "guide": {
+    "480": {
+      "file": "guide-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 23868
+    },
+    "960": {
+      "file": "guide-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 94898
+    },
+    "1280": {
+      "file": "guide-1280.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 173674
+    }
+  },
+  "spice": {
+    "480": {
+      "file": "spice-480.webp",
+      "width": 480,
+      "height": 361,
+      "bytes": 66238
+    },
+    "960": {
+      "file": "spice-960.webp",
+      "width": 960,
+      "height": 722,
+      "bytes": 247662
+    },
+    "1280": {
+      "file": "spice-1280.webp",
+      "width": 1280,
+      "height": 962,
+      "bytes": 415080
+    }
+  },
+  "stay": {
+    "480": {
+      "file": "stay-480.webp",
+      "width": 480,
+      "height": 321,
+      "bytes": 34824
+    },
+    "960": {
+      "file": "stay-960.webp",
+      "width": 960,
+      "height": 643,
+      "bytes": 140080
+    },
+    "1280": {
+      "file": "stay-1280.webp",
+      "width": 1280,
+      "height": 857,
+      "bytes": 250772
+    }
+  },
+  "transfer": {
+    "459": {
+      "file": "transfer-480.webp",
+      "width": 459,
+      "height": 480,
+      "bytes": 23146
+    },
+    "917": {
+      "file": "transfer-960.webp",
+      "width": 917,
+      "height": 960,
+      "bytes": 94288
+    },
+    "1223": {
+      "file": "transfer-1280.webp",
+      "width": 1223,
+      "height": 1280,
+      "bytes": 179036
+    }
+  },
+  "wildlife": {
+    "480": {
+      "file": "wildlife-480.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 26746
+    },
+    "960": {
+      "file": "wildlife-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 102826
+    },
+    "1280": {
+      "file": "wildlife-1280.webp",
+      "width": 1280,
+      "height": 853,
+      "bytes": 181620
+    }
+  }
+}

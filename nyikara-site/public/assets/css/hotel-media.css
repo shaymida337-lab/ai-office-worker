@@ -1,0 +1,48 @@
+/* Opt-in property layout. Scoped to avoid changing booking/search or other pages. */
+.hm-top {padding-block:18px}
+.hm-links {display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center}
+.hm-links a {display:inline-flex; padding:8px 12px; border:1px solid var(--rule,#d9d2c4); border-radius:4px; text-decoration:none; color:inherit}
+.hm-links a:hover,.hm-links a:focus-visible {border-color:currentColor}
+#hotel-overview,#hotel-rooms,#hotel-gallery,#request-availability,.hm-category,.hm-room {scroll-margin-top:110px}
+.hm .hm-rooms {display:grid; gap:20px; margin-block:24px 52px}
+.hm-room {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); gap:24px; padding:20px; background:var(--bg,#fff); border:1px solid var(--rule,#ddd); border-radius:8px; align-items:start}
+.hm-room h3,.hm-category h3 {margin:0 0 8px; font-size:clamp(21px,2.5vw,32px)}
+.hm-room-copy,.hm-room-media {min-width:0}
+.hm-room-en {font-size:13px; opacity:.75; text-align:start; margin:0 0 8px}
+.hm-spec {font-weight:600; margin-block:8px}
+.hm-request {margin-top:8px; white-space:normal}
+.hm-photos {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+.hm-photo {display:block; min-width:0; aspect-ratio:4/3; border-radius:4px; overflow:hidden; background:#ddd6c7; cursor:zoom-in}
+.hm-photo img {display:block; width:100%; height:100%; object-fit:cover; object-position:center}
+.hm-photo:focus-visible,.hm-more summary:focus-visible {outline:3px solid #947043; outline-offset:3px}
+.hm-more {margin-top:10px}
+.hm-more summary {cursor:pointer; font-weight:600; padding:10px 0}
+.hm-more[open] summary {margin-bottom:8px}
+.hm-categories {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin-block:24px}
+.hm-category {min-width:0}
+.hm-category h3 span {font-size:15px; opacity:.7}
+.hm-video-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hm-video {display:grid;gap:6px;text-decoration:none;min-width:0}
+.hm-video img {width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.hm-video span {font-size:14px}
+body:has(.hm) .hero .scene.photo img {animation:none;object-position:center}
+body:has(.hm) .hero::after {background:linear-gradient(180deg,#08120c99 0%,#08120c15 30%,#08120cd9 100%)}
+@media(max-width:700px) {
+ .hm-room {grid-template-columns:minmax(0,1fr);gap:14px;padding:14px}
+ .hm-room-media {grid-row:1}
+ .hm-categories {grid-template-columns:minmax(0,1fr)}
+ .hm-photos {gap:5px}
+ .hm-links {gap:6px}
+ .hm-links a {padding:7px 9px;font-size:14px}
+ .hm-room h3 {font-size:24px}
+}
+
+.hm-video-player {position:relative;aspect-ratio:16/9;background:#173726;border-radius:4px;overflow:hidden}
+.hm-video-player button {position:relative;display:block;border:0;padding:0;width:100%;height:100%;cursor:pointer;color:#fff;background:#173726}
+.hm-video-player button img {height:100%;width:100%;object-fit:cover}
+.hm-video-player button span {position:absolute;inset:0;display:grid;place-items:center;background:#0003;font-size:32px}
+.hm-video a {font-size:14px;text-decoration:underline}
+.hm-cover-label {display:inline-block;padding:4px 8px;color:#fff;background:#08120ca6;border-radius:3px}
+@media(max-width:700px) {
+ .hm-room:not(:has(.hm-photo)) .hm-room-media {grid-row:auto}
+}
