@@ -49,9 +49,21 @@
     }
     return m;
   }
+  // NYIKARA's own verified-guest average, shown only for hotels with at least one approved review. Nothing third-party is shown.
+  var rated = {};
+  function paint() {
+    Array.prototype.forEach.call(grid.querySelectorAll('[data-hid]'), function (n) {
+      var r = rated[n.getAttribute('data-hid')]; if (!r || n.querySelector('.hotel-rate')) return;
+      n.querySelector('.hotel-meta').insertBefore(el('span', 'hotel-rate', '★ ' + r.average + ' (' + r.count + ') · ' + T('אורחי NYIKARA מאומתים', 'verified NYIKARA guests') + ' · '), n.querySelector('.hotel-meta').firstChild);
+    });
+  }
+  function ratings(list) {
+    var ids = list.map(function (h) { return h.id; }).filter(function (i) { return !(i in rated); }).slice(0, 60); if (!ids.length) return paint();
+    fetch('/api/catalog/public/ratings?ids=' + ids.join(',')).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { j = (j && j.result) || j || {}; ids.forEach(function (i) { rated[i] = j[i] || false; }); paint(); }).catch(function () {});
+  }
   function card(h) {
     var x = extra[h.id] || {}, has = !!(x.photos && x.photos.length);
-    var a = el('article', 'hotel-card ' + (has ? 'has-photo' : 'no-photo'));
+    var a = el('article', 'hotel-card ' + (has ? 'has-photo' : 'no-photo')); a.setAttribute('data-hid', h.id);
     if (has) a.appendChild(media(h, x));
     var b = el('div', 'hotel-body');
     b.appendChild(el('span', 'kicker', REG[h.region] || 'Tanzania'));
@@ -90,6 +102,7 @@
     });
     if (list[0]) list[0]._first = true;
     grid.replaceChildren.apply(grid, list.map(card));
+    ratings(list);
     status.textContent = list.length ? list.length + T(' מלונות', ' hotels') + (bad ? ' · ' + T('תאריך היציאה חייב להיות אחרי הכניסה', 'Check-out must be after check-in') : '')
       : T('לא נמצאו מלונות לסינון הזה. נסו יעד אחר או נקו את החיפוש.', 'No hotels match these filters. Try another destination or clear the search.');
     note.hidden = !(from || to || f.guests.value);

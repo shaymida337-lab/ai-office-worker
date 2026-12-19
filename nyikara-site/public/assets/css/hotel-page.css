@@ -135,3 +135,13 @@
 .hp-revlinks { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .hp-revlinks a { display: inline-block; padding: 10px 16px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); text-decoration: none; font-weight: 500; }
 .hp-revlinks a:hover, .hp-revlinks a:focus-visible { border-color: currentColor; }
+
+.hp-own { margin: 12px 0 20px; padding: 16px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+.hp-own-score { font-size: 1.25rem; font-weight: 600; margin: 4px 0; }
+.hp-own-cats { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.hp-own-rev { border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 10px; }
+.hp-own-meta { font-size: .9rem; opacity: .8; margin: 0; }
+.hp-own-reply { margin: 6px 0 0; padding-inline-start: 12px; border-inline-start: 3px solid var(--rule); }
+.rev-form label { display: inline-block; margin: 4px 8px 4px 0; }
+.rev-form textarea, .rev-form input { width: 100%; max-width: 560px; margin: 6px 0; }
+.hotel-rate { font-weight: 600; }
