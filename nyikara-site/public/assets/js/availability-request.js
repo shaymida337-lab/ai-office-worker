@@ -97,7 +97,7 @@
         return fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(lead) }).catch(function () {});
       })
       .then(function () { form.reset(); syncAges(); say(T('תודה! הבקשה התקבלה. זו לא הזמנה ולא חויבתם. נחזור אליכם לאחר אישור המקום.', 'Thank you. Your request was received. It is not a booking and you were not charged. We will reply after the property confirms.'), true); })
-      .catch(function () { say(T('השליחה לא הצליחה. נסו שוב בעוד רגע.', 'Sending failed. Please try again in a moment.'), false); })
+      .catch(function (code) { if (code === 409) { say(T('המלון סגור לשיפוץ בתאריכים אלה. אפשר לבחור תאריכים מ-1 בדצמבר 2027 ואילך.', 'This hotel is closed for rebuilding on these dates. You can choose dates from 1 December 2027.'), false); return; } say(T('השליחה לא הצליחה. נסו שוב בעוד רגע.', 'Sending failed. Please try again in a moment.'), false); })
       .then(function () { b.disabled = false; });
   });
 })();
