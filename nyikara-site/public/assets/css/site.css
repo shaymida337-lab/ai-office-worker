@@ -398,3 +398,6 @@ body .hero.supplier-strip .scene,body .hero.supplier-strip picture,body .hero.su
  .mbar a.mbar-main{background:var(--accent,#173726);color:#f6efe1}
  .wa{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 }
+
+/* The floating WhatsApp button stays hidden until a business number is published (it only linked to the contact page). Remove this rule when the number is live. */
+a.wa[data-wa] { display: none !important; }

@@ -24,7 +24,7 @@
       var name = (fd.get('name') || '').toString().trim(), email = (fd.get('email') || '').toString().trim();
       if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { say(T('נא למלא שם ואימייל תקין.', 'Please enter your name and a valid email.'), false); (name ? form.email : form.name).focus(); return; }
       if (!fd.get('consent')) { say(T('נא לאשר את יצירת הקשר.', 'Please confirm we may contact you.'), false); return; }
-      var payload = { lang: lang, page: document.body.dataset.page, name: name, email: email, phone: fd.get('phone') || '', contactPref: fd.get('contactPref') || '', slots: fd.getAll('slots'), message: (fd.get('message') || '').toString().slice(0, 2000), consent: true, elapsedMs: Date.now() - started };
+      var payload = { lang: lang, page: document.body.dataset.page, name: name, email: email, phone: fd.get('phone') || '', contactPref: fd.get('contactPref') || '', slots: fd.getAll('slots'), message: (function () { var jq = new URLSearchParams(location.search).get('journey'); return ((jq && /^[a-z0-9-]{1,40}$/.test(jq) ? 'Journey of interest: ' + jq + '\n' : '') + (fd.get('message') || '').toString()).slice(0, 2000); })(), consent: true, elapsedMs: Date.now() - started };
       if (extra) Object.assign(payload, extra());
       if (preview) { say(T('זו גרסת תצוגה מקדימה: הטופס תקין, אבל לא נשלח לשום מקום ולא נשמר. השליחה תופעל עם השקת האתר.', 'This is a preview build: the form is valid, but nothing was sent or stored. Sending will be switched on at launch.'), true); return; }
       var b = form.querySelector('[type=submit]'); b.disabled = true;
