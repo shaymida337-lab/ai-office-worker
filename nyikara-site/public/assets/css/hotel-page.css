@@ -145,3 +145,8 @@
 .rev-form label { display: inline-block; margin: 4px 8px 4px 0; }
 .rev-form textarea, .rev-form input { width: 100%; max-width: 560px; margin: 6px 0; }
 .hotel-rate { font-weight: 600; }
+.hp-cta { display: none; }
+@media (max-width: 760px) {
+  .hp-cta:not([hidden]) { display: block; position: fixed; inset-inline: 12px; bottom: 12px; z-index: 40; padding: 14px 16px; text-align: center; font-weight: 600; text-decoration: none; border-radius: 999px; background: var(--accent, #1f3a2e); color: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  body { padding-bottom: 0; }
+}

@@ -34,3 +34,12 @@
     var h = sec.querySelector('h2'); h.parentNode.insertBefore(w, h.nextSibling);
   }).catch(function () {});
 })();
+
+// Mobile: a persistent "check availability" bar (as on major booking sites), hidden while the request form itself is on screen.
+(function () {
+  var target = document.getElementById('request-availability'); if (!target || !window.IntersectionObserver) return;
+  var he = document.documentElement.lang === 'he';
+  var a = document.createElement('a'); a.className = 'hp-cta'; a.href = '#request-availability'; a.hidden = true;
+  a.textContent = he ? 'בדיקת זמינות (ללא חיוב)' : 'Check availability (no charge)'; document.body.appendChild(a);
+  new IntersectionObserver(function (e) { a.hidden = e[0].isIntersecting; }, { threshold: 0.05 }).observe(target);
+})();
