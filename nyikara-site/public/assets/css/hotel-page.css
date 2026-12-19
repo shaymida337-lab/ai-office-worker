@@ -123,3 +123,11 @@
   .hp-sec { padding-block: 18px; } .hp-room { padding: 14px; }
 }
 @media (max-width: 599px) { .hp-room p { font-size: .92rem; line-height: 1.45; margin: 6px 0 8px; } .hp-room .btn { padding-block: 11px; } .hp-room-head h3 { font-size: 1.15rem; } }
+
+/* room comparison (verified facts only, no prices) */
+.hp-compare{margin-top:1.2rem;border:1px solid var(--line,#e3ded3);border-radius:12px;background:#fff}
+.hp-compare>summary{cursor:pointer;padding:.8rem 1rem;font-weight:600}
+.hp-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.hp-compare table{width:100%;border-collapse:collapse;min-width:420px;font-size:.92rem}
+.hp-compare th,.hp-compare td{padding:.6rem .8rem;text-align:start;border-top:1px solid var(--line,#e3ded3);vertical-align:top}
+.hp-compare thead th{background:rgba(0,0,0,.03);font-weight:600}
