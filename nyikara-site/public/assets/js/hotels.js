@@ -15,7 +15,10 @@
   var hotels = [], extra = {}, labels = {};
   var dir = he ? -1 : 1;
   var qs = new URLSearchParams(location.search);
-  ['q', 'region', 'from', 'to', 'guests'].forEach(function (k) { if (qs.get(k) && form.elements[k]) form.elements[k].value = qs.get(k).slice(0, 100); });
+  ['q', 'region', 'from', 'to', 'guests', 'type', 'trip', 'meals'].forEach(function (k) { if (qs.get(k) && form.elements[k]) form.elements[k].value = qs.get(k).slice(0, 100); });
+  (qs.get('fac') || '').split(',').forEach(function (v) { Array.prototype.forEach.call(form.querySelectorAll('input[name="fac"]'), function (c) { if (c.value === v) c.checked = true; }); });
+  if (['type', 'trip', 'meals', 'fac'].some(function (k) { return qs.get(k); })) { var mo = form.querySelector('.hub-more'); if (mo) mo.open = true; }
+  var filt = {};
   if (qs.get('photos')) chk.checked = true;
   if (qs.get('sort') === 'name') sortSel.value = 'name';
   var otherLang = document.querySelector('.site-head .lang');
@@ -93,6 +96,11 @@
       if (reg && h.region !== reg) return false;
       if (q && norm(h.name + ' ' + (REG[h.region] || '') + ' ' + h.region).indexOf(q) < 0) return false;
       if (chk.checked && !(extra[h.id] && extra[h.id].photos)) return false;
+      var ft = filt[h.id] || {}, facs = Array.prototype.filter.call(form.querySelectorAll('input[name="fac"]'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+      if (f.type.value && ft.type !== f.type.value) return false;
+      if (f.trip.value && ft.trip !== f.trip.value) return false;
+      if (f.meals.value && (ft.meals || []).indexOf(f.meals.value) < 0) return false;
+      for (var i = 0; i < facs.length; i++) if ((ft.a || []).indexOf(facs[i]) < 0) return false;
       return true;
     });
     var tier = function (h) { return extra[h.id] ? extra[h.id].tier : 3; };
@@ -107,6 +115,8 @@
       : T('לא נמצאו מלונות לסינון הזה. נסו יעד אחר או נקו את החיפוש.', 'No hotels match these filters. Try another destination or clear the search.');
     note.hidden = !(from || to || f.guests.value);
     var sp = new URLSearchParams(); ['q', 'region', 'from', 'to', 'guests'].forEach(function (k) { if (f[k].value) sp.set(k, f[k].value); });
+    ['type', 'trip', 'meals'].forEach(function (k) { if (f[k].value) sp.set(k, f[k].value); });
+    var fc = Array.prototype.filter.call(form.querySelectorAll('input[name="fac"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }); if (fc.length) sp.set('fac', fc.join(','));
     if (chk.checked) sp.set('photos', '1'); if (sortSel.value !== 'rec') sp.set('sort', sortSel.value);
     history.replaceState(null, '', location.pathname + (sp.toString() ? '?' + sp : ''));
     if (otherLang) otherLang.search = sp.toString() ? '?' + sp : '';
@@ -115,6 +125,6 @@
   form.addEventListener('change', render);
   chk.addEventListener('change', render); sortSel.addEventListener('change', render);
   form.addEventListener('input', function (e) { if (e.target.name === 'q') render(); });
-  Promise.all([fetch('/assets/data/hotels.json').then(function (r) { return r.json(); }), fetch('/assets/data/hotels-extra.json').then(function (r) { return r.json(); })]).then(function (r) { hotels = r[0].hotels; extra = r[1].hotels; labels = r[1].labels; render(); })
+  Promise.all([fetch('/assets/data/hotels.json').then(function (r) { return r.json(); }), fetch('/assets/data/hotels-extra.json').then(function (r) { return r.json(); }), fetch('/assets/data/hotel-filters.json').then(function (r) { return r.json(); }).catch(function () { return { hotels: {} }; })]).then(function (r) { hotels = r[0].hotels; extra = r[1].hotels; labels = r[1].labels; filt = r[2].hotels || {}; render(); })
     .catch(function () { status.textContent = T('טעינת המלונות נכשלה. נסו לרענן.', 'Could not load the hotels. Please refresh.'); });
 })();

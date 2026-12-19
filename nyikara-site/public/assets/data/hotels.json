@@ -534,34 +534,6 @@
    }
   },
   {
-   "id": "lodge-amani-silale-camp",
-   "name": "Tarangire Silale Luxury Camp",
-   "region": "tarangire",
-   "approved": false,
-   "propertyId": null,
-   "photo": null,
-   "rating": null,
-   "priceFromUsd": null,
-   "path": {
-    "en": "/en/lodge-amani-silale-camp",
-    "he": "/he/lodge-amani-silale-camp"
-   }
-  },
-  {
-   "id": "lodge-amani-silale-lodge",
-   "name": "Tarangire Silale Luxury Lodge",
-   "region": "tarangire",
-   "approved": false,
-   "propertyId": null,
-   "photo": null,
-   "rating": null,
-   "priceFromUsd": null,
-   "path": {
-    "en": "/en/lodge-amani-silale-lodge",
-    "he": "/he/lodge-amani-silale-lodge"
-   }
-  },
-  {
    "id": "lodge-tarangire-treetops-gp",
    "name": "Tarangire Treetops",
    "region": "tarangire",

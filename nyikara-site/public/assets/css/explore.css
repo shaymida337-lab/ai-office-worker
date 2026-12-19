@@ -176,3 +176,11 @@
 .hub-sort select { width: auto; }
 .hub-bar .explore-count { white-space: nowrap; }
 @media (max-width: 700px) { .hub-sort { font-size: 0; } .hub-sort select { font-size: .85rem; min-height: 34px; } .hub-bar { gap: 10px; } .hub-form input[type=date] { font-size: 12.5px; } }
+
+.hub-more { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-top: 8px; }
+.hub-more summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.hub-more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; align-items: end; margin-block: 8px; }
+.hub-more fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.hub-more legend { font-size: .88rem; font-weight: 500; padding: 0; margin-bottom: 4px; }
+.hotels-form label.chk { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 400; }
+.hotels-form label.chk input { width: 20px; min-height: 20px; height: 20px; }

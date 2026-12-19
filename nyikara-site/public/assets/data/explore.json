@@ -1448,52 +1448,6 @@
   ]
  },
  {
-  "id": "lodge-amani-silale-lodge",
-  "kind": "stay",
-  "title": {
-   "he": "Tarangire Silale Luxury Lodge",
-   "en": "Tarangire Silale Luxury Lodge"
-  },
-  "description": {
-   "he": "טרנגירה · בבדיקה, ללא מחירים",
-   "en": "Tarangire · under review, no prices"
-  },
-  "paths": {
-   "he": "/he/lodge-amani-silale-lodge",
-   "en": "/en/lodge-amani-silale-lodge"
-  },
-  "body": {
-   "he": "טרנגירה",
-   "en": "Tarangire"
-  },
-  "places": [
-   "Tarangire"
-  ]
- },
- {
-  "id": "lodge-amani-silale-camp",
-  "kind": "stay",
-  "title": {
-   "he": "Tarangire Silale Luxury Camp",
-   "en": "Tarangire Silale Luxury Camp"
-  },
-  "description": {
-   "he": "סביב ביצת סילאלה, דרום טרנגירה · בבדיקה, ללא מחירים",
-   "en": "Around the Silale Swamp, south Tarangire · under review, no prices"
-  },
-  "paths": {
-   "he": "/he/lodge-amani-silale-camp",
-   "en": "/en/lodge-amani-silale-camp"
-  },
-  "body": {
-   "he": "סביב ביצת סילאלה, דרום טרנגירה",
-   "en": "Around the Silale Swamp, south Tarangire"
-  },
-  "places": [
-   "Tarangire"
-  ]
- },
- {
   "id": "zanzibar-beaches",
   "kind": "guide",
   "image": "coast",
