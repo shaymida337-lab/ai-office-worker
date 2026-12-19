@@ -131,3 +131,7 @@
 .hp-compare table{width:100%;border-collapse:collapse;min-width:420px;font-size:.92rem}
 .hp-compare th,.hp-compare td{padding:.6rem .8rem;text-align:start;border-top:1px solid var(--line,#e3ded3);vertical-align:top}
 .hp-compare thead th{background:rgba(0,0,0,.03);font-weight:600}
+
+.hp-revlinks { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.hp-revlinks a { display: inline-block; padding: 10px 16px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); text-decoration: none; font-weight: 500; }
+.hp-revlinks a:hover, .hp-revlinks a:focus-visible { border-color: currentColor; }
