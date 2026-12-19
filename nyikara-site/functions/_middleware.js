@@ -13,7 +13,17 @@ export async function onRequest(ctx) {
     h.delete('host'); h.set('x-forwarded-host', url.host);
     const init = { method: request.method, headers: h, redirect: 'manual' };
     if (!['GET', 'HEAD'].includes(request.method)) init.body = request.body;
-    return fetch(target, init);
+    const r = await fetch(target, init);
+    // Engine pages (/stay, /my, /proposal, /partner) and API answers get the same hardening as static pages.
+    const out = new Response(r.body, r);
+    out.headers.set('strict-transport-security', 'max-age=31536000');
+    out.headers.set('x-content-type-options', 'nosniff');
+    out.headers.set('x-frame-options', 'DENY');
+    out.headers.set('referrer-policy', 'no-referrer');
+    out.headers.set('permissions-policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+    out.headers.set('cross-origin-opener-policy', 'same-origin');
+    out.headers.delete('access-control-allow-origin');
+    return out;
   }
   if (p === '/' && ['GET', 'HEAD'].includes(request.method)) {
     const cookie = request.headers.get('cookie') || '';
